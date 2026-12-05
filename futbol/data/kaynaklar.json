@@ -1,0 +1,146 @@
+{
+ "_not": "Spor haber kaynakları. tur: haber = genel akış (futbol + erkek basketbol: EuroLeague, NBA, BSL, A Milli + Filenin Sultanları; diğer sporlar elenir) · yorum = köşe yazıları. 'urls' verilen kaynakta adresler sırayla denenir, ilk çalışan kullanılır. robots.txt izin vermeyen adres atlanır. Durum: uygulamada Haberler → Kaynak durumu, ya da python3 araclar/tani.py. 'kesfet': listedeki adresler tutmazsa sitenin kendi ana sayfasında ilan ettiği RSS bağlantıları ve robots.txt'deki haber site haritaları denenir. 'link_icerir': yalnız bağlantısında bu ifade geçen başlıklar alınır (ör. Milliyet'in genel akışından yalnız /skorer/). 'liste' + 'desen': RSS'i olmayan resmî siteler (TFF, kulüpler, TVF, DHA) için haber listesi sayfasından yalnız başlık + bağlantı alınır. 'resmi': true → genel duyurular 'Resmî Açıklama' olarak gösterilir, altyapı (U19 vb.) haberleri alınmaz. 'zorunlu': başlıkta (ya da özette) geçmesi gereken ifade.",
+ "kaynaklar": [
+  {
+   "ad": "NTV Spor · Futbol",
+   "url": "https://www.ntvspor.net/rss/kategori/futbol",
+   "tur": "haber"
+  },
+  {
+   "ad": "NTV Spor · Basketbol",
+   "url": "https://www.ntvspor.net/rss/kategori/basketbol",
+   "tur": "haber"
+  },
+  {
+   "ad": "Fanatik",
+   "urls": [
+    "https://www.fanatik.com.tr/futbol",
+    "https://www.fanatik.com.tr/"
+   ],
+   "desen": "fanatik\\.com\\.tr/(?:[a-z0-9-]+/)*[a-z0-9-]+-\\d{6,8}$",
+   "tur": "haber"
+  },
+  {
+   "ad": "Fotomaç · Manşet",
+   "url": "https://www.fotomac.com.tr/rss/anasayfa.xml",
+   "tur": "haber"
+  },
+  {
+   "ad": "A Spor",
+   "urls": [
+    "https://www.aspor.com.tr/rss/anasayfa.xml",
+    "https://www.aspor.com.tr/rss/futbol.xml"
+   ],
+   "tur": "haber"
+  },
+  {
+   "ad": "Sporx",
+   "urls": [
+    "https://www.sporx.com/son-dakika-rss"
+   ],
+   "tur": "haber",
+   "kesfet": "https://www.sporx.com/"
+  },
+  {
+   "ad": "Milliyet Skorer",
+   "urls": [
+    "https://www.milliyet.com.tr/skorer/"
+   ],
+   "desen": "milliyet\\.com\\.tr/skorer/(?:[a-z0-9-]+/)*[a-z0-9-]+-\\d{7}/?$",
+   "tur": "haber"
+  },
+  {
+   "ad": "Hürriyet · Spor",
+   "url": "https://www.hurriyet.com.tr/rss/spor",
+   "tur": "haber"
+  },
+  {
+   "ad": "TRT Spor",
+   "urls": [
+    "https://www.trthaber.com/spor_articles.rss",
+    "https://www.trtspor.com.tr/rss/anasayfa.xml"
+   ],
+   "tur": "haber"
+  },
+  {
+   "ad": "AA · Spor",
+   "url": "https://www.aa.com.tr/tr/rss/default?cat=spor",
+   "tur": "haber"
+  },
+  {
+   "ad": "Sabah · Spor",
+   "url": "https://www.sabah.com.tr/rss/spor.xml",
+   "tur": "haber"
+  },
+  {
+   "ad": "Habertürk · Spor",
+   "url": "https://www.haberturk.com/rss/spor.xml",
+   "tur": "haber"
+  },
+  {
+   "ad": "Sözcü · Spor",
+   "url": "https://www.sozcu.com.tr/feeds-rss-category-spor",
+   "tur": "haber"
+  },
+  {
+   "ad": "CNN Türk · Spor",
+   "url": "https://www.cnnturk.com/feed/rss/spor/news",
+   "tur": "haber"
+  },
+  {
+   "ad": "Ajansspor",
+   "url": "https://www.ajansspor.com/rss",
+   "tur": "haber"
+  },
+  {
+   "ad": "DHA · Spor",
+   "liste": "https://www.dha.com.tr/haberleri/spor-haberleri",
+   "desen": "dha\\.com\\.tr/spor/[a-z0-9-]+-\\d{5,}$",
+   "tur": "haber"
+  },
+  {
+   "ad": "Cumhuriyet · Spor",
+   "url": "https://www.cumhuriyet.com.tr/rss/spor",
+   "tur": "haber"
+  },
+  {
+   "ad": "Yeni Şafak · Spor",
+   "url": "https://www.yenisafak.com/rss?xml=spor",
+   "tur": "haber"
+  },
+  {
+   "ad": "TFF (resmî)",
+   "liste": "https://www.tff.org/",
+   "desen": "(?i)tff\\.org/default\\.aspx\\?pageID=\\d+&(amp;)?ftxtID=\\d+",
+   "tur": "haber",
+   "resmi": true
+  },
+  {
+   "ad": "Galatasaray (resmî)",
+   "url": "https://www.galatasaray.org/xml/gs.rss",
+   "tur": "haber",
+   "resmi": true
+  },
+  {
+   "ad": "TVF · Filenin Sultanları (resmî)",
+   "liste": "https://tvf.org.tr/icerikler/haberler",
+   "desen": "tvf\\.org\\.tr/icerik/[a-z0-9-]+$",
+   "tur": "haber",
+   "resmi": true,
+   "zorunlu": "filenin sultanlar|a milli kadın|kadın a milli|kadın milli takım|milli takım"
+  },
+  {
+   "ad": "Fotomaç · Yazarlar",
+   "url": "https://www.fotomac.com.tr/rss/yazarlar.xml",
+   "tur": "yorum"
+  },
+  {
+   "ad": "Fanatik · Yazarlar",
+   "urls": [
+    "https://www.fanatik.com.tr/yazarlar"
+   ],
+   "desen": "fanatik\\.com\\.tr/yazarlar/[a-z0-9-]+/[a-z0-9-]+-\\d{5,8}$",
+   "tur": "yorum"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+data/cache.json*
+data/sunucu.log*
+data/tani
+araclar
+__pycache__
+node_modules
+ios
+android
+magaza
+*.tgz
+.DS_Store

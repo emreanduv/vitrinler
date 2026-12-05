@@ -1,0 +1,8 @@
+data/cache.json*
+data/tani
+__pycache__
+node_modules
+ios
+android
+*.tgz
+.DS_Store

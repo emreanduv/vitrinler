@@ -1,0 +1,23 @@
+{
+  "name": "firsat-akisi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fırsat Akışı — kampanya ve indirim haber merkezi (iOS + Android kabuğu, Capacitor)",
+  "scripts": {
+    "ikonlar": "capacitor-assets generate --ios --android --assetPath magaza/assets --iconBackgroundColor '#ed713c' --iconBackgroundColorDark '#ed713c' --splashBackgroundColor '#fbf7ef' --splashBackgroundColorDark '#0f2a30'",
+    "esitle": "cap sync",
+    "ios": "cap open ios",
+    "android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.5.3",
+    "@capacitor/core": "8.5.3",
+    "@capacitor/ios": "8.5.3",
+    "@capacitor/splash-screen": "8.0.2",
+    "@capacitor/status-bar": "8.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "3.0.5",
+    "@capacitor/cli": "8.5.3"
+  }
+}

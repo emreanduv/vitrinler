@@ -1,0 +1,11 @@
+{
+  "name": "Sümer Vitrini — Kil Tabletler",
+  "short_name": "Sümer Vitrini",
+  "description": "Sümer, Akad ve Babil kil tabletlerinden mitler, destanlar, ilahiler, yasalar ve mektuplar; Türkçe ve tek ekranda.",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf7ef",
+  "theme_color": "#132545",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

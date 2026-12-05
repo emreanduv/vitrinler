@@ -1,0 +1,8 @@
+# Render.com için (Blueprint). Ücretsiz plan uyuyor; kampanya taraması sürekli çalışmalı → en az "starter" plan.
+services:
+  - type: web
+    name: firsat-akisi
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    healthCheckPath: /saglik

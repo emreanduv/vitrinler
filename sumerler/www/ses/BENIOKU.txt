@@ -1,0 +1,9 @@
+Sesli okuma klasörü
+
+Buraya koyduğun ses dosyaları yayında kendiliğinden çalar:
+  • Tablet seslendirmesi: tabletin kimliği + .mp3   →  inanna-inis.mp3, gilgamis-huvava.mp3 …
+    (kimlikler data/tabletler.json'daki "id" alanı)
+  • Gılgamış dizisi: gilgamis-01.mp3 … gilgamis-12.mp3
+
+Ses varsa mesajın süresi sesin uzunluğuna göre uzar, satırlar yine sırayla iner.
+OBS'te tarayıcı kaynağının "Sesi OBS üzerinden kontrol et" kutusunu işaretlersen müzikten ayrı ses seviyesi verebilirsin.

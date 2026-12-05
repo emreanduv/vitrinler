@@ -1,0 +1,101 @@
+{
+  "_not": "'Efsane mi, Gerçek mi?' ara ekranı. hukum: gercek | kismen | efsane. Her iddia: ortaya atan kim, tabletler ne diyor, arkeoloji/bilim ne diyor. Yeni iddia eklemek için bir nesneyi kopyala.",
+  "efsaneler": [
+    {
+      "id": "nukleer-tufan", "hukum": "efsane",
+      "iddia": "Nuh tufanı aslında gelişmiş bir uygarlığı yok eden nükleer bir felaketti; biz o felaketten kurtulanların torunlarıyız.",
+      "kim": "İnternet ve 'kayıp uygarlık' belgeselleri",
+      "tablet": "Tabletler tufanı fırtına, sağanak ve kabaran sularla anlatır: 'Bütün fırtınalar bir arada esti; tufan yedi gün yedi gece ülkeyi süpürdü.' Ne ateşten ne zehirden ne de ışıktan söz edilir.",
+      "bilim": "Şuruppak, Kiş ve Ur kazılarında MÖ 2900 civarına tarihlenen kalın taşkın katmanları bulundu: büyük nehir taşkınları. Nükleer bir olayın izi olacak radyoaktif katman ya da camlaşmış toprak hiçbir kazıda yok. İnsanın evrimi ise fosil ve DNA kanıtlarıyla çok sağlam biçimde biliniyor.",
+      "kisaca": "Tufan öyküsü büyük ihtimalle gerçek taşkınların kolektif hafızası."
+    },
+    {
+      "id": "anunnaki-nibiru", "hukum": "efsane",
+      "iddia": "Anunnaki'ler, Nibiru adlı 12. gezegenden Dünya'ya gelen uzaylılardı.",
+      "kim": "Zecharia Sitchin, 'On İkinci Gezegen' (1976)",
+      "tablet": "Anunnaki, 'An'ın soyundan gelenler' demektir: tanrılar meclisinin adı. Babil gökbiliminde 'Nibiru' bir gezegen değil, gökte bir 'geçit noktası'dır ve çoğu metinde Jüpiter'le, yani Marduk'un yıldızıyla ilişkilendirilir.",
+      "bilim": "Sitchin Sümerce bilmiyordu; Asurologlar onun okumalarının hiçbirini kabul etmez. Güneş Sistemi'nde ikinci bir 'Nibiru' gezegeni olsaydı yüz yıllık teleskop gözlemlerinde çoktan görülürdü.",
+      "kisaca": "Anunnaki: uzaylılar değil, tanrılar meclisi."
+    },
+    {
+      "id": "tufan-en-eski", "hukum": "gercek",
+      "iddia": "Tufan öyküsünün bilinen en eski yazılı biçimi Mezopotamya'dadır.",
+      "kim": "Asurologlar (George Smith, 1872'den beri)",
+      "tablet": "Sümerce Ziusudra öyküsü, Akadca Atrahasis Destanı (MÖ 1640 civarı kopyası) ve Gılgamış'ın XI. tableti: gemi, hayvanlar, karaya oturma ve salınan kuşlar burada da var.",
+      "bilim": "Bu tabletler, bilinen tufan anlatılarının en eski yazılı kopyalarıdır. Ortak motifler, anlatıların bölgede yüzyıllarca dolaştığını gösterir.",
+      "kisaca": "Evet: en eski yazılı tufan, kil tablette."
+    },
+    {
+      "id": "sumerce-turkce", "hukum": "efsane",
+      "iddia": "Sümerce, Türkçenin atasıdır.",
+      "kim": "Türkiye'de yaygın bir görüş; bazı kelime benzerliklerine dayanır",
+      "tablet": "Sümerce sondan eklemeli bir dildir; Türkçe de öyle. Bu yapısal benzerlik dikkat çeker ve bazı kelimelerde ses benzerlikleri öne sürülmüştür.",
+      "bilim": "Dilbilimciler Sümerceyi bilinen hiçbir dille akraba olmayan 'yalıtık dil' sayar. Sondan eklemelilik dünyada çok yaygındır: Japonca, Fince, Baskça da sondan eklemelidir. Ses benzerlikleri düzenli ses denklikleriyle kanıtlanamadığı için tesadüf kabul edilir.",
+      "kisaca": "Yapı benziyor, akrabalık kanıtlanmış değil."
+    },
+    {
+      "id": "altmislik", "hukum": "gercek",
+      "iddia": "Bir dakikanın 60 saniye, bir saatin 60 dakika olması Mezopotamya'dan gelir.",
+      "kim": "Bilim tarihçileri",
+      "tablet": "Sümer ve Babil kâtipleri 60 tabanlı sayı sistemiyle hesap yaptı; matematik ve gökbilim tabletleri bu sistemle yazıldı.",
+      "bilim": "Yunan gökbilimciler Babil'in 60'lık hesabını devraldı; açı ölçüsündeki derece, dakika, saniye ve saat bölümleri bu mirastır.",
+      "kisaca": "Evet: saatine her baktığında bir Babil hesabı görüyorsun."
+    },
+    {
+      "id": "genetik", "hukum": "efsane",
+      "iddia": "Sümer tabletleri, insanın genetik mühendislikle yaratıldığını yazar.",
+      "kim": "Antik astronot kuramcıları",
+      "tablet": "Atrahasis'te ana tanrıça Nintu, kili öldürülen bir tanrının kanı ve tanrıların tükürüğüyle karıştırır; insan böyle doğar. Bu bir yaratılış mitidir: kil, kan ve tanrısal soluk.",
+      "bilim": "Metinde laboratuvar, hücre ya da kalıtım kavramı yoktur; 'genetik' okuması modern bir yorumdur. Benzer 'çamurdan yaratılış' mitleri dünyanın birçok kültüründe var.",
+      "kisaca": "Kil ve kan: mit evet, laboratuvar hayır."
+    },
+    {
+      "id": "gilgamis-gercek", "hukum": "kismen",
+      "iddia": "Gılgamış gerçekten yaşamış bir kraldı.",
+      "kim": "Tarihçiler arasında yaygın görüş",
+      "tablet": "Sümer Kral Listesi onu Uruk kralı sayar. 'Gılgamış ve Aga' öyküsündeki Kiş kralı Enmebaragesi'nin adı ise o döneme ait gerçek bir yazıtta geçer.",
+      "bilim": "Gılgamış'ın kendi döneminden kalma bir yazıt henüz bulunmadı. Büyük ihtimalle MÖ 2700 civarında Uruk'ta hüküm sürmüş gerçek bir kral; ama 126 yıl yaşaması ve tanrılarla maceraları efsane.",
+      "kisaca": "Kral muhtemelen gerçek, maceralar efsane."
+    },
+    {
+      "id": "babil-kulesi", "hukum": "kismen",
+      "iddia": "Babil Kulesi gerçekten vardı.",
+      "kim": "Tevrat anlatısı ve arkeologlar",
+      "tablet": "Babil'deki Marduk tapınağının yanında 'Etemenanki', yani 'Gök ile Yerin Temeli Evi' adlı dev bir ziggurat vardı; yazıtlar Nebukadnezar'ın onu yeniden yükselttiğini anlatır.",
+      "bilim": "Etemenanki'nin temelleri bugün Babil'de görülebilir; yüksekliğinin 90 metreyi bulmuş olabileceği düşünülür. Tevrat'taki öyküyle bağı akla yatkın, ama 'dillerin karışması' kısmı bir anlatıdır.",
+      "kisaca": "Kule gerçek bir zigguratti; öykü sonradan örüldü."
+    },
+    {
+      "id": "goze-goz", "hukum": "efsane",
+      "iddia": "'Göze göz, dişe diş' kuralı ilk kez Tevrat'ta geçer.",
+      "kim": "Yaygın inanış",
+      "tablet": "Hammurabi Yasaları §196: 'Bir adam bir soylunun gözünü çıkarırsa, onun da gözünü çıkaracaklar.' Ondan da önce Ur-Nammu Yasaları aynı suç için para cezası öngörüyordu.",
+      "bilim": "Hammurabi steli MÖ 1754 civarına tarihlenir; Tevrat'ın yazıya geçirildiği dönemden yüzyıllarca eskidir. Kural Mezopotamya hukuk geleneğinde zaten vardı.",
+      "kisaca": "Kural Babil'de, Tevrat'tan çok önce yazılıydı."
+    },
+    {
+      "id": "bira-maas", "hukum": "kismen",
+      "iddia": "Sümerlerde maaşlar birayla ödenirdi.",
+      "kim": "Popüler tarih içerikleri",
+      "tablet": "Tapınak ve saray kayıtlarında işçilere günlük arpa, ekmek ve bira payı verildiği yazılıdır. Bira, besleyici ve temiz bir içecek olarak günlük yiyeceğin parçasıydı.",
+      "bilim": "Doğru olan şu: ücretlerin önemli bir kısmı arpa ve bira gibi ayni paylarla ödenirdi. Ama tek ödeme biçimi değildi: arpa ve gümüş de ölçü ve ödeme aracıydı.",
+      "kisaca": "Bira payı vardı; ama maaşın tamamı değildi."
+    },
+    {
+      "id": "teker", "hukum": "kismen",
+      "iddia": "Tekerleği Sümerler icat etti.",
+      "kim": "Ders kitapları",
+      "tablet": "Ur sancağında ve Sümer resimlerinde dört tekerlekli savaş arabaları görülür; çivi yazısının ilk işaretleri arasında araba resmi de vardır.",
+      "bilim": "Bilinen en eski tekerlekli araç izleri MÖ 3500 civarında hem Mezopotamya'da hem Avrupa'da hem de Kafkasya'da neredeyse aynı anda belirir. Çömlekçi çarkı ise Mezopotamya'da daha eskidir.",
+      "kisaca": "Öncülerdendiler, ama tek mucit olmayabilirler."
+    },
+    {
+      "id": "gezegenler", "hukum": "kismen",
+      "iddia": "Sümerler Güneş Sistemi'ndeki bütün gezegenleri biliyordu.",
+      "kim": "Antik astronot kuramcıları ('VA 243 mührü')",
+      "tablet": "Mezopotamya gökbilimcileri çıplak gözle görülen beş gezegeni (Merkür, Venüs, Mars, Jüpiter, Satürn), Güneş'i ve Ay'ı izledi. Sitchin'in 'Güneş Sistemi' dediği mühürdeki simge aslında bir yıldız simgesidir.",
+      "bilim": "Uranüs ve Neptün teleskopsuz bilinemez ve yazıtlarda geçmez. Ama Babil gökbilimi gerçekten çok ileriydi: MÖ 350-50 arasına ait tabletlerde Jüpiter'in hareketinin geometrik yöntemle hesaplandığı görülür.",
+      "kisaca": "Bütün gezegenler hayır; ama gökbilimleri gerçekten ileriydi."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "_not": "Canlı kaynaklar. 'bugun' = Türkçe Vikipedi'nin günün sayfasından 'Tarihte Bugün' soruları (günde 1). 'wikidata' = ülke, başkent ve bayrak soruları (CC0, günde 1). 'ingilizce' = Open Trivia DB'den İngilizce 'World Quiz' turu (CC BY-SA 4.0, 2 saatte 1; istemezsen false yap). 'gundem' = bilim, keşif ve kültür haberleri (RSS, 30 dk): yalnız başlığında ya da özetinde 'anahtarlar' geçenler, 'hassas' kelimeler geçenler asla. robots.txt izin vermezse kaynak atlanır.",
+ "bugun": true,
+ "wikidata": true,
+ "ingilizce": true,
+ "anahtarlar": ["bilim insanları", "bilim insanı", "keşfedildi", "keşif", "nobel", "dünya rekoru", "guinness", "arkeolog", "kazı çalışma", "antik kent", "fosil", "teleskop", "uzay", "nasa", "uydu", "gezegen", "astronot", "ay'a", "müze", "unesco", "dünya mirası", "kütüphane", "bilgi yarışması", "olimpiyat", "tübitak", "teknofest", "sözlük", "türk dil kurumu", "türk tarih kurumu", "yapay zeka", "robot"],
+ "hassas": ["öldü", "ölüm", "ölü", "hayatını kaybetti", "cinayet", "saldırı", "terör", "katliam", "suikast", "idam", "intihar", "patlama", "kaza", "bomba", "yaralı", "savaş uçağı", "füze", "seçim", "parti", "milletvekili", "bakan", "cumhurbaşkanı", "mahkeme", "tutuklandı", "gözaltı", "protesto", "darbe", "deprem", "yangın", "sel"],
+ "kaynaklar": [
+  {"ad": "AA · Bilim-Teknoloji", "url": "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji", "dil": "tr"},
+  {"ad": "AA · Kültür-Sanat", "url": "https://www.aa.com.tr/tr/rss/default?cat=kultur-sanat", "dil": "tr"},
+  {"ad": "TRT Haber · Bilim-Teknoloji", "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss", "dil": "tr"},
+  {"ad": "TRT Haber · Kültür-Sanat", "url": "https://www.trthaber.com/kultur_sanat_articles.rss", "dil": "tr"},
+  {"ad": "Habertürk · Teknoloji", "url": "https://www.haberturk.com/rss/teknoloji.xml", "dil": "tr"},
+  {"ad": "CNN Türk · Bilim-Teknoloji", "url": "https://www.cnnturk.com/feed/rss/bilim-teknoloji/news", "dil": "tr"},
+  {"ad": "NTV · Teknoloji", "url": "https://www.ntv.com.tr/teknoloji.rss", "dil": "tr"}
+ ]
+}

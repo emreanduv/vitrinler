@@ -1,0 +1,14 @@
+# Fly.io için:  fly launch --copy-config --no-deploy  →  fly deploy
+app = "borsa-akisi"
+primary_region = "fra"
+
+[http_service]
+  internal_port = 8766
+  force_https = true
+  auto_stop_machines = "off"     # fiyat ve haber döngüsü sürekli çalışmalı
+  min_machines_running = 1
+
+[[http_service.checks]]
+  path = "/saglik"
+  interval = "60s"
+  timeout = "5s"

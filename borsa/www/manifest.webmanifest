@@ -1,0 +1,11 @@
+{
+  "name": "Borsa Vitrini — BIST Haber Merkezi",
+  "short_name": "Borsa Vitrini",
+  "description": "Borsa İstanbul hisseleri, uzman analizleri ve piyasa haberleri; menajerlik oyunu tadında.",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf7ef",
+  "theme_color": "#123036",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

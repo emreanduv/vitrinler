@@ -1,0 +1,7 @@
+data/cache.json
+data/cache.json.tmp
+__pycache__/
+.DS_Store
+node_modules/
+*.tgz
+data/sunucu.log*

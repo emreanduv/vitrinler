@@ -1,0 +1,8 @@
+# Render.com için (Blueprint). Ücretsiz plan uyuyor; skor döngüsü sürekli çalışmalı → en az "starter" plan.
+services:
+  - type: web
+    name: futbol-akisi
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    healthCheckPath: /saglik

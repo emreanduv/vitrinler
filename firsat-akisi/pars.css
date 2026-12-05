@@ -1,0 +1,97 @@
+/* Fırsat Akışı — yayın maskotu Pars ve tam ekran canlandırmaları (yalnız yayın düzeni) */
+#parsStage{position:fixed;inset:0;pointer-events:none;z-index:10050}
+#parsStage[hidden]{display:none}
+.pars{position:absolute;left:0;top:0;--ph:110px;height:var(--ph);width:calc(var(--ph) * 200 / 150);will-change:transform;transition:opacity .4s}
+.pars-sprite{width:100%;height:100%;transform-origin:50% 90%}
+.pars-sprite.flip{transform:scaleX(-1)}
+.pars-svg{width:100%;height:100%;overflow:visible;display:block;filter:drop-shadow(0 6px 8px #3a22102e)}
+.pars-svg .p-leg{transform-box:fill-box;transform-origin:50% 8%}
+.pars-svg .p-tail{transform-box:fill-box;transform-origin:95% 95%;animation:parsTail 2.4s ease-in-out infinite}
+.pars-svg .p-head{transform-box:fill-box;transform-origin:50% 90%;animation:parsHead 3.2s ease-in-out infinite}
+.pars-svg .p-eyes{transform-box:fill-box;transform-origin:50% 50%;animation:parsBlink 4.6s infinite}
+.pars-svg .p-scarf-tail{transform-box:fill-box;transform-origin:80% 0;animation:parsScarf 1.1s ease-in-out infinite}
+/* yürüyüş */
+.pars.walking .p-leg-ff,.pars.walking .p-leg-bb{animation:parsLegA .52s ease-in-out infinite}
+.pars.walking .p-leg-fb,.pars.walking .p-leg-bf{animation:parsLegB .52s ease-in-out infinite}
+.pars.walking .p-body,.pars.walking .p-head,.pars.walking .p-scarf{animation:parsBob .26s ease-in-out infinite alternate}
+.pars.walking .p-shadow{animation:parsShadow .26s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 50%}
+/* zıplayarak giriş */
+.pars.jump .pars-svg{animation:parsJump .6s cubic-bezier(.3,1.6,.5,1)}
+/* ara ekranda sevinç */
+.pars.cheer .pars-svg{animation:parsCheer .9s ease-in-out infinite}
+.pars.cheer .p-tail{animation-duration:.8s}
+@keyframes parsLegA{0%,100%{transform:rotate(24deg)}50%{transform:rotate(-24deg)}}
+@keyframes parsLegB{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(24deg)}}
+@keyframes parsBob{to{transform:translateY(-3px)}}
+@keyframes parsShadow{to{transform:scaleX(.9)}}
+@keyframes parsTail{0%,100%{transform:rotate(0)}50%{transform:rotate(-14deg)}}
+@keyframes parsHead{0%,100%{transform:rotate(0)}50%{transform:rotate(4deg)}}
+@keyframes parsBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes parsScarf{0%,100%{transform:rotate(0)}50%{transform:rotate(12deg)}}
+@keyframes parsJump{0%{transform:translateY(-55%) scale(.6);opacity:0}60%{transform:translateY(4%) scale(1.06,.94);opacity:1}100%{transform:none}}
+@keyframes parsCheer{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-16%) rotate(-5deg)}60%{transform:translateY(0) rotate(4deg)}}
+
+/* konuşma balonu */
+.pars-bubble{position:absolute;bottom:34%;white-space:nowrap;background:#fff;color:#173b40;border:3px solid #173b40;border-radius:18px;padding:.32em .8em;
+  font:900 clamp(18px,min(1.5vw,2.6vh),30px)/1.15 'DM Sans',Arial,sans-serif;letter-spacing:.2px;box-shadow:0 6px 0 #173b40;opacity:0}
+.pars-bubble.side-right{left:88%}
+.pars-bubble.side-left{right:88%}
+.pars-bubble::after{content:'';position:absolute;bottom:-12px;width:18px;height:18px;background:#fff;border-right:3px solid #173b40;border-bottom:3px solid #173b40}
+.pars-bubble.side-right::after{left:16px;transform:skewX(30deg) rotate(45deg)}
+.pars-bubble.side-left::after{right:16px;transform:skewX(-30deg) rotate(45deg)}
+.pars-bubble.pop{animation:parsPop .45s cubic-bezier(.3,1.7,.5,1) forwards}
+@keyframes parsPop{0%{opacity:0;transform:scale(.4) translateY(14px)}100%{opacity:1;transform:none}}
+
+/* konfeti */
+.pars-confetti{position:fixed;z-index:10051;width:12px;height:16px;border-radius:2px;pointer-events:none;animation:parsConfetti 2.2s cubic-bezier(.2,.7,.4,1) forwards}
+.pars-confetti:nth-child(3n){border-radius:50%;width:11px;height:11px}
+@keyframes parsConfetti{0%{transform:translate(0,0) rotate(0);opacity:1}25%{transform:translate(calc(var(--dx) * .5),-120px) rotate(calc(var(--rot) * .3))}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
+
+/* logo: yayında “F” yerine Pars’ın yüzü */
+.brand-pars{display:none}
+body.broadcast-mode .brand-mark{display:none!important}
+body.broadcast-mode .brand-pars{display:grid;place-items:center;width:clamp(58px,6.6vh,80px);height:clamp(58px,6.6vh,80px);border-radius:22%;
+  background:radial-gradient(circle at 35% 30%,#ff9a52,#ed713c 60%,#c9541f);box-shadow:0 4px 0 #9c3f14,0 8px 18px #ed713c55;overflow:hidden;animation:parsLogo 6s ease-in-out infinite}
+body.broadcast-mode .brand-pars svg{width:92%;height:92%;margin-top:6%}
+@keyframes parsLogo{0%,86%,100%{transform:rotate(-4deg)}90%{transform:rotate(6deg) scale(1.06)}94%{transform:rotate(-8deg)}}
+
+/* müzik rozeti: yalnız hareketli ekolayzer, yazı yok */
+.music-badge b{display:none!important}
+body.broadcast-mode .music-badge{padding:6px 14px!important;gap:4px!important;background:linear-gradient(135deg,#173b40,#245a60)!important;box-shadow:0 0 0 2px #ffd23f55,0 0 18px #ffd23f44}
+body.broadcast-mode .music-badge i{width:6px!important}
+.music-badge i:nth-child(1){background:#ffd23f}.music-badge i:nth-child(2){background:#ed713c}.music-badge i:nth-child(3){background:#ff5a5f}.music-badge i:nth-child(4){background:#7ee0c3}
+body.broadcast-mode .music-badge i:nth-child(1){animation-duration:.8s}body.broadcast-mode .music-badge i:nth-child(2){animation-duration:.62s}
+body.broadcast-mode .music-badge i:nth-child(3){animation-duration:.95s}body.broadcast-mode .music-badge i:nth-child(4){animation-duration:.7s}
+
+/* kartlar: sağdan/soldan kayarak gelsin, fırsat tutarında ışık süzülsün */
+body.broadcast-mode .feed .deal-card:nth-child(odd){animation:parsCardL .7s cubic-bezier(.2,.9,.3,1.15) both}
+body.broadcast-mode .feed .deal-card:nth-child(even){animation:parsCardR .7s .12s cubic-bezier(.2,.9,.3,1.15) both}
+@keyframes parsCardL{from{opacity:0;transform:translateX(-70px) rotate(-1deg)}to{opacity:1;transform:none}}
+@keyframes parsCardR{from{opacity:0;transform:translateX(70px) rotate(1deg)}to{opacity:1;transform:none}}
+body.broadcast-mode .deal-value>b{display:inline-block;transform-origin:left center;animation:parsOfferIn .6s .35s cubic-bezier(.3,1.6,.5,1) both,parsGlow 3.2s 1.2s ease-in-out infinite}
+@keyframes parsGlow{0%,70%,100%{text-shadow:0 0 0 transparent}82%{text-shadow:0 0 18px #ffb34788,0 0 2px #ffcf8a}}
+@keyframes parsOfferIn{from{transform:scale(.7);opacity:0}to{transform:none;opacity:1}}
+body.broadcast-mode .countdown-hot{display:inline-block;animation:parsUrgent 1.4s ease-in-out infinite}
+@keyframes parsUrgent{50%{transform:scale(1.07);filter:brightness(1.15)}}
+
+@media (prefers-reduced-motion:reduce){
+  .pars *,.pars-svg *,.brand-pars,.pars-confetti,body.broadcast-mode .deal-value>b,body.broadcast-mode .feed .deal-card{animation:none!important}
+}
+
+/* müzik sembolü: nota + 5 çubuklu ekolayzer, büyük ve belirgin */
+.music-badge .mb-note{display:none}
+body.broadcast-mode .music-badge{height:clamp(46px,5.4vh,60px)!important;padding:6px 18px 8px 14px!important;gap:5px!important;align-items:flex-end!important}
+body.broadcast-mode .music-badge .mb-note{display:inline-block;font-size:clamp(34px,4vh,46px)!important;line-height:1;font-weight:900;font-style:normal;color:#ffd23f;margin-right:8px;align-self:center;animation:mbNote 1.2s ease-in-out infinite}
+body.broadcast-mode .music-badge i{width:7px!important;border-radius:3px}
+body.broadcast-mode .music-badge i:nth-child(2){height:18px!important}body.broadcast-mode .music-badge i:nth-child(3){height:30px!important}
+body.broadcast-mode .music-badge i:nth-child(4){height:22px!important}body.broadcast-mode .music-badge i:nth-child(5){height:26px!important}body.broadcast-mode .music-badge i:nth-child(6){height:16px!important;background:#ffd23f}
+body.broadcast-mode .music-badge i:nth-child(6){animation-duration:.75s;animation-delay:-.4s}
+@keyframes mbNote{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-4px) rotate(8deg)}}
+
+/* klasik yayın düzeninde de imza */
+.music-badge .m-sig{display:none}
+body.broadcast-mode .music-badge .m-sig{display:inline-block;align-self:center;margin-left:12px;padding-left:12px;border-left:2px solid #ffffff33;font:400 26px/1 'Pacifico','Brush Script MT',cursive;color:#fff;text-shadow:0 0 10px #ffd23f88;transform:rotate(-4deg);white-space:nowrap}
+
+.pars-svg .p-nut{transform-box:fill-box;transform-origin:50% 50%;animation:parsNut 1.4s ease-in-out infinite}
+@keyframes parsNut{50%{transform:rotate(-10deg) translateY(-2px)}}
+.pars.walking .p-nut{animation-duration:.52s}

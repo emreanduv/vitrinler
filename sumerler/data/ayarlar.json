@@ -1,0 +1,54 @@
+{
+ "_not": "Canlı yayın etkileşimi. YouTube sohbetini bağlamak için: Google Cloud Console'da 'YouTube Data API v3' için bir API anahtarı al, apiKey'e yaz; canlı yayın açılınca yayının video kimliğini (youtube.com/watch?v=BURASI) videoId'ye yaz ve sunucuyu yeniden başlat. Bağlanmazsa yayın etkilenmez; isimleri ve oyları kontrol panelinden (http://127.0.0.1:8768/panel.html) elle girebilirsin.",
+ "youtube": {
+  "apiKey": "",
+  "videoId": "",
+  "yoklamaSaniye": 20
+ },
+ "komutlar": {
+  "isim": [
+   "!isim",
+   "!ad",
+   "!adım"
+  ],
+  "oy": [
+   "!oy"
+  ]
+ },
+ "isim": {
+  "enUzun": 16,
+  "yasakli": [
+   "amk",
+   "aq",
+   "sik",
+   "siktir",
+   "amına",
+   "orospu",
+   "piç",
+   "pic",
+   "yarrak",
+   "yarak",
+   "göt",
+   "got",
+   "oç",
+   "ibne",
+   "pezevenk",
+   "kahpe",
+   "yavşak",
+   "yavsak",
+   "şerefsiz",
+   "serefsiz",
+   "gerizekalı",
+   "salak",
+   "aptal",
+   "mal",
+   "dangalak",
+   "puşt",
+   "pust",
+   "kaltak",
+   "fuck",
+   "shit",
+   "bitch"
+  ]
+ }
+}

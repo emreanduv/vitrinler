@@ -1,0 +1,11 @@
+Sesli sunuculuk (isteğe bağlı)
+
+Bu klasöre bir sorunun kimliğiyle aynı adda ses dosyası koyarsan, yayın o soruyu açarken sesi çalar.
+Kimlikler data/sorular.json'daki "id" alanıdır. Örnekler:
+
+  tr01.mp3   → İstanbul hangi yıl fethedildi?
+  ty02.mp3   → İstiklal Marşı'nın şairi kimdir?
+  bl16.mp3   → Ay'a ayak basan ilk insan kimdir?
+
+mp3, m4a, ogg ve wav olur. Radyo ve tiyatro sesinle "Sıradaki soru… 50.000 puan için…" diye okuman,
+yayını bir yarışma programına dönüştürecek en güçlü dokunuş olur.

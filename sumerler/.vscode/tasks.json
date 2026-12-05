@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "𒀭 Sümer Akışı: başlat (canlı kaynaklar)", "type": "shell", "command": "python3 server.py", "options": { "cwd": "${workspaceFolder}" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "𒀭 Sümer Akışı: demo (internetsiz)", "type": "shell", "command": "python3 server.py --demo", "options": { "cwd": "${workspaceFolder}" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "🩺 Kaynakları test et", "type": "shell", "command": "python3 araclar/tani.py", "options": { "cwd": "${workspaceFolder}" }, "problemMatcher": [] },
+    { "label": "🛑 8768 portunu kapat", "type": "shell", "command": "kill $(lsof -t -i:8768) || true", "problemMatcher": [] }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "_not": "'Bugün ve O Gün': günün gerçek haber başlıklarını 4.000 yıllık bir satırla eşleştirir. anahtarlar: başlıkta geçmesi gereken kelime kökleri (küçük harf, Türkçe karakterli ya da karaktersiz fark etmez). tablet + satir: data/tabletler.json'daki tablet kimliği ve satır sırası (0'dan başlar). 'hassas' listesindeki kelimeler geçen başlıklar ASLA eşleştirilmez (ölüm, kaza, şiddet vb.).",
+  "hassas": ["öl", "ölü", "ölüm", "hayatını kaybet", "can verdi", "cinayet", "şehit", "yaralı", "kaza", "intihar", "taciz", "istismar", "tecavüz", "saldırı", "bomba", "patlama", "terör", "vefat", "cenaze", "katliam", "kayıp", "göçük", "enkaz", "boğul", "darp", "bıçak", "silah", "kurşun", "esir", "rehine"],
+  "kurallar": [
+    {"anahtarlar": ["vergi", "gelir idaresi", "harç", "ötv", "kdv"], "tablet": "atasozleri", "satir": 0, "kopru": "Vergi, insanlığın en eski derdi:"},
+    {"anahtarlar": ["tüketici", "şikayet", "ayıplı", "iade", "müşteri hizmet"], "tablet": "ea-nasir", "satir": 3, "kopru": "MÖ 1750'de Ur'lu Nanni de aynı öfkeyle yazmıştı:"},
+    {"anahtarlar": ["sel", "taşkın", "sağanak", "su baskın", "fırtına", "meteoroloji"], "tablet": "tufan-sumer", "satir": 4, "kopru": "Mezopotamya'nın en eski kâbusu da suydu:"},
+    {"anahtarlar": ["okul", "öğrenci", "öğretmen", "sınav", "lgs", "yks", "karne"], "tablet": "okul-gunleri", "satir": 0, "kopru": "4.000 yıl önce de bir öğrenci okula böyle gidiyordu:"},
+    {"anahtarlar": ["bira", "alkol", "rakı", "şarap"], "tablet": "ninkasi", "satir": 6, "kopru": "Biranın ilk övgüsü bir tanrıçaya yazıldı:"},
+    {"anahtarlar": ["kanun", "yasa teklif", "mahkeme", "yargıtay", "anayasa", "ceza"], "tablet": "ur-nammu", "satir": 1, "kopru": "Bilinen en eski yasa, İstanbul'daki bir tablette:"},
+    {"anahtarlar": ["müteahhit", "yapı denetim", "kaçak yapı", "imar", "kentsel dönüşüm", "bina"], "tablet": "hammurabi", "satir": 5, "kopru": "Babil'de yapı ustasının sorumluluğu taşa kazınmıştı:"},
+    {"anahtarlar": ["maraton", "koşu", "ultra"], "tablet": "sulgi-a", "satir": 3, "kopru": "Tarihin ilk ultra maratoncusu bir kraldı:"},
+    {"anahtarlar": ["düğün", "evlilik", "nişan", "aşk", "sevgililer"], "tablet": "ask-siiri", "satir": 0, "kopru": "Bilinen en eski aşk şiiri İstanbul'da duruyor:"},
+    {"anahtarlar": ["kuraklık", "baraj", "su kesinti", "doluluk", "susuzluk"], "tablet": "enki-ninhursag", "satir": 4, "kopru": "Sümer cenneti Dilmun'un da tek eksiği suydu:"},
+    {"anahtarlar": ["yapay zeka", "yapay zekâ", "teknoloji", "internet", "uydu", "iletişim"], "tablet": "enmerkar-aratta", "satir": 3, "kopru": "İlk iletişim devrimi de bir kil parçasıyla başladı:"},
+    {"anahtarlar": ["seçim", "meclis", "milletvekili", "referandum", "oylama"], "tablet": "gilgamis-aga", "satir": 3, "kopru": "Uruk'ta da karar meclislere sorulurdu:"},
+    {"anahtarlar": ["kitap", "yazar", "edebiyat", "roman", "şiir", "ödül"], "tablet": "enheduanna-ninmesara", "satir": 3, "kopru": "Adı bilinen ilk yazar bir kadındı:"},
+    {"anahtarlar": ["anne", "anneler"], "tablet": "ludingira-anne", "satir": 2, "kopru": "4.000 yıllık bir oğul, annesini böyle anlatıyordu:"},
+    {"anahtarlar": ["yalan", "dezenformasyon", "sahte haber", "iftira"], "tablet": "atasozleri", "satir": 5, "kopru": "Sümer kâtipleri yalanın bedelini biliyordu:"},
+    {"anahtarlar": ["buğday", "arpa", "ekmek", "hasat", "tahıl", "çiftçi"], "tablet": "kusim", "satir": 5, "kopru": "Yazı, tam da bunun için doğdu:"},
+    {"anahtarlar": ["tutulma", "dolunay", "süper ay", "gökyüzü", "meteor", "astronomi"], "tablet": "enuma-elis", "satir": 7, "kopru": "Babilliler göğün düzenini böyle anlatıyordu:"},
+    {"anahtarlar": ["zam", "enflasyon", "fiyat", "pahalı"], "tablet": "ea-nasir", "satir": 5, "kopru": "Kalitesiz mala pahalı fiyat: MÖ 1750'de de vardı:"},
+    {"anahtarlar": ["arkeoloji", "kazı", "antik kent", "höyük", "müze"], "tablet": "kral-listesi", "satir": 0, "kopru": "Topraktan çıkan her şey bir hikâyeyle başlar:"},
+    {"anahtarlar": ["iklim", "mevsim", "sonbahar", "kış", "kar yağışı", "sıcak hava"], "tablet": "yaz-kis", "satir": 0, "kopru": "Sümerlerde mevsimler bile tartışırdı:"},
+    {"anahtarlar": ["göç", "sürgün", "mülteci", "memleket"], "tablet": "enheduanna-ninmesara", "satir": 4, "kopru": "İlk yazar da yurdundan sürülmüştü:"},
+    {"anahtarlar": ["dostluk", "kardeşlik", "barış", "uzlaşı"], "tablet": "atasozleri", "satir": 2, "kopru": "Bir Sümer atasözü der ki:"},
+    {"anahtarlar": ["obezite", "diyet", "beslenme"], "tablet": "atasozleri", "satir": 4, "kopru": "Sümer kâtiplerinin sağlık öğüdü:"},
+    {"anahtarlar": ["tapu", "tarla", "arazi", "sınır"], "tablet": "suruppak-ogutleri", "satir": 3, "kopru": "Dünyanın en eski öğütlerinden biri:"}
+  ],
+  "kaynaklar": [
+    {"ad": "AA · Güncel", "url": "https://www.aa.com.tr/tr/rss/default?cat=guncel"},
+    {"ad": "AA · Ekonomi", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"},
+    {"ad": "AA · Bilim", "url": "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji"},
+    {"ad": "TRT Haber · Gündem", "url": "https://www.trthaber.com/gundem_articles.rss"},
+    {"ad": "TRT Haber · Ekonomi", "url": "https://www.trthaber.com/ekonomi_articles.rss"},
+    {"ad": "TRT Haber · Bilim", "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss"},
+    {"ad": "Sabah · Gündem", "url": "https://www.sabah.com.tr/rss/gundem.xml"},
+    {"ad": "Habertürk · Gündem", "url": "https://www.haberturk.com/rss/gundem.xml"},
+    {"ad": "Sözcü · Gündem", "url": "https://www.sozcu.com.tr/feeds-rss-category-gundem"},
+    {"ad": "CNN Türk · Türkiye", "url": "https://www.cnnturk.com/feed/rss/turkiye/news"}
+  ]
+}

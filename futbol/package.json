@@ -1,0 +1,23 @@
+{
+  "name": "futbol-akisi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Futbol Vitrini — canlı skor merkezi (iOS + Android kabuğu, Capacitor)",
+  "scripts": {
+    "ikonlar": "capacitor-assets generate --ios --android --assetPath magaza/assets --iconBackgroundColor '#12352a' --iconBackgroundColorDark '#12352a' --splashBackgroundColor '#12352a' --splashBackgroundColorDark '#12352a'",
+    "esitle": "cap sync",
+    "ios": "cap open ios",
+    "android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.5.3",
+    "@capacitor/core": "8.5.3",
+    "@capacitor/ios": "8.5.3",
+    "@capacitor/splash-screen": "8.0.2",
+    "@capacitor/status-bar": "8.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "3.0.5",
+    "@capacitor/cli": "8.5.3"
+  }
+}

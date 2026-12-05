@@ -1,0 +1,12 @@
+{
+  "appId": "com.anduv.borsaakisi",
+  "appName": "Borsa Vitrini",
+  "webDir": "www",
+  "backgroundColor": "#123036",
+  "ios": { "contentInset": "never", "backgroundColor": "#123036" },
+  "android": { "backgroundColor": "#123036" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 900, "launchAutoHide": true, "backgroundColor": "#123036", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#123036", "overlaysWebView": true }
+  }
+}

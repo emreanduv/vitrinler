@@ -1,0 +1,12 @@
+{
+  "appId": "com.anduv.futbolakisi",
+  "appName": "Futbol Vitrini",
+  "webDir": "www",
+  "backgroundColor": "#12352a",
+  "ios": { "contentInset": "never", "backgroundColor": "#12352a" },
+  "android": { "backgroundColor": "#12352a" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 900, "launchAutoHide": true, "backgroundColor": "#12352a", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#12352a", "overlaysWebView": true }
+  }
+}

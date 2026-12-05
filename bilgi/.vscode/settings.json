@@ -1,0 +1,5 @@
+{
+  "files.associations": { "*.webmanifest": "json" },
+  "editor.wordWrap": "on",
+  "files.exclude": { "**/__pycache__": true, "data/cache.json": true, "data/lig.json": true }
+}

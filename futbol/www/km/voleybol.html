@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Futbol Vitrini · Voleybol canlandırma</title>
+<!-- Gerçek maç verisinden voleybol canlandırması (Futbol Vitrini Maç Kanalı) — Filenin Sultanları için hazır.
+     Beklenen veri: maç { sport:'voleybol', h/a { n, ab, c1, c2, sc: kazanılan set }, sets:[[25,21],[22,25],…] (son eleman süren set), st, lbl }
+     /km/voleybol.html?id=<maç no>&mod=ozet|canli&sure=270 · deneme: ?demo=1 · Bu bir canlandırmadır, gerçek görüntü değildir. Bir Mr. Anduv! yapımıdır. -->
+<link rel="stylesheet" href="salon.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div class="hud" id="hud"></div>
+<div class="ban" id="ban" hidden></div>
+<div class="camtag" id="camTag"></div>
+<script src="salon.js"></script>
+<script>
+(function(){
+  const { Q, g, P, poly, line, rand, clamp, lerp, SND } = SALON;
+  const KADIN = Q.get('erkek') !== '1';                                         // Filenin Sultanları öncelikli: varsayılan kadın voleybolu
+  const LX = 9, LY = 4.5, NET = KADIN ? 2.24 : 2.43;
+  const MOD = Q.get('mod') === 'canli' ? 'canli' : 'ozet', SURE = clamp(+Q.get('sure') || 270, 90, 900);
+  let T = [], PL = [], ball = { x:0, y:0, z:1, owner:null, fly:null }, rally = null, queue = [], over = false;
+  let pts = [0, 0], sets = [0, 0], setNo = 1, server = 0, tt = 0, cheer = 0, liveHold = false, FIN = null;
+
+  // ───────── oyuncular: her yarı sahada 6 kişi (ön hat 3, arka hat 3) ─────────
+  const SLOTS = [[2, -3], [1.6, 0], [2, 3], [6.2, -3], [6.6, 0], [6.2, 3]];
+  const sideOf = (ti) => (ti === 0 ? -1 : 1) * (setNo % 2 === 0 ? -1 : 1);       // takımın bulunduğu yarı (-1 sol, +1 sağ); her sette değişir
+  function makePlayers(){
+    PL = [];
+    for(let ti = 0; ti < 2; ti++) SLOTS.forEach((sl, i) => { const lk = SALON.looks(T[ti].name + i); const lib = i === 4, c1 = lib ? T[ti].c2 : T[ti].c1, c2 = lib ? T[ti].c1 : T[ti].c2;
+      PL.push({ ti, i, x:sideOf(ti) * sl[0], y:sl[1], tx:sideOf(ti) * sl[0], ty:sl[1], h:(i === 1 ? 1.93 : i === 4 ? 1.72 : 1.86) * (KADIN ? .97 : 1.05), c1, c2, c2s:SALON.lum(T[ti].c1) > 150 ? '#1d2a44' : T[ti].c1 === c1 ? SALON.shade(c1, -.35) : c2, socks:'#f2f2f2', shoe:ti ? '#f2f2f2' : '#2a2a2a', sleeve:true, pony:KADIN && (i + ti) % 3 !== 1, band:KADIN && i === 2 ? c2 : null,
+        skin:lk.skin, hair:lk.hair, no:String([7, 18, 10, 3, 2, 99][i]), pose:0, z:0, jump:0, dx:-sideOf(ti), dy:0, vx:0, vy:0, anim:0, up:0 }); });
+  }
+  const team = (ti) => PL.filter(p => p.ti === ti);
+  function home(p){ const s = sideOf(p.ti), sl = SLOTS[p.i]; return [s * sl[0], sl[1]]; }
+
+  // ───────── senaryo: sayı sırası ─────────
+  // Elimizde yalnız set skorları varsa her setin sayıları o skoru verecek biçimde dizilir (setin son sayısını kazanan alır);
+  // özet: her setten birkaç sayı oynanır, skor tabelası aradaki sayıları atlar.
+  function seqFor(h, a){
+    const win = h > a ? 0 : 1, arr = [];
+    let x = h - (win === 0 ? 1 : 0), y = a - (win === 1 ? 1 : 0);
+    while(x + y > 0){ const pick = Math.random() < x / (x + y) ? 0 : 1; if(pick === 0) x--; else y--; arr.push(pick); }
+    arr.push(win); return arr;
+  }
+  function buildOzet(e){
+    const S = e.sets || [], N = Math.max(12, Math.floor(SURE / 7)), per = Math.max(3, Math.floor(N / Math.max(1, S.length))), out = [];
+    S.forEach(([h, a], si) => {
+      const seq = seqFor(h, a), run = [0, 0], marks = [];
+      seq.forEach(w => { run[w]++; marks.push({ w, after:run.slice() }); });
+      // setin ilk sayısı, ortadan birkaçı ve son 2-3 sayı
+      const pick = new Set([0, seq.length - 1, seq.length - 2, seq.length - 3].filter(i => i >= 0));
+      while(pick.size < Math.min(per, seq.length)) pick.add(Math.floor(Math.random() * seq.length));
+      [...pick].sort((a, b) => a - b).forEach(i => out.push({ set:si + 1, ti:marks[i].w, after:marks[i].after, setEnd:i === seq.length - 1 }));
+    });
+    return out;
+  }
+
+  // ───────── ralli ─────────
+  // servis → karşılama → pas (manşet) → set (parmak pası) → smaç → (blok / savunma → karşı atak)… → sayı
+  function nextRally(){
+    let plan = queue.shift();
+    if(!plan){ if(MOD === 'ozet'){ finish(); return; } if(liveHold){ rally = null; return; } return void (rally = null); }
+    if(plan.set !== setNo){ setNo = plan.set; makePlayers(); pts = [0, 0]; SALON.banner(`${setNo}. SET`, `${T[0].short} ${sets[0]}-${sets[1]} ${T[1].short}`, null, 1800); SND.whistle(1); }
+    const exch = Math.random() < .5 ? 0 : (Math.random() * 3 | 0) + 1;
+    rally = { plan, ph:'serve', t:0, att:server, touches:0, exch };
+    PL.forEach(p => { const h = home(p); p.x = p.tx = h[0]; p.y = p.ty = h[1]; });
+    const sv = team(server).find(p => p.i === 5) || team(server)[0];
+    rally.sv = sv; sv.x = sideOf(server) * (LX + 1.2); sv.y = rand(-2, 2); sv.tx = sv.x; sv.ty = sv.y;
+    ball.owner = sv; ball.fly = null;
+  }
+  function fly(to, dur, apex, then){ ball.owner = null; ball.fly = { x0:ball.x, y0:ball.y, z0:ball.z, x1:to[0], y1:to[1], z1:to[2], t:0, d:dur, ap:apex, then }; }
+  function nearest(ti, x, y, not){ let b = null, bd = 1e9; for(const p of team(ti)){ if(p === not) continue; const d = Math.hypot(p.x - x, p.y - y); if(d < bd){ bd = d; b = p; } } return b; }
+  function step(dt){
+    tt += dt; cheer = Math.max(0, cheer - dt);
+    if(!rally){ if(!over && !liveHold && queue.length) nextRally(); moveAll(dt); updBall(dt); return; }
+    const r = rally; r.t += dt;
+    if(r.ph === 'serve' && r.t > 1.4){
+      const recv = 1 - r.att, s = sideOf(recv), tx = s * rand(4.5, 7.5), ty = rand(-3.5, 3.5);
+      r.sv.jump = .7; r.sv.pose = 3; SND.hit();
+      const rc = nearest(recv, tx, ty); rc.tx = tx; rc.ty = ty;
+      fly([tx, ty, .9], 1.15, 3.2, () => { r.sv.pose = 0; r.side = recv; dig(rc); });
+      r.ph = 'air';
+    }
+    moveAll(dt); updBall(dt);
+  }
+  // topu alan takımın üç vuruşu: karşılama → set → smaç
+  function dig(p){
+    const r = rally, ti = p.ti, s = sideOf(ti); SND.hit();
+    const setter = team(ti).find(q => q.i === 1); setter.tx = s * 1.2; setter.ty = .8;
+    fly([s * 1.2, .8, 2.2], .85, 1.6, () => {
+      SND.hit(); setter.pose = 3; setTimeout(() => { setter.pose = 0; }, 300);
+      const want = Math.random() < .5 ? 0 : 2, atk = team(ti).find(q => q.i === want) || team(ti)[0], ay = atk.ty;
+      atk.tx = s * 2.2; atk.ty = ay;
+      fly([s * 1.8, ay * .9, 3.1], .8, 1.4, () => spike(atk));
+    });
+  }
+  function spike(atk){
+    const r = rally, ti = atk.ti, s = sideOf(ti), def = 1 - ti, wins = r.plan.ti === ti;
+    atk.jump = .9; atk.pose = 3; SND.hit();
+    if(SALON.Q.get('kameralar') == null && r.exch === 0 && Math.random() < .5) SALON.cutTo(2, 2.6);
+    // ön hat bloğa çıkar
+    team(def).filter(q => q.i <= 2).forEach(q => { q.tx = -s * .6; q.ty = clamp(atk.y + (q.i - 1) * .9, -4, 4); q.jump = .75; q.pose = 3; setTimeout(() => { q.pose = 0; }, 600); });
+    setTimeout(() => { atk.pose = 0; }, 400);
+    const final = r.exch <= 0;
+    if(final && wins){
+      const tx = -s * rand(3, 8), ty = rand(-4, 4);
+      fly([tx, ty, 0], .45, .1, () => point(ti, tx, ty));
+    } else if(final && !wins){
+      // smaç auta gider ya da blokta kalır → sayı rakibin
+      if(Math.random() < .5){ fly([s * rand(1, 3), atk.y + rand(-1, 1), 0], .45, .4, () => { SALON.banner('BLOK!', T[def].short, T[def].c1, 1300); point(def); }); }
+      else { const tx = -s * (LX + rand(.8, 2)), ty = rand(-5.5, 5.5); fly([tx, ty, 0], .5, .2, () => { SALON.banner('AUT', '', null, 1000); point(def); }); }
+    } else {
+      // savunma çıkarır, ralli sürer
+      r.exch--;
+      const tx = -s * rand(4, 7), ty = rand(-3.5, 3.5), dg = nearest(def, tx, ty); dg.tx = tx; dg.ty = ty;
+      fly([tx, ty, .7], .5, .2, () => dig(dg));
+    }
+  }
+  function point(ti, x, y){
+    const r = rally, plan = r.plan; SND.bounce(); cheer = 2;
+    pts = plan.after ? plan.after.slice() : (pts[ti]++, pts);
+    server = ti;
+    let msg = `${T[0].short} ${pts[0]}-${pts[1]} ${T[1].short}`;
+    if(plan.setEnd){ sets[ti]++; SND.whistle(2); SALON.banner(`${setNo}. SETİ ${T[ti].short} ALDI`, `${pts[0]}-${pts[1]} · SETLER ${sets[0]}-${sets[1]}`, T[ti].c1, 2600); }
+    else SALON.banner('SAYI!', msg, T[ti].c1, 1200);
+    SALON.post({ durum:{ skor:sets.slice(), set:setNo, sayi:pts.slice(), m:`${setNo}. set` } });
+    rally = { ...r, ph:'done' }; setTimeout(() => { rally = null; }, plan.setEnd ? 2600 : 1300);
+  }
+  function moveAll(dt){
+    for(const p of PL){
+      const dx = p.tx - p.x, dy = p.ty - p.y, d = Math.hypot(dx, dy), sp = 5.5;
+      let vx = 0, vy = 0;
+      if(d > .05){ const k = Math.min(1, sp * dt / d); vx = dx * k / dt; vy = dy * k / dt; p.x += dx * k; p.y += dy * k; }
+      p.vx = lerp(p.vx, vx, Math.min(1, dt * 10)); p.vy = lerp(p.vy, vy, Math.min(1, dt * 10));
+      const spd = Math.hypot(p.vx, p.vy); p.anim += spd * dt;
+      // bakış: kısa koşularda bile file / top tarafına dönük kalır (voleybolcu yan adımla kayar)
+      const bx2 = ball.x - p.x, by2 = ball.y - p.y, bl = Math.hypot(bx2, by2), net = -Math.sign(p.x || 1);
+      let fx = net, fy = 0; if(bl > .4){ fx = lerp(net, bx2 / bl, .55); fy = by2 / bl * .55; }
+      if(spd > 3.5 && Math.sign(p.vx) !== net){ fx = p.vx / spd; fy = p.vy / spd; }
+      const fl = Math.hypot(fx, fy) || 1; p.dx = lerp(p.dx, fx / fl, Math.min(1, dt * 6)); p.dy = lerp(p.dy, fy / fl, Math.min(1, dt * 6));
+      p.jump = Math.max(0, p.jump - dt * 1.5); p.z = p.jump > 0 ? Math.sin(Math.min(1, p.jump / .9) * Math.PI) * (KADIN ? .62 : .78) : 0;
+      p.up = lerp(p.up, p.pose === 3 ? 1 : 0, Math.min(1, dt * 12));
+    }
+  }
+  function updBall(dt){
+    if(ball.owner){ const o = ball.owner; ball.x = o.x; ball.y = o.y - .1; ball.z = rally && rally.ph === 'serve' && rally.t > .8 ? 1.2 + Math.sin((rally.t - .8) / .6 * Math.PI) * 2 : 1.1; return; }
+    const f = ball.fly; if(!f) return;
+    f.t += dt; const k = Math.min(1, f.t / f.d);
+    ball.x = lerp(f.x0, f.x1, k); ball.y = lerp(f.y0, f.y1, k); ball.z = Math.max(0, lerp(f.z0, f.z1, k) + Math.sin(k * Math.PI) * f.ap); ball.spin = (ball.spin || 0) + dt * 7;
+    if(k >= 1){ ball.fly = null; const t = f.then; f.then = null; if(t) t(); }
+  }
+  function finish(){
+    over = true; rally = null;
+    const fs = FIN || sets; SALON.banner('MAÇ SONU', `${T[0].short} ${fs[0]}-${fs[1]} ${T[1].short}`, null, 6000); SND.whistle(3);
+    SALON.post({ durum:{ skor:fs.slice(), m:'MS' } });
+    setTimeout(() => SALON.post({ olay:'bitti', skor:fs.slice() }), 4500);
+  }
+
+  // ───────── çizim ─────────
+  // zemin dokusu (üstten, 40 piksel / metre): taraflex oyun alanı + serbest bölge, çizgiler, imza
+  const PPM = 40, FX = 14.6, FY = 8.6;
+  let FLOOR = null, NETC = null;
+  function buildFloor(){
+    const c = document.createElement('canvas'); c.width = Math.round(FX * 2 * PPM); c.height = Math.round(FY * 2 * PPM); const x = c.getContext('2d');
+    const X = (wx) => (wx + FX) * PPM, Y = (wy) => (FY - wy) * PPM;
+    const free = '#1f6aa8', court = '#e0782e', attack = '#ea8a3e';
+    x.fillStyle = free; x.fillRect(0, 0, c.width, c.height);
+    x.fillStyle = court; x.fillRect(X(-LX), Y(LY), 2 * LX * PPM, 2 * LY * PPM);
+    x.fillStyle = attack; x.fillRect(X(-3), Y(LY), 6 * PPM, 2 * LY * PPM);
+    // taraflex dokusu: ince benek + rulo birleşim çizgileri
+    for(let i = 0; i < 9000; i++){ x.fillStyle = Math.random() < .5 ? 'rgba(255,255,255,.035)' : 'rgba(0,0,0,.045)'; x.fillRect(Math.random() * c.width, Math.random() * c.height, 2, 2); }
+    x.fillStyle = 'rgba(0,0,0,.06)'; for(let wy = -FY; wy < FY; wy += 1.8) x.fillRect(0, Y(wy), c.width, 1);
+    // çizgiler (5 cm), hücum çizgisinin serbest bölgedeki kesikli uzantısı
+    x.strokeStyle = '#f7f4ec'; x.lineWidth = .05 * PPM;
+    x.strokeRect(X(-LX), Y(LY), 2 * LX * PPM, 2 * LY * PPM);
+    x.beginPath(); x.moveTo(X(0), Y(LY + .5)); x.lineTo(X(0), Y(-LY - .5)); x.stroke();
+    for(const sd of [-3, 3]){ x.beginPath(); x.moveTo(X(sd), Y(LY)); x.lineTo(X(sd), Y(-LY)); x.stroke();
+      x.setLineDash([.15 * PPM, .2 * PPM]); for(const e of [[LY, LY + 1.75], [-LY, -LY - 1.75]]){ x.beginPath(); x.moveTo(X(sd), Y(e[0])); x.lineTo(X(sd), Y(e[1])); x.stroke(); } x.setLineDash([]); }
+    // servis bölgesi işaretleri
+    for(const sx of [-LX, LX]) for(const yy of [LY, -LY]){ x.beginPath(); x.moveTo(X(sx + Math.sign(sx) * .2), Y(yy)); x.lineTo(X(sx + Math.sign(sx) * .35), Y(yy)); x.stroke(); }
+    // serbest bölgede yazılar
+    x.fillStyle = 'rgba(255,255,255,.8)'; x.font = `${Math.round(.42 * PPM)}px ${SALON.PS}`; x.textAlign = 'center'; x.textBaseline = 'middle';
+    x.fillText('FUTBOL VİTRİNİ · ' + T[0].name.toLocaleUpperCase('tr'), X(0), Y(-LY - 1.6)); x.fillText('BİR MR. ANDUV! YAPIMIDIR', X(0), Y(LY + 1.6));
+    x.save(); x.font = `${Math.round(.36 * PPM)}px ${SALON.PS}`; for(const sd of [-1, 1]){ x.save(); x.translate(X(sd * (LX + 3.4)), Y(0)); x.rotate(-sd * Math.PI / 2); x.fillText(sd < 0 ? T[0].short : T[1].short, 0, 0); x.restore(); } x.restore();
+    const gr = x.createLinearGradient(0, 0, c.width, 0); gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(.5, 'rgba(255,255,255,.06)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = gr; x.fillRect(0, 0, c.width, c.height);
+    FLOOR = c;
+    // file ağı dokusu: 10 cm kare göz, saydam
+    const n = document.createElement('canvas'); n.width = 400; n.height = 40; const y = n.getContext('2d');
+    y.strokeStyle = 'rgba(20,20,22,.75)'; y.lineWidth = 1;
+    for(let i = 0; i <= 400; i += 4){ y.beginPath(); y.moveTo(i + .5, 0); y.lineTo(i + .5, 40); y.stroke(); }
+    for(let j = 0; j <= 40; j += 4){ y.beginPath(); y.moveTo(0, j + .5); y.lineTo(400, j + .5); y.stroke(); }
+    y.fillStyle = '#f4f4f4'; y.fillRect(0, 0, 400, 3); y.fillRect(0, 37, 400, 3);
+    y.fillStyle = 'rgba(20,20,22,.85)'; y.font = "bold 2px sans-serif";
+    NETC = n;
+  }
+  const NW = LY + .5;                                  // file genişliği (yarım)
+  function draw(){
+    const sc = `${T[0].short} ${sets[0]}-${sets[1]} ${T[1].short}`;
+    SALON.drawArena(sc, cheer > 0);
+    if(!FLOOR) buildFloor();
+    SALON.texRect(FLOOR, -FX, -FY, FX, FY, 0, 1.4);
+    SALON.courtBoards(14.6, 8.95, sc);
+    SALON.jumbo([`${pts[0]}-${pts[1]}`, `${T[0].short} · SET ${sets[0]}-${sets[1]} · ${T[1].short}`], [T[0].c1, T[1].c1]);
+    // derinliğe göre: oyuncular, file parçaları (ağ yan açıdan da doğru örtsün diye dilimlenir), direkler, hakem kürsüsü, top
+    const items = PL.map(p => ({ z:SALON.depth(p.x, p.y, 1), f:() => SALON.drawPerson(p) }));
+    const SEG = 6; for(let k = 0; k < SEG; k++){ const y0 = -NW + 2 * NW * k / SEG, y1 = -NW + 2 * NW * (k + 1) / SEG; items.push({ z:SALON.depth(0, (y0 + y1) / 2, NET - .5), f:() => netSeg(y0, y1, k / SEG, (k + 1) / SEG) }); }
+    for(const sy of [-1, 1]) items.push({ z:SALON.depth(0, sy * (LY + 1), 1.2), f:() => post(sy) });
+    items.push({ z:SALON.depth(0, LY + 2.1, 1.2), f:referee });
+    items.push({ z:SALON.depth(ball.x, ball.y, ball.z) - .2, f:() => SALON.drawBall(ball, 'voley', .105) });
+    items.sort((a, b) => b.z - a.z).forEach(i => i.f());
+    SALON.vignette();
+  }
+  function netSeg(y0, y1, u0, u1){
+    // ağ dokusundan ilgili dilim, sonra üst bant ve antenler
+    const n = NETC, sx = n.width * u0, sw = n.width * (u1 - u0);
+    if(!netSeg.c) netSeg.c = {}; const key = u0.toFixed(3); let sub = netSeg.c[key];
+    if(!sub){ sub = document.createElement('canvas'); sub.width = Math.max(2, Math.round(sw)); sub.height = n.height; sub.getContext('2d').drawImage(n, sx, 0, sw, n.height, 0, 0, sub.width, sub.height); netSeg.c[key] = sub; }
+    SALON.texWall(sub, [0, y0], [0, y1], NET - 1, NET, 2);
+    line([[0, y0, NET], [0, y1, NET]], '#ffffff', 3); line([[0, y0, NET - 1], [0, y1, NET - 1]], '#f0f0f0', 1.5);
+    for(const ay of [-LY, LY]) if(ay >= y0 - .01 && ay <= y1 + .01){ for(let z = NET - 1, j = 0; z < NET + .8; z += .1, j++) line([[0, ay, z], [0, ay, Math.min(NET + .8, z + .1)]], j % 2 ? '#ffffff' : '#e30a17', 3); poly([[0, ay - .03, NET - 1], [0, ay + .03, NET - 1], [0, ay + .03, NET], [0, ay - .03, NET]], '#ffffff'); }
+  }
+  function post(sy){
+    const y = sy * (LY + 1), w = .07;
+    // direk + dolgu (koruyucu kılıf ev sahibi renginde) + gerdirme kablosu
+    poly([[-w, y, 0], [w, y, 0], [w, y, NET + .2], [-w, y, NET + .2]], '#c7ccd1');
+    poly([[-.16, y - .02, 0], [.16, y - .02, 0], [.16, y - .02, 1.9], [-.16, y - .02, 1.9]], T[0].c1, SALON.shade(T[0].c1, -.4), 1);
+    poly([[-.16, y - .02, 1.6], [.16, y - .02, 1.6], [.16, y - .02, 1.75], [-.16, y - .02, 1.75]], T[0].c2);
+    line([[0, sy * NW, NET], [0, y, NET + .1]], '#d0d0d0', 1.5); line([[0, sy * NW, NET - 1], [0, y, NET - .9]], '#d0d0d0', 1);
+    poly([[-.35, y - .25, 0], [.35, y - .25, 0], [.35, y + .25, 0], [-.35, y + .25, 0]], '#2b3036');
+  }
+  function referee(){
+    // birinci hakem kürsüsü (file direğinin yanında) ve hakem
+    const y = LY + 1.55;
+    poly([[-.4, y - .4, 1.3], [.4, y - .4, 1.3], [.4, y + .4, 1.3], [-.4, y + .4, 1.3]], '#3b4248');
+    for(const [ax, ay] of [[-.35, -.35], [.35, -.35], [-.35, .35], [.35, .35]]) line([[ax, y + ay, 0], [ax, y + ay, 1.3]], '#8a9096', 2);
+    for(let z = .3; z < 1.3; z += .3) line([[-.35, y - .4, z], [.35, y - .4, z]], '#8a9096', 1.5);
+    SALON.drawPerson({ x:0, y, z:1.3, h:1.62, dx:0, dy:-1, vx:0, vy:0, anim:0, c1:'#1d1d1d', c2:'#1d1d1d', c2s:'#3a3f45', socks:'#1d1d1d', shoe:'#1d1d1d', skin:'#e0ac7e', hair:'#2a1a10', sleeve:true, long:true, up:0 });
+  }
+
+  const bx = () => clamp(ball.x * .8, -7, 7);
+  SALON.cams([
+    { ad:'TV', fn:() => [[bx() * .55, -20.5, 8.6], [bx() * .65, .6, 1], 44, .6] },
+    { ad:'Servis arkası', fn:() => [[sideOf(server) * 20, -1.4, 6.4], [-sideOf(server) * 2, 0, 1.6], 48, .58] },
+    { ad:'Yakın', fn:() => [[bx() * .9, -15.5, 4.2], [bx(), .4, 1.4], 42, .62] },
+    { ad:'Stadyum', fn:() => [[bx() * .3, -25, 14], [bx() * .3, 0, 0], 46, .62] },
+  ].filter((c, i) => !SALON.Q.get('kameralar') || SALON.Q.get('kameralar').split(',').map(Number).includes(i)));
+
+  let last = performance.now();
+  function loop(now){
+    const dt = Math.min(.05, (now - last) / 1000); last = now;
+    if(T.length){ step(dt); SALON.directCam(dt); draw(); SALON.setHud(T[0], T[1], pts[0], pts[1], `${setNo}. SET`, `SET ${sets[0]}-${sets[1]}${MOD === 'ozet' ? ' · ÖZET' : ''}`); }
+    requestAnimationFrame(loop);
+  }
+
+  async function start(){
+    let e;
+    if(Q.get('demo') === '1') e = { id:'demo', sport:'voleybol', st:'post', h:{ n:'Türkiye', ab:'TÜR', c1:'#e30a17', c2:'#ffffff', sc:3 }, a:{ n:'İtalya', ab:'İTA', c1:'#1d4f9c', c2:'#ffffff', sc:1 }, sets:[[25, 21], [22, 25], [25, 18], [25, 20]] };
+    else {
+      try { e = (await SALON.load(Q.get('id'))).e; } catch(err){ SALON.post({ olay:'hata', x:String(err) }); return; }
+      if(!e){ SALON.post({ olay:'hata', x:'maç bulunamadı' }); return; }
+      if(e.sport !== 'voleybol'){ SALON.post({ olay:'hata', x:'voleybol maçı değil' }); return; }
+    }
+    T = SALON.kits(SALON.teamOf(e.h), SALON.teamOf(e.a));
+    makePlayers();
+    SALON.buildArena(15.4, 10.4, [T[0].c1, T[0].c2, T[1].c1, T[1].c2]);
+    if(MOD === 'ozet' || e.st === 'post'){
+      FIN = [e.h.sc || 0, e.a.sc || 0]; queue = buildOzet(e);
+      SALON.banner(`${T[0].short} - ${T[1].short}`, 'MAÇ ÖZETİ', null, 2000);
+    } else {
+      // canlı: süren setin skoru her değiştiğinde değişen taraf için bir ralli oynanır
+      const S0 = e.sets || []; setNo = Math.max(1, S0.length); sets = [e.h.sc || 0, e.a.sc || 0]; pts = (S0[S0.length - 1] || [0, 0]).slice();
+      makePlayers(); let lastKey = JSON.stringify(S0);
+      SALON.banner(`${T[0].short} - ${T[1].short}`, `CANLI · ${setNo}. SET`, null, 2000);
+      setInterval(async () => {
+        try {
+          const D = (await SALON.load(Q.get('id'))).e; if(!D) return;
+          const S = D.sets || [], key = JSON.stringify(S); liveHold = D.st === 'post';
+          if(key !== lastKey){
+            lastKey = key; const cur = S[S.length - 1] || [0, 0], n = S.length;
+            if(n > setNo){ queue.push({ set:setNo, ti:(S[setNo - 1][0] > S[setNo - 1][1]) ? 0 : 1, after:S[setNo - 1].slice(), setEnd:true }); }
+            const base = n > setNo ? [0, 0] : pts, dh = cur[0] - base[0], da = cur[1] - base[1];
+            const add = []; for(let i = 0; i < Math.max(0, dh); i++) add.push(0); for(let i = 0; i < Math.max(0, da); i++) add.push(1);
+            const run = base.slice(); add.slice(-4).forEach(w => { run[w]++; queue.push({ set:n, ti:w, after:run.slice() }); });
+          }
+          if(D.st === 'post' && !queue.length && !over){ FIN = [D.h.sc || 0, D.a.sc || 0]; finish(); }
+        } catch(err){}
+      }, 8000);
+    }
+    SALON.post({ olay:'basladi', mod:MOD, h:T[0].name, a:T[1].name });
+  }
+  start(); requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

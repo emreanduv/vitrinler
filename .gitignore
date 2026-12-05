@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.log
+.DS_Store
+imza-anahtari/
+*.jks
+*.keystore
+*.p8
+*.p12
+.env
+*.aab
+*.apk
+saat/son/
+saat/tani/
+saat/resim/
+data/tani/

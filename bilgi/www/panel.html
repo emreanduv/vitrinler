@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#132545">
+<title>Bilgi Vitrini | Yayın Paneli</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800;9..40,900&display=swap">
+<link rel="stylesheet" href="app.css?v=1">
+<style>
+  .pn-wrap{max-width:1000px;margin:0 auto;padding:14px}
+  .card{margin-bottom:14px}
+  .card h2{margin:0 0 10px;font:900 20px/1.1 'DM Sans',sans-serif;color:var(--deep);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .card h2 small{margin-left:auto;font-size:13px;color:var(--muted);font-weight:700}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .in{flex:1;min-width:160px;border:0;border-radius:12px;padding:12px 14px;font:700 17px 'DM Sans',sans-serif;background:#fff;box-shadow:0 0 0 2px var(--line);color:var(--ink)}
+  .b{border:0;border-radius:10px;padding:11px 16px;font-weight:900;font-size:15px;background:linear-gradient(#f7f2e8,#ddd3c1);box-shadow:0 2px 0 #0003;color:var(--ink);cursor:pointer}
+  .b.go{background:linear-gradient(#a78bfa,#6d28d9);color:#fff}
+  .b.blue{background:linear-gradient(#4f6a99,#1f4fa0);color:#fff}
+  .b.abcd{min-width:54px;font:900 20px 'Barlow Condensed',sans-serif;background:linear-gradient(#24406e,#132545);color:#e0b04a;box-shadow:0 0 0 2px #e0b04a}
+  .poll{display:flex;flex-direction:column;gap:8px}
+  .po{display:grid;grid-template-columns:auto 1fr auto auto;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;background:var(--paper2)}
+  .po b{font:900 22px/1 'Barlow Condensed',sans-serif;color:var(--teal)}
+  .st{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:900;font-size:12px;color:#fff;background:#8a7a63}
+  .st.ok{background:#1f8a4c}.st.err{background:#c0262d}.st.wait{background:#c98a12}
+  .msg{margin-top:8px;font-weight:700;color:var(--orange);min-height:1.2em}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+  .cur{padding:12px 14px;border-radius:12px;background:linear-gradient(#f6eddb,#efe3c9);font-weight:800}
+  .cur .ans{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:8px;background:#15803d;color:#fff}
+  .lg{display:flex;flex-direction:column;gap:4px}
+  .lg div{display:grid;grid-template-columns:34px 1fr 70px 70px 34px;gap:8px;align-items:center;padding:6px 10px;border-radius:8px;background:var(--paper2);font-weight:700}
+  .lg div b{text-align:right;color:var(--orange)}
+  .lg button{border:0;background:#0002;border-radius:8px;width:28px;height:28px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="app" style="padding-bottom:20px">
+  <header class="band">
+    <div class="crest"><svg viewBox="0 0 100 100" aria-hidden="true"><text x="50" y="72" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="66" fill="#ffd23f">?</text></svg></div>
+    <div class="brand"><h1>Bilgi <em>Vitrini</em></h1><small>Yayın Paneli · cevap, oylama, sahne, lig</small></div>
+    <div class="band-right"><a class="tab-yayin" href="/?yayin=1" target="_blank" style="border-radius:10px">📺 Yayını aç</a></div>
+  </header>
+  <div class="pn-wrap">
+    <section class="card">
+      <h2>📡 YouTube sohbeti <span class="st" id="yt">—</span><small id="ytNot"></small></h2>
+      <p class="hint" style="margin:0">Bağlıysa sohbette <b>A / B / C / D</b> (başına ! de olur) cevapları ve <b>!1 / !2 / !3</b> oyları kendiliğinden gelir. Bağlı değilse aşağıdan elle gir. Ayar: <code>data/ayarlar.json</code></p>
+    </section>
+
+    <section class="card">
+      <h2>❓ Yayındaki soru <small id="curT"></small></h2>
+      <div class="cur" id="cur">Soru bekleniyor…</div>
+      <h2 style="margin-top:14px;font-size:17px">Elle cevap gir <small>stüdyodaki yarışmacı, telefondan gelen cevap…</small></h2>
+      <div class="row"><input class="in" id="ad" placeholder="Yarışmacının adı (ör. Ayşe)" maxlength="18"><button class="b abcd" data-c="A">A</button><button class="b abcd" data-c="B">B</button><button class="b abcd" data-c="C">C</button><button class="b abcd" data-c="D">D</button></div>
+      <div class="msg" id="adMsg"></div>
+    </section>
+
+    <section class="card">
+      <h2>🏆 Günün lig tablosu <small id="ligN"></small></h2>
+      <div class="lg" id="lig"></div>
+      <p style="margin:10px 0 0"><button class="b" id="ligSifirla">Tabloyu sıfırla</button> <span class="hint">✕ uygunsuz adı tablodan kaldırır</span></p>
+    </section>
+
+    <section class="card">
+      <h2>🗳️ Oylama: sıradaki kategori <small id="pollTime"></small></h2>
+      <div class="poll" id="poll"></div>
+      <div class="row" style="margin-top:10px"><select class="in" id="o1"></select><select class="in" id="o2"></select><select class="in" id="o3"></select><button class="b blue" id="pollStart">Yeni oylama (2,5 dk)</button></div>
+    </section>
+
+    <section class="card">
+      <h2>🎬 Sahne <small>yayında hemen gösterir</small></h2>
+      <div class="row" style="margin-bottom:10px"><button class="b go" data-k="sonraki">▶ Sonraki mesaj</button><button class="b" data-k="alarm">❓ Alarm</button></div>
+      <div class="grid" id="scenes"></div>
+    </section>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="common.js?v=1"></script>
+<script>
+(function(){
+  const $ = (s) => document.querySelector(s), esc = BA.esc;
+  const SC = [['lig','🏆 Lig tablosu'],['cark','🎡 Kategori çarkı'],['hizli','⚡ Hızlı tur'],['kelime','🔤 Kelime tahmini'],['siralama','⏳ Kronolojik sıralama'],['bugun','📌 Tarihte bugün'],['oylama','🗳️ Oylama'],['biliyor','💡 Biliyor muydun?'],['kronoloji','⏳ Kronoloji'],['gundem','📰 Gündem'],['abone','👍 Abone ol']];
+  $('#scenes').innerHTML = SC.map(([k, l]) => `<button class="b" data-k="sahne:${k}">${l}</button>`).join('');
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-k]'); if(b){ await BA.post('/api/komut', { ad:b.dataset.k }); b.textContent = '✓ ' + b.textContent.replace(/^✓ /, ''); setTimeout(() => b.textContent = b.textContent.replace(/^✓ /, ''), 1500); return; }
+    const c = e.target.closest('[data-c]'); if(c){ const r = await BA.post('/api/cevap', { ad:$('#ad').value, secim:c.dataset.c }); $('#adMsg').textContent = r.ok ? `✓ ${$('#ad').value}: ${c.dataset.c}` : (r.hata || 'Eklenemedi'); BA.loadCanli(); return; }
+    const d = e.target.closest('[data-del]'); if(d){ await BA.post('/api/oyuncu/sil', { key:d.dataset.del }); BA.loadCanli(); return; }
+    const v = e.target.closest('[data-vote]'); if(v){ await BA.post('/api/oy', { secim:Number(v.dataset.vote) }); BA.loadCanli(); }
+  });
+  $('#ligSifirla').onclick = async () => { if(confirm('Günün lig tablosu sıfırlansın mı?')){ await BA.post('/api/lig/sifirla', {}); BA.loadCanli(); } };
+  $('#pollStart').onclick = async () => {
+    const opts = [$('#o1').value, $('#o2').value, $('#o3').value].filter((x, i, a) => x && a.indexOf(x) === i);
+    const r = await BA.post('/api/oylama', { secenekler:opts, sure:150 });
+    if(!r.ok) $('#pollTime').textContent = r.hata || 'Başlatılamadı'; BA.loadCanli();
+  };
+  let optsKey = '';
+  BA.onUpdate(() => {
+    const L = BA.state.canli || {}, Y = L.yt || {};
+    $('#yt').textContent = Y.durum || '—';
+    $('#yt').className = 'st ' + ({ 'bağlı':'ok', 'hata':'err', 'bekliyor':'wait' }[Y.durum] || '');
+    $('#ytNot').textContent = Y.not || '';
+    const C = L.soru, q = C && BA.soru(C.id);
+    $('#curT').textContent = C ? (C.kapandi ? 'kapandı' : `${Math.ceil(C.kalan)} sn · ${C.katilim} cevap`) : '';
+    $('#cur').innerHTML = q ? `${esc(q.soru)}<br><small>${q.secenekler.map((o, i) => `${BA.HARF[i]}: ${esc(o)}`).join(' · ')}</small><span class="ans">Doğru: ${BA.HARF[q.d]}</span><br><small>Dağılım: ${C.dagilim.map((n, i) => `${BA.HARF[i]} ${n}`).join(' · ')}</small>` : 'Soru bekleniyor… (yayın açık mı?)';
+    $('#ligN').textContent = `${L.oyuncu || 0} yarışmacı · ${L.gun || ''}`;
+    $('#lig').innerHTML = (L.lig || []).map((p, i) => `<div><span>${i + 1}.</span><span>${esc(p.ad)}</span><span>${p.dogru}/${p.cevap}</span><b>${BA.num(p.puan)}</b><button data-del="${esc(p.key)}" title="Tablodan kaldır">✕</button></div>`).join('') || '<span class="hint">Henüz yarışmacı yok.</span>';
+    const P = L.oylama;
+    if(P){
+      const live = P.kalan > 0;
+      $('#pollTime').textContent = live ? `${Math.floor(P.kalan / 60)}:${BA.two(Math.floor(P.kalan % 60))} kaldı` : 'bitti';
+      $('#poll').innerHTML = P.secenekler.map((k, i) => `<div class="po"><b>!${i + 1}</b><span>${BA.kindIcon(k)} ${esc(k)}${P.kazanan === i && !live ? ' 🏆' : ''}</span><b>${P.oy[i]}</b>${live ? `<button class="b" data-vote="${i + 1}">+1 oy</button>` : '<span></span>'}</div>`).join('');
+    } else { $('#pollTime').textContent = ''; $('#poll').innerHTML = '<span class="hint">Aktif oylama yok. Yayın oylama sahnesine gelince kendiliğinden başlar ya da aşağıdan başlat.</span>'; }
+    const K = BA.kategoriler(), k = K.join();
+    if(k && k !== optsKey){ optsKey = k; const o = K.map(x => `<option>${esc(x)}</option>`).join(''); ['#o1', '#o2', '#o3'].forEach((s, i) => { $(s).innerHTML = o; $(s).selectedIndex = i; }); }
+  });
+  BA.start({ canli:true });
+})();
+</script>
+</body>
+</html>

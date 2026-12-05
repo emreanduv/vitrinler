@@ -1,0 +1,591 @@
+{
+ "_not": "Borsa Akışı izleme listesi. Kod Borsa İstanbul kodudur; Google Finance'te KOD:IST olarak okunur. Veri gelmeyen kod (adı değişmiş/işlem görmeyen) ekrandan kendiliğinden düşer. BIST 100 bileşimi her çeyrek değişir; listeyi buradan güncelle.",
+ "hisseler": [
+  [
+   "AEFES",
+   "Anadolu Efes",
+   "Gıda-İçecek"
+  ],
+  [
+   "AGHOL",
+   "AG Anadolu Grubu",
+   "Holding"
+  ],
+  [
+   "AKBNK",
+   "Akbank",
+   "Banka"
+  ],
+  [
+   "AKSA",
+   "Aksa Akrilik",
+   "Kimya"
+  ],
+  [
+   "AKSEN",
+   "Aksa Enerji",
+   "Enerji"
+  ],
+  [
+   "ALARK",
+   "Alarko Holding",
+   "Holding"
+  ],
+  [
+   "ALFAS",
+   "Alfa Solar",
+   "Enerji"
+  ],
+  [
+   "ALTNY",
+   "Altınay Savunma",
+   "Savunma"
+  ],
+  [
+   "ANSGR",
+   "Anadolu Sigorta",
+   "Sigorta"
+  ],
+  [
+   "ARCLK",
+   "Arçelik",
+   "Dayanıklı Tüketim"
+  ],
+  [
+   "ASELS",
+   "Aselsan",
+   "Savunma"
+  ],
+  [
+   "ASTOR",
+   "Astor Enerji",
+   "Enerji"
+  ],
+  [
+   "BALSU",
+   "Balsu Gıda",
+   "Gıda-İçecek"
+  ],
+  [
+   "BERA",
+   "Bera Holding",
+   "Holding"
+  ],
+  [
+   "BIMAS",
+   "BİM",
+   "Perakende"
+  ],
+  [
+   "BJKAS",
+   "Beşiktaş",
+   "Spor"
+  ],
+  [
+   "BRSAN",
+   "Borusan Boru",
+   "Metal"
+  ],
+  [
+   "BRYAT",
+   "Borusan Yatırım",
+   "Holding"
+  ],
+  [
+   "BSOKE",
+   "Batısöke Çimento",
+   "Çimento"
+  ],
+  [
+   "BTCIM",
+   "Batıçim",
+   "Çimento"
+  ],
+  [
+   "CANTE",
+   "Çan2 Termik",
+   "Enerji"
+  ],
+  [
+   "CCOLA",
+   "Coca-Cola İçecek",
+   "Gıda-İçecek"
+  ],
+  [
+   "CIMSA",
+   "Çimsa",
+   "Çimento"
+  ],
+  [
+   "CLEBI",
+   "Çelebi",
+   "Ulaştırma"
+  ],
+  [
+   "CVKMD",
+   "CVK Maden",
+   "Madencilik"
+  ],
+  [
+   "CWENE",
+   "CW Enerji",
+   "Enerji"
+  ],
+  [
+   "DOAS",
+   "Doğuş Otomotiv",
+   "Otomotiv"
+  ],
+  [
+   "DOHOL",
+   "Doğan Holding",
+   "Holding"
+  ],
+  [
+   "DSTKF",
+   "Destek Faktoring",
+   "Finans"
+  ],
+  [
+   "ECILC",
+   "Eczacıbaşı İlaç",
+   "Sağlık"
+  ],
+  [
+   "EFORC",
+   "Efor Çay",
+   "Gıda-İçecek"
+  ],
+  [
+   "EGEEN",
+   "Ege Endüstri",
+   "Otomotiv"
+  ],
+  [
+   "EKGYO",
+   "Emlak Konut GYO",
+   "GYO"
+  ],
+  [
+   "ENERY",
+   "Enerya Enerji",
+   "Enerji"
+  ],
+  [
+   "ENJSA",
+   "Enerjisa",
+   "Enerji"
+  ],
+  [
+   "ENKAI",
+   "Enka İnşaat",
+   "İnşaat"
+  ],
+  [
+   "EREGL",
+   "Ereğli Demir Çelik",
+   "Metal"
+  ],
+  [
+   "EUPWR",
+   "Europower Enerji",
+   "Enerji"
+  ],
+  [
+   "FENER",
+   "Fenerbahçe",
+   "Spor"
+  ],
+  [
+   "FROTO",
+   "Ford Otosan",
+   "Otomotiv"
+  ],
+  [
+   "GARAN",
+   "Garanti BBVA",
+   "Banka"
+  ],
+  [
+   "GENIL",
+   "Gen İlaç",
+   "Sağlık"
+  ],
+  [
+   "GESAN",
+   "Girişim Elektrik",
+   "Enerji"
+  ],
+  [
+   "GRSEL",
+   "Gür-Sel Turizm",
+   "Ulaştırma"
+  ],
+  [
+   "GSRAY",
+   "Galatasaray",
+   "Spor"
+  ],
+  [
+   "GUBRF",
+   "Gübre Fabrikaları",
+   "Kimya"
+  ],
+  [
+   "HALKB",
+   "Halkbank",
+   "Banka"
+  ],
+  [
+   "HEKTS",
+   "Hektaş",
+   "Kimya"
+  ],
+  [
+   "ISCTR",
+   "İş Bankası",
+   "Banka"
+  ],
+  [
+   "ISMEN",
+   "İş Yatırım",
+   "Finans"
+  ],
+  [
+   "IZENR",
+   "İzdemir Enerji",
+   "Enerji"
+  ],
+  [
+   "KCHOL",
+   "Koç Holding",
+   "Holding"
+  ],
+  [
+   "KLRHO",
+   "Kiler Holding",
+   "Holding"
+  ],
+  [
+   "KONTR",
+   "Kontrolmatik",
+   "Teknoloji"
+  ],
+  [
+   "KOZAA",
+   "Koza Madencilik",
+   "Madencilik"
+  ],
+  [
+   "KRDMD",
+   "Kardemir",
+   "Metal"
+  ],
+  [
+   "KTLEV",
+   "Katılımevim",
+   "Finans"
+  ],
+  [
+   "KUYAS",
+   "Kuyaş Yatırım",
+   "İnşaat"
+  ],
+  [
+   "LMKDC",
+   "Limak Çimento",
+   "Çimento"
+  ],
+  [
+   "MAVI",
+   "Mavi Giyim",
+   "Perakende"
+  ],
+  [
+   "MGROS",
+   "Migros",
+   "Perakende"
+  ],
+  [
+   "MIATK",
+   "Mia Teknoloji",
+   "Teknoloji"
+  ],
+  [
+   "MPARK",
+   "MLP Sağlık",
+   "Sağlık"
+  ],
+  [
+   "OBAMS",
+   "Oba Makarna",
+   "Gıda-İçecek"
+  ],
+  [
+   "ODAS",
+   "Odaş Elektrik",
+   "Enerji"
+  ],
+  [
+   "OTKAR",
+   "Otokar",
+   "Savunma"
+  ],
+  [
+   "OYAKC",
+   "Oyak Çimento",
+   "Çimento"
+  ],
+  [
+   "PASEU",
+   "Pasifik Eurasia",
+   "Ulaştırma"
+  ],
+  [
+   "PETKM",
+   "Petkim",
+   "Kimya"
+  ],
+  [
+   "PGSUS",
+   "Pegasus",
+   "Ulaştırma"
+  ],
+  [
+   "QUAGR",
+   "Qua Granite",
+   "Sanayi"
+  ],
+  [
+   "RALYH",
+   "Ral Yatırım Holding",
+   "Holding"
+  ],
+  [
+   "REEDR",
+   "Reeder",
+   "Teknoloji"
+  ],
+  [
+   "SAHOL",
+   "Sabancı Holding",
+   "Holding"
+  ],
+  [
+   "SASA",
+   "SASA Polyester",
+   "Kimya"
+  ],
+  [
+   "SELEC",
+   "Selçuk Ecza",
+   "Sağlık"
+  ],
+  [
+   "SISE",
+   "Şişecam",
+   "Sanayi"
+  ],
+  [
+   "SKBNK",
+   "Şekerbank",
+   "Banka"
+  ],
+  [
+   "SMRTG",
+   "Smart Güneş",
+   "Enerji"
+  ],
+  [
+   "SOKM",
+   "Şok Marketler",
+   "Perakende"
+  ],
+  [
+   "TABGD",
+   "TAB Gıda",
+   "Gıda-İçecek"
+  ],
+  [
+   "TAVHL",
+   "TAV Havalimanları",
+   "Ulaştırma"
+  ],
+  [
+   "TCELL",
+   "Turkcell",
+   "Telekom"
+  ],
+  [
+   "THYAO",
+   "Türk Hava Yolları",
+   "Ulaştırma"
+  ],
+  [
+   "TKFEN",
+   "Tekfen Holding",
+   "Holding"
+  ],
+  [
+   "TOASO",
+   "Tofaş",
+   "Otomotiv"
+  ],
+  [
+   "TRALT",
+   "Türk Altın",
+   "Madencilik"
+  ],
+  [
+   "TSKB",
+   "TSKB",
+   "Banka"
+  ],
+  [
+   "TSPOR",
+   "Trabzonspor",
+   "Spor"
+  ],
+  [
+   "TTKOM",
+   "Türk Telekom",
+   "Telekom"
+  ],
+  [
+   "TTRAK",
+   "Türk Traktör",
+   "Otomotiv"
+  ],
+  [
+   "TUKAS",
+   "Tukaş",
+   "Gıda-İçecek"
+  ],
+  [
+   "TUPRS",
+   "Tüpraş",
+   "Enerji"
+  ],
+  [
+   "TURSG",
+   "Türkiye Sigorta",
+   "Sigorta"
+  ],
+  [
+   "ULKER",
+   "Ülker",
+   "Gıda-İçecek"
+  ],
+  [
+   "VAKBN",
+   "VakıfBank",
+   "Banka"
+  ],
+  [
+   "VESTL",
+   "Vestel",
+   "Dayanıklı Tüketim"
+  ],
+  [
+   "YEOTK",
+   "Yeo Teknoloji",
+   "Teknoloji"
+  ],
+  [
+   "YKBNK",
+   "Yapı Kredi",
+   "Banka"
+  ],
+  [
+   "ZOREN",
+   "Zorlu Enerji",
+   "Enerji"
+  ]
+ ],
+ "piyasalar": [
+  [
+   "XU100",
+   "BIST 100",
+   "XU100:INDEXIST",
+   "endeks"
+  ],
+  [
+   "XU050",
+   "BIST 50",
+   "XU050:INDEXIST",
+   "endeks"
+  ],
+  [
+   "XU030",
+   "BIST 30",
+   "XU030:INDEXIST",
+   "endeks"
+  ],
+  [
+   "XBANK",
+   "BIST Banka",
+   "XBANK:INDEXIST",
+   "endeks"
+  ],
+  [
+   "USDTRY",
+   "Dolar/TL",
+   "USD-TRY",
+   "doviz"
+  ],
+  [
+   "EURTRY",
+   "Euro/TL",
+   "EUR-TRY",
+   "doviz"
+  ],
+  [
+   "GBPTRY",
+   "Sterlin/TL",
+   "GBP-TRY",
+   "doviz"
+  ],
+  [
+   "ONS",
+   "Altın (ons $)",
+   "GCW00:COMEX",
+   "emtia"
+  ],
+  [
+   "GUMUS",
+   "Gümüş (ons $)",
+   "SIW00:COMEX",
+   "emtia"
+  ],
+  [
+   "BRENT",
+   "Brent ($)",
+   "BZW00:NYMEX",
+   "emtia"
+  ],
+  [
+   "BTC",
+   "Bitcoin ($)",
+   "BTC-USD",
+   "kripto"
+  ]
+ ],
+ "kulupler": {
+  "FENER": [
+   "#0b2b6b",
+   "#ffd200"
+  ],
+  "BJKAS": [
+   "#111111",
+   "#ffffff"
+  ],
+  "GSRAY": [
+   "#a90432",
+   "#fdb912"
+  ],
+  "TSPOR": [
+   "#6d0b2a",
+   "#4fa3d8"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Borsa Vitrini · Yayın (çerçeveli)</title>
+<!--
+  Borsa Vitrini — çerçeveli yayın (16.10.2026). OBS'teki /?yayin=1 adresi kendiliğinden buraya gelir; adres değiştirmek gerekmez.
+  ÜST  144 px LED pano: Fırsat Vitrini'nin marka fırsatları + dört büyüklerin maç kartı (Fırsat sunucusundaki Oyun üstü bant, ?katman=oyun)
+  ALT  144 px bant: BORSA (endeksler, döviz, BIST 100 hisseleri)
+  ORTA kendi yayın ekranı, %89 boyutta: kendi üst şeridi (takvim + menü) ve kendi küçük alt bandı gizlenir, hiçbir satır kapanmaz.
+  Fırsat sunucusu (8765) kapalıysa ya da yanıt vermezse eski düz görünüm (çerçevesiz) gösterilir; geri gelince çerçeve döner.
+  Adres ekleri: /?yayin=1&cerceve=0 → çerçevesiz · &firsat=http://… → Fırsat sunucusu başka yerdeyse · diğer ekler (sayfa, ses, platform…) ekrana geçer.
+-->
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#05100e}
+#c{position:fixed;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:#05100e radial-gradient(circle,transparent 0 1.6px,#0b1e2280 2px) 0 0/5px 5px}
+/* ekranın 128–1020 arası (892 px) iki bandın arasındaki 792 px'e sığar: 792 / 892 = 0,88789 */
+#ic{position:absolute;left:107.6px;top:30.35px;width:1920px;height:1080px;border:0;transform:scale(.88789);transform-origin:0 0;clip-path:inset(128px 0 60px 0);background:transparent}
+#og{position:absolute;left:0;top:0;width:1920px;height:1080px;border:0;pointer-events:none;background:transparent}
+#c.duz #ic{left:0;top:0;transform:none;clip-path:none}
+#c.duz #og{visibility:hidden}
+</style>
+</head>
+<body>
+<div id="c" class="duz"><iframe id="ic" scrolling="no" allow="autoplay"></iframe><iframe id="og" scrolling="no" tabindex="-1"></iframe></div>
+<script>
+(function(){
+  const MOD = 'borsa';
+  const qs = new URLSearchParams(location.search);
+  const host = location.hostname || '127.0.0.1', proto = location.protocol === 'https:' ? 'https:' : 'http:';
+  const FIRSAT = (qs.get('firsat') || `${proto}//${host}:8765`).replace(/\/$/, '');
+  qs.delete('firsat'); qs.delete('cerceve'); qs.set('yayin', '1'); qs.set('cerceve', '0');
+  const c = document.getElementById('c'), ic = document.getElementById('ic'), og = document.getElementById('og');
+  ic.src = '/?' + qs.toString();
+  function fit(){ const k = Math.min(innerWidth / 1920, innerHeight / 1080); c.style.transform = `translate(${(innerWidth - 1920 * k) / 2}px, ${(innerHeight - 1080 * k) / 2}px) scale(${k})`; }
+  addEventListener('resize', fit); fit();
+  // Fırsat sunucusu ayakta mı? Ayaktaysa çerçeve, değilse düz görünüm (iki başarısız denemede düz'e döner)
+  let ok = false, fails = 0;
+  const OG = `${FIRSAT}/?katman=oyun&skor=0&takip=0&gol=0&mac=1&mod=${MOD}`;
+  og.addEventListener('load', () => { if(ok && og.src.indexOf('katman=oyun') > 0) c.classList.remove('duz'); });   // pano yüklenince çerçeveye geç
+  async function check(){
+    try {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 6000);
+      const r = await fetch(FIRSAT + '/saglik', { cache:'no-store', signal:ctl.signal }); clearTimeout(t);
+      if(!r.ok) throw new Error(r.status);
+      fails = 0;
+      if(!ok){ ok = true; og.src = OG; }
+    } catch(e){
+      if(++fails >= 2 && ok){ ok = false; c.classList.add('duz'); og.src = 'about:blank'; }   // Fırsat düştü: düz görünüm
+    }
+  }
+  check(); setInterval(check, 30000);
+})();
+</script>
+</body>
+</html>

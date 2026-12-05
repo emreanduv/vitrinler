@@ -1,0 +1,202 @@
+{
+  "_not": "Analiz, resmî açıklama ve haber kaynakları. tur: analiz = yazar imzalı uzman görüşü · resmi = TCMB vb. resmî kurum · kap = KAP bildirimleri · yazar = köşe yazısı/blog (yalnız piyasa başlıkları alınır) · haber = genel akış (yalnız borsa/piyasa başlıkları alınır). robots.txt izin vermeyen kaynak atlanır.",
+  "kaynaklar": [
+    {
+      "ad": "SPK · Bültenler",
+      "url": "https://spk.gov.tr/spk-bultenleri/2026-yili-spk-bultenleri",
+      "tur": "resmi",
+      "bicim": "duyuru",
+      "kurum": "SPK"
+    },
+    {
+      "ad": "Borsa İstanbul · Duyurular",
+      "url": "https://www.borsaistanbul.com/tr/",
+      "tur": "resmi",
+      "bicim": "duyuru",
+      "kurum": "BIST"
+    },
+    {
+      "ad": "Ticaret Bakanlığı",
+      "url": "https://ticaret.gov.tr/",
+      "tur": "resmi",
+      "bicim": "duyuru",
+      "kurum": "Ticaret Bak."
+    },
+    {
+      "ad": "Enerji Bakanlığı",
+      "url": "https://enerji.gov.tr/",
+      "tur": "resmi",
+      "bicim": "duyuru",
+      "kurum": "Enerji"
+    },
+    {
+      "ad": "Rekabet Kurumu",
+      "url": "https://www.rekabet.gov.tr/",
+      "tur": "resmi",
+      "bicim": "duyuru",
+      "kurum": "Rekabet"
+    },
+    {
+      "ad": "Savunma Sanayii Başkanlığı",
+      "url": "https://www.ssb.gov.tr/WebSite/contentlist.aspx?PageID=48&LangID=1",
+      "tur": "resmi",
+      "bicim": "duyuru",
+      "kurum": "Savunma"
+    },
+    {
+      "ad": "Türkiye Sermaye Piyasaları Birliği",
+      "url": "https://www.tspb.org.tr/feed/",
+      "tur": "resmi",
+      "kurum": "TSPB"
+    },
+    {
+      "ad": "Investing.com · Hisse Analizleri",
+      "url": "https://tr.investing.com/rss/stock_Opinion.rss",
+      "tur": "analiz"
+    },
+    {
+      "ad": "CNBC-e",
+      "url": "https://www.cnbce.com/rss",
+      "tur": "haber"
+    },
+    {
+      "ad": "Patronlar Dünyası",
+      "url": "https://www.patronlardunyasi.com/rss/ekonomi",
+      "tur": "haber"
+    },
+    {
+      "ad": "Investing.com · Piyasa Görüşleri",
+      "url": "https://tr.investing.com/rss/market_overview_Opinion.rss",
+      "tur": "analiz"
+    },
+    {
+      "ad": "TCMB · Basın Duyuruları",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Basin+Duyurulari",
+      "tur": "resmi",
+      "kurum": "TCMB"
+    },
+    {
+      "ad": "TCMB · PPK Kararları",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/PPK+Kararlari",
+      "tur": "resmi",
+      "kurum": "TCMB"
+    },
+    {
+      "ad": "KAP · Bigpara",
+      "url": "https://bigpara.hurriyet.com.tr/haberler/kap-haberleri/",
+      "tur": "kap",
+      "bicim": "kap",
+      "kurum": "KAP"
+    },
+    {
+      "ad": "Foreks",
+      "url": "https://www.foreks.com/rss/",
+      "tur": "haber"
+    },
+    {
+      "ad": "Borsa Gündem",
+      "url": "https://www.borsagundem.com.tr/rss",
+      "tur": "haber"
+    },
+    {
+      "ad": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/rss",
+      "tur": "haber"
+    },
+    {
+      "ad": "Ekonomim",
+      "url": "https://www.ekonomim.com/export/rss",
+      "tur": "haber"
+    },
+    {
+      "ad": "Dünya",
+      "url": "https://www.dunya.com/rss?dunya",
+      "tur": "haber"
+    },
+    {
+      "ad": "Habertürk Ekonomi",
+      "url": "https://www.haberturk.com/rss/ekonomi.xml",
+      "tur": "haber"
+    },
+    {
+      "ad": "AA Ekonomi",
+      "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
+      "tur": "haber"
+    },
+    {
+      "ad": "Dünya · Finans",
+      "url": "https://www.dunya.com/rss?finans",
+      "tur": "haber"
+    },
+    {
+      "ad": "Ekonomim · Piyasalar",
+      "url": "https://www.ekonomim.com/export/rss/piyasalar",
+      "tur": "haber"
+    },
+    {
+      "ad": "Ekonomim · Yazarlar",
+      "url": "https://www.ekonomim.com/export/rss/yazarlar",
+      "tur": "yazar"
+    },
+    {
+      "ad": "Ekotürk",
+      "url": "https://www.ekoturk.com/rss",
+      "tur": "haber"
+    },
+    {
+      "ad": "CNN Türk Ekonomi",
+      "url": "https://www.cnnturk.com/feed/rss/ekonomi/news",
+      "tur": "haber"
+    },
+    {
+      "ad": "Hürriyet Ekonomi",
+      "url": "https://www.hurriyet.com.tr/rss/ekonomi",
+      "tur": "haber"
+    },
+    {
+      "ad": "Sözcü Ekonomi",
+      "url": "https://www.sozcu.com.tr/feeds-rss-category-ekonomi",
+      "tur": "haber"
+    },
+    {
+      "ad": "TRT Haber Ekonomi",
+      "url": "https://www.trthaber.com/ekonomi_articles.rss",
+      "tur": "haber"
+    },
+    {
+      "ad": "Yeni Şafak Ekonomi",
+      "url": "https://www.yenisafak.com/rss?xml=ekonomi",
+      "tur": "haber"
+    },
+    {
+      "ad": "Haber Global Ekonomi",
+      "url": "https://haberglobal.com.tr/rss/ekonomi",
+      "tur": "haber"
+    },
+    {
+      "ad": "Halk TV Ekonomi",
+      "url": "https://halktv.com.tr/service/rss.php?cat=ekonomi",
+      "tur": "haber"
+    },
+    {
+      "ad": "Investing.com · Türkiye Ekonomi",
+      "url": "https://tr.investing.com/rss/news_14.rss",
+      "tur": "haber"
+    },
+    {
+      "ad": "Investing.com · Hisse Haberleri",
+      "url": "https://tr.investing.com/rss/news_301.rss",
+      "tur": "haber"
+    },
+    {
+      "ad": "Borsa Gündem · Hisse",
+      "url": "https://www.borsagundem.com.tr/rss/hisse",
+      "tur": "haber"
+    },
+    {
+      "ad": "Midas Blog",
+      "url": "https://www.getmidas.com/feed/",
+      "tur": "yazar"
+    }
+  ]
+}

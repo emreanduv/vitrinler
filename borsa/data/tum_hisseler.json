@@ -1,0 +1,3103 @@
+{
+"_not": "KAP'tan üretildi (araclar/hisse_listesi.py). BIST TÜM endeksindeki hisseler + endeks üyelikleri. Elle düzenleme gerekmez; yeniden üretmek için betiği çalıştır.",
+"hisseler": [
+[
+"A1CAP",
+"A1 Capital Yatırım Menkul",
+"Aracı Kurum"
+],
+[
+"A1YEN",
+"A1 Yenilenebilir Enerji",
+"Enerji"
+],
+[
+"AAGYO",
+"Ağaoğlu Avrasya Gayrimenkul Yatırım",
+"GYO"
+],
+[
+"ACSEL",
+"Acıselsan Acıpayam Selüloz",
+"Kimya"
+],
+[
+"ADEL",
+"Adel Kalemcilik",
+"Sanayi"
+],
+[
+"ADESE",
+"Adese Gayrimenkul Yatırım",
+"GYO"
+],
+[
+"ADGYO",
+"Adra Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"AEFES",
+"Anadolu Efes Biracılık",
+"Gıda-İçecek"
+],
+[
+"AFYON",
+"Afyon Çimento",
+"Çimento"
+],
+[
+"AGESA",
+"Agesa Hayat Ve Emeklilik",
+"Sigorta"
+],
+[
+"AGHOL",
+"Ag Anadolu Grubu Holding",
+"Holding"
+],
+[
+"AGROT",
+"Agrotech Yüksek Teknoloji",
+"Tarım"
+],
+[
+"AGYO",
+"Atakule Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"AHGAZ",
+"Ahlatcı Doğal Gaz Dağıtım",
+"Enerji"
+],
+[
+"AHSGY",
+"Ahes Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"AKBNK",
+"Akbank",
+"Banka"
+],
+[
+"AKCNS",
+"Akçansa Çimento",
+"Çimento"
+],
+[
+"AKENR",
+"Akenerji Elektrik",
+"Enerji"
+],
+[
+"AKFGY",
+"Akfen Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"AKFIS",
+"Akfen İnşaat Turizm",
+"İnşaat"
+],
+[
+"AKFYE",
+"Akfen Yenilenebilir Enerji",
+"Enerji"
+],
+[
+"AKGRT",
+"Aksigorta",
+"Sigorta"
+],
+[
+"AKHAN",
+"Akhan Un Fabrikası",
+"Gıda-İçecek"
+],
+[
+"AKMGY",
+"Akmerkez Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"AKSA",
+"Aksa Akrilik Kimya Sanayii",
+"Kimya"
+],
+[
+"AKSEN",
+"Aksa Enerji",
+"Enerji"
+],
+[
+"AKSGY",
+"Akiş Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"AKSUE",
+"Aksu Enerji",
+"Enerji"
+],
+[
+"AKYHO",
+"Akdeniz Yatırım Holding",
+"Holding"
+],
+[
+"ALARK",
+"Alarko Holding",
+"Holding"
+],
+[
+"ALBRK",
+"Albaraka Türk Katılım Bankası",
+"Banka"
+],
+[
+"ALBTN",
+"Albayrak Hazır Beton",
+"Çimento"
+],
+[
+"ALCAR",
+"Alarko Carrıer",
+"Metal Eşya"
+],
+[
+"ALCTL",
+"Alcatel Lucent Teletaş Telekomünikasyon",
+"Teknoloji"
+],
+[
+"ALFAS",
+"Alfa Solar Enerji",
+"Enerji"
+],
+[
+"ALGYO",
+"Alarko Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"ALKA",
+"Alkim Kağıt",
+"Kağıt"
+],
+[
+"ALKIM",
+"Alkim Alkali Kimya",
+"Kimya"
+],
+[
+"ALKLC",
+"Altınkılıç Gıda Ve Süt",
+"Gıda-İçecek"
+],
+[
+"ALTNY",
+"Altınay Savunma Teknolojileri",
+"Savunma"
+],
+[
+"ANELE",
+"Anel Elektrik Proje Taahhüt",
+"İnşaat"
+],
+[
+"ANGEN",
+"Anatolia Tanı Ve Biyoteknoloji",
+"Kimya"
+],
+[
+"ANHYT",
+"Anadolu Hayat Emeklilik",
+"Sigorta"
+],
+[
+"ANSGR",
+"Anadolu Anonim Türk Sigorta",
+"Sigorta"
+],
+[
+"ARASE",
+"Doğu Aras Enerji Yatırımları",
+"Enerji"
+],
+[
+"ARCLK",
+"Arçelik",
+"Metal Eşya"
+],
+[
+"ARDYZ",
+"Ard Grup Bilişim Teknolojileri",
+"Teknoloji"
+],
+[
+"ARENA",
+"Arena Bilgisayar",
+"Teknoloji"
+],
+[
+"ARFYE",
+"Arf Bio Yenilenebilir Enerji",
+"Enerji"
+],
+[
+"ARMGD",
+"Armada Gıda",
+"Gıda-İçecek"
+],
+[
+"ARSAN",
+"Arsan Holding",
+"Holding"
+],
+[
+"ARTMS",
+"Artemis Halı",
+"Tekstil"
+],
+[
+"ARZUM",
+"Arzum Elektrikli Ev Aletleri",
+"Toptan Ticaret"
+],
+[
+"ASELS",
+"Aselsan Elektronik",
+"Savunma"
+],
+[
+"ASGYO",
+"Asce Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"ASTOR",
+"Astor Enerji",
+"Metal Eşya"
+],
+[
+"ASUZU",
+"Anadolu Isuzu Otomotiv",
+"Metal Eşya"
+],
+[
+"ATAGY",
+"Ata Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"ATAKP",
+"Atakey Patates Gıda",
+"Gıda-İçecek"
+],
+[
+"ATATP",
+"Atp Yazılım Ve Teknoloji",
+"Teknoloji"
+],
+[
+"ATATR",
+"Ata Turizm İşletmecilik Taşımacılık",
+"Turizm"
+],
+[
+"AVGYO",
+"Avrasya Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"AVHOL",
+"Avrupa Yatırım Holding",
+"Holding"
+],
+[
+"AVOD",
+"A.v.o.d. Kurutulmuş Gıda",
+"Gıda-İçecek"
+],
+[
+"AVPGY",
+"Avrupakent Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"AVTUR",
+"Avrasya Petrol Ve Turistik",
+"Turizm"
+],
+[
+"AYCES",
+"Altın Yunus Çeşme Turistik",
+"Turizm"
+],
+[
+"AYDEM",
+"Aydem Yenilenebilir Enerji",
+"Enerji"
+],
+[
+"AYEN",
+"Ayen Enerji",
+"Enerji"
+],
+[
+"AYGAZ",
+"Aygaz",
+"Kimya"
+],
+[
+"AZTEK",
+"Aztek Teknoloji Ürünleri",
+"Teknoloji"
+],
+[
+"BAGFS",
+"Bagfaş Bandırma Gübre Fabrikaları",
+"Kimya"
+],
+[
+"BAHKM",
+"Bahadır Kimya",
+"Kimya"
+],
+[
+"BAKAB",
+"Bak Ambalaj",
+"Kağıt"
+],
+[
+"BALSU",
+"Balsu Gıda",
+"Gıda-İçecek"
+],
+[
+"BANVT",
+"Banvit Bandırma Vitaminli Yem",
+"Gıda-İçecek"
+],
+[
+"BASGZ",
+"Başkent Doğalgaz Dağıtım Gayrimenkul",
+"GYO"
+],
+[
+"BAYRK",
+"Bayrak Ebt Taban",
+"Kimya"
+],
+[
+"BEGYO",
+"Batı Ege Gayrimenkul Yatırım",
+"GYO"
+],
+[
+"BERA",
+"Bera Holding",
+"Holding"
+],
+[
+"BESLR",
+"Besler Gıda Ve Kimya",
+"Gıda-İçecek"
+],
+[
+"BESTE",
+"Best Brands Grup Enerji",
+"Enerji"
+],
+[
+"BETAE",
+"Beta Enerji Ve Teknoloji",
+"Metal Eşya"
+],
+[
+"BEYAZ",
+"Beyaz Filo Oto Kiralama",
+"Ulaştırma"
+],
+[
+"BFREN",
+"Bosch Fren Sistemleri",
+"Metal Eşya"
+],
+[
+"BIENY",
+"Bien Yapı Ürünleri Sanayi",
+"Çimento"
+],
+[
+"BIGCH",
+"Büyük Şefler Gıda Turizm",
+"Turizm"
+],
+[
+"BIGEN",
+"Birleşim Grup Enerji Yatırımları",
+"Enerji"
+],
+[
+"BIGTK",
+"Big Medya Teknoloji",
+"Medya"
+],
+[
+"BIMAS",
+"Bim Birleşik Mağazalar",
+"Perakende"
+],
+[
+"BINBN",
+"Bin Ulaşım Ve Akıllı",
+"Teknoloji"
+],
+[
+"BINHO",
+"1000 Yatırımlar Holding",
+"Holding"
+],
+[
+"BIOEN",
+"Biotrend Çevre Ve Enerji",
+"Enerji"
+],
+[
+"BIZIM",
+"Bizim Toptan Satış Mağazaları",
+"Perakende"
+],
+[
+"BJKAS",
+"Beşiktaş Futbol Yatırımları",
+"Spor"
+],
+[
+"BKRGY",
+"Bakırcı Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"BLCYT",
+"Bilici Yatırım",
+"Tekstil"
+],
+[
+"BLUME",
+"Blume Metal Kimya",
+"Metal"
+],
+[
+"BMSCH",
+"Bms Çelik Hasır",
+"Metal"
+],
+[
+"BMSTL",
+"Bms Birleşik Metal",
+"Metal"
+],
+[
+"BNTAS",
+"Bantaş Bandırma Ambalaj",
+"Metal Eşya"
+],
+[
+"BOBET",
+"Boğaziçi Beton",
+"Çimento"
+],
+[
+"BORLS",
+"Borlease Otomotiv",
+"Finans"
+],
+[
+"BORSK",
+"Bor Şeker",
+"Gıda-İçecek"
+],
+[
+"BOSSA",
+"Bossa",
+"Tekstil"
+],
+[
+"BRISA",
+"Brisa Bridgestone Sabancı Lastik",
+"Kimya"
+],
+[
+"BRKSN",
+"Berkosan Yalıtım Ve Tecrit",
+"Kimya"
+],
+[
+"BRKVY",
+"Birikim Varlık Yönetim",
+"Finans"
+],
+[
+"BRLSM",
+"Birleşim Mühendislik Isıtma Soğutma",
+"İnşaat"
+],
+[
+"BRSAN",
+"Borusan Birleşik Boru Fabrikaları",
+"Metal"
+],
+[
+"BRYAT",
+"Borusan Yatırım",
+"Holding"
+],
+[
+"BSOKE",
+"Batıçim Çimento",
+"Çimento"
+],
+[
+"BTCIM",
+"Batıçim Batı Anadolu",
+"Çimento"
+],
+[
+"BUCIM",
+"Bursa Çimento Fabrikası",
+"Çimento"
+],
+[
+"BULGS",
+"Bulls Girişim Sermayesi Yatırım",
+"GSYO"
+],
+[
+"BURCE",
+"Burçelik Bursa Çelik Döküm",
+"Metal"
+],
+[
+"BURVA",
+"Burçelik Vana",
+"Metal"
+],
+[
+"BVSAN",
+"Bülbüloğlu Vinç",
+"Metal Eşya"
+],
+[
+"BYDNR",
+"Baydöner Restoranları",
+"Turizm"
+],
+[
+"CANTE",
+"Çan2 Termik",
+"Enerji"
+],
+[
+"CATES",
+"Çates Elektrik",
+"Enerji"
+],
+[
+"CCOLA",
+"Coca-cola İçecek",
+"Gıda-İçecek"
+],
+[
+"CELHA",
+"Çelik Halat Ve Tel",
+"Metal"
+],
+[
+"CEMAS",
+"Çemaş Döküm",
+"Metal"
+],
+[
+"CEMTS",
+"Çemtaş Çelik Makina",
+"Metal"
+],
+[
+"CEMZY",
+"Cem Zeytin",
+"Gıda-İçecek"
+],
+[
+"CEOEM",
+"Ceo Event Medya",
+"Hizmet"
+],
+[
+"CGCAM",
+"Çağdaş Cam",
+"Çimento"
+],
+[
+"CIMSA",
+"Çimsa Çimento",
+"Çimento"
+],
+[
+"CITAS",
+"Çitlekçi Mağazacılık Gıda",
+"Perakende"
+],
+[
+"CLEBI",
+"Çelebi Hava Servisi",
+"Ulaştırma"
+],
+[
+"CMBTN",
+"Çimbeton Hazırbeton Ve Prefabrik",
+"Çimento"
+],
+[
+"CONSE",
+"Consus Enerji İşletmeciliği",
+"Enerji"
+],
+[
+"COSMO",
+"Cosmos Yatırım Holding",
+"Holding"
+],
+[
+"CRDFA",
+"Credıtwest Faktoring",
+"Finans"
+],
+[
+"CRFSA",
+"Carrefoursa Carrefour Sabancı Ticaret",
+"Perakende"
+],
+[
+"CUSAN",
+"Çuhadaroğlu Metal",
+"Metal"
+],
+[
+"CVKMD",
+"Cvk Maden",
+"Madencilik"
+],
+[
+"CWENE",
+"Cw Enerji Mühendislik",
+"Enerji"
+],
+[
+"DAGI",
+"Dagi Giyim",
+"Perakende"
+],
+[
+"DAPGM",
+"Dap Gayrimenkul Geliştirme",
+"İnşaat"
+],
+[
+"DARDL",
+"Dardanel Önentaş Gıda",
+"Gıda-İçecek"
+],
+[
+"DCTTR",
+"Dct Trading Dış",
+"Toptan Ticaret"
+],
+[
+"DENGE",
+"Denge Yatırım Holding",
+"Holding"
+],
+[
+"DERHL",
+"Derlüks Yatırım Holding",
+"Holding"
+],
+[
+"DERIM",
+"Derimod Konfeksiyon Ayakkabı Deri",
+"Tekstil"
+],
+[
+"DESA",
+"Desa Deri",
+"Tekstil"
+],
+[
+"DESPC",
+"Despec Bilgisayar",
+"Teknoloji"
+],
+[
+"DEVA",
+"Deva Holding",
+"Kimya"
+],
+[
+"DGATE",
+"Datagate Bilgisayar Malzemeleri",
+"Teknoloji"
+],
+[
+"DGGYO",
+"Doğuş Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"DGNMO",
+"Doğanlar Mobilya Grubu İmalat",
+"Orman Ürünleri"
+],
+[
+"DITAS",
+"Ditaş Bdy Yedek Parça",
+"Metal Eşya"
+],
+[
+"DMRGD",
+"Dmr Unlu Mamuller Üretim",
+"Gıda-İçecek"
+],
+[
+"DMSAS",
+"Demisaş Döküm Emaye Mamülleri",
+"Metal"
+],
+[
+"DNISI",
+"Dinamik Isı Makina Yalıtım",
+"Kimya"
+],
+[
+"DOAS",
+"Doğuş Otomotiv Servis",
+"Toptan Ticaret"
+],
+[
+"DOCO",
+"Do \\u0026 Co Aktıengesellschaft",
+"Turizm"
+],
+[
+"DOFER",
+"Dofer Yapı Malzemeleri",
+"Metal"
+],
+[
+"DOFRB",
+"Dof Robotik",
+"Teknoloji"
+],
+[
+"DOGUB",
+"Doğusan Boru",
+"Çimento"
+],
+[
+"DOHOL",
+"Doğan Şirketler Grubu Holding",
+"Holding"
+],
+[
+"DOKTA",
+"Döktaş Dökümcülük",
+"Metal"
+],
+[
+"DSTKF",
+"Destek Finans Faktoring",
+"Finans"
+],
+[
+"DUNYH",
+"Dünya Holding",
+"Holding"
+],
+[
+"DURDO",
+"Duran Doğan Basım",
+"Kağıt"
+],
+[
+"DURKN",
+"Durukan Şekerleme",
+"Gıda-İçecek"
+],
+[
+"DYOBY",
+"Dyo Boya Fabrikaları",
+"Kimya"
+],
+[
+"DZGYO",
+"Deniz Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"EBEBK",
+"Ebebek Mağazacılık",
+"Perakende"
+],
+[
+"ECILC",
+"Eis Eczacıbaşı İlaç Sınai",
+"Holding"
+],
+[
+"ECOGR",
+"Ecogreen Enerji Holding",
+"Enerji"
+],
+[
+"ECZYT",
+"Eczacıbaşı Yatırım Holding Ortaklığı",
+"Holding"
+],
+[
+"EDATA",
+"E-data Teknoloji",
+"Teknoloji"
+],
+[
+"EDIP",
+"Edip Gayrimenkul Yatırım",
+"İnşaat"
+],
+[
+"EFOR",
+"Efor Yatırım",
+"Gıda-İçecek"
+],
+[
+"EGEEN",
+"Ege Endüstri",
+"Metal Eşya"
+],
+[
+"EGEGY",
+"Egeyapı Avrupa Gayrimenkul Yatırım",
+"GYO"
+],
+[
+"EGEPO",
+"Nasmed Özel Sağlık Hizmetleri",
+"Sağlık"
+],
+[
+"EGGUB",
+"Ege Gübre Sanayii",
+"Kimya"
+],
+[
+"EGPRO",
+"Ege Profil",
+"Kimya"
+],
+[
+"EGSER",
+"Ege Seramik",
+"Çimento"
+],
+[
+"EKDMR",
+"Ekinciler Demir Ve Çelik",
+"Metal"
+],
+[
+"EKGYO",
+"Emlak Konut Gayrimenkul Yatırım",
+"GYO"
+],
+[
+"EKIM",
+"Ekim Turizm",
+"Finans"
+],
+[
+"EKOS",
+"Ekos Teknoloji Ve Elektrik",
+"Metal Eşya"
+],
+[
+"EKSUN",
+"Eksun Gıda Tarım",
+"Gıda-İçecek"
+],
+[
+"ELITE",
+"Elite Naturel Organik Gıda",
+"Gıda-İçecek"
+],
+[
+"EMKEL",
+"Emek Elektrik Endüstrisi",
+"Metal Eşya"
+],
+[
+"EMPAE",
+"Empa Elektronik",
+"Teknoloji"
+],
+[
+"ENDAE",
+"Enda Enerji Holding",
+"Enerji"
+],
+[
+"ENERY",
+"Enerya Enerji",
+"Enerji"
+],
+[
+"ENJSA",
+"Enerjisa Enerji",
+"Enerji"
+],
+[
+"ENKAI",
+"Enka İnşaat",
+"İnşaat"
+],
+[
+"ENSRI",
+"Ensari Sınai Yatırımlar",
+"Tekstil"
+],
+[
+"ENTRA",
+"Ic Enterra Yenilenebilir Enerji",
+"Enerji"
+],
+[
+"EPLAS",
+"Egeplast Ege Plastik",
+"Kimya"
+],
+[
+"ERBOS",
+"Erbosan Erciyas Boru",
+"Metal"
+],
+[
+"ERCB",
+"Erciyas Çelik Boru",
+"Metal"
+],
+[
+"EREGL",
+"Ereğli Demir Ve Çelik",
+"Metal"
+],
+[
+"ERSU",
+"Ersu Meyve Ve Gıda",
+"Gıda-İçecek"
+],
+[
+"ESCAR",
+"Escar Filo Kiralama Hizmetleri",
+"Finans"
+],
+[
+"ESCOM",
+"Escort Teknoloji Yatırım",
+"Teknoloji"
+],
+[
+"ESEN",
+"Esenboğa Elektrik",
+"Enerji"
+],
+[
+"ETILR",
+"Etiler Gıda Ve Ticari",
+"Turizm"
+],
+[
+"EUPWR",
+"Europower Enerji Ve Otomasyon",
+"Metal Eşya"
+],
+[
+"EUREN",
+"Europen Endüstri İnşaat",
+"Kimya"
+],
+[
+"EYGYO",
+"Eyg Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"FADE",
+"Fade Gıda Yatırım",
+"Gıda-İçecek"
+],
+[
+"FENER",
+"Fenerbahçe Futbol",
+"Spor"
+],
+[
+"FLAP",
+"Flap Kongre Toplantı Hizmetleri",
+"Hizmet"
+],
+[
+"FMIZP",
+"Federal Mogul İzmit Piston",
+"Metal Eşya"
+],
+[
+"FONET",
+"Fonet Bilgi Teknolojileri",
+"Teknoloji"
+],
+[
+"FORMT",
+"Formet Metal Ve Cam",
+"Metal Eşya"
+],
+[
+"FORTE",
+"Forte Bilgi İletişim Teknolojileri",
+"Teknoloji"
+],
+[
+"FRIGO",
+"Frigo-pak Gıda Maddeleri",
+"Gıda-İçecek"
+],
+[
+"FRMPL",
+"Formül Plastik Ve Metal",
+"Kimya"
+],
+[
+"FROTO",
+"Ford Otomotiv",
+"Metal Eşya"
+],
+[
+"FZLGY",
+"Fuzul Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"GARAN",
+"Türkiye Garanti Bankası",
+"Banka"
+],
+[
+"GARFA",
+"Garanti Faktoring",
+"Finans"
+],
+[
+"GEDIK",
+"Gedik Yatırım Menkul Değerler",
+"Aracı Kurum"
+],
+[
+"GEDZA",
+"Gediz Ambalaj",
+"Kimya"
+],
+[
+"GENIL",
+"Gen İlaç Ve Sağlık",
+"Toptan Ticaret"
+],
+[
+"GENKM",
+"Gentaş Kimya",
+"Kimya"
+],
+[
+"GENTS",
+"Gentaş Dekoratif Yüzeyler",
+"Orman Ürünleri"
+],
+[
+"GEREL",
+"Gersan Elektrik",
+"Metal Eşya"
+],
+[
+"GESAN",
+"Girişim Elektrik Sanayi Taahhüt",
+"İnşaat"
+],
+[
+"GIPTA",
+"Gıpta Ofis Kırtasiye",
+"Kağıt"
+],
+[
+"GLBMD",
+"Global Menkul Değerler",
+"Aracı Kurum"
+],
+[
+"GLCVY",
+"Gelecek Varlık Yönetimi",
+"Finans"
+],
+[
+"GLRMK",
+"Gülermak Ağır Sanayi İnşaat",
+"İnşaat"
+],
+[
+"GLRYH",
+"Güler Yatırım Holding",
+"Holding"
+],
+[
+"GLYHO",
+"Global Yatırım Holding",
+"Holding"
+],
+[
+"GMTAS",
+"Gimat Mağazacılık",
+"Perakende"
+],
+[
+"GOKNR",
+"Göknur Gıda Maddeleri Enerji",
+"Gıda-İçecek"
+],
+[
+"GOLDA",
+"Golda Gıda",
+"Gıda-İçecek"
+],
+[
+"GOLTS",
+"Göltaş Göller Bölgesi Çimento",
+"Çimento"
+],
+[
+"GOODY",
+"Goodyear Lastikleri",
+"Kimya"
+],
+[
+"GOZDE",
+"Gözde Girişim Sermayesi Yatırım",
+"GSYO"
+],
+[
+"GRSEL",
+"Gür-sel Turizm Taşımacılık",
+"Ulaştırma"
+],
+[
+"GRTHO",
+"Graınturk Holding",
+"Holding"
+],
+[
+"GSDDE",
+"Gsd Denizcilik Gayrimenkul İnşaat",
+"Ulaştırma"
+],
+[
+"GSDHO",
+"Gsd Holding",
+"Holding"
+],
+[
+"GSRAY",
+"Galatasaray Sportif Sınai",
+"Spor"
+],
+[
+"GUBRF",
+"Gübre Fabrikaları",
+"Kimya"
+],
+[
+"GUNDG",
+"Gündoğdu Gıda Süt Ürünleri",
+"Gıda-İçecek"
+],
+[
+"GWIND",
+"Galata Wınd Enerji",
+"Enerji"
+],
+[
+"GZNMI",
+"Gezinomi Seyahat Turizm",
+"Turizm"
+],
+[
+"HALKB",
+"Türkiye Halk Bankası",
+"Banka"
+],
+[
+"HATEK",
+"Hateks Hatay Tekstil",
+"Tekstil"
+],
+[
+"HATSN",
+"Hat-san Gemi İnşaa Bakım",
+"Metal Eşya"
+],
+[
+"HDFGS",
+"Hedef Girişim Sermayesi Yatırım",
+"GSYO"
+],
+[
+"HEDEF",
+"Hedef Holding",
+"Holding"
+],
+[
+"HEKTS",
+"Hektaş",
+"Kimya"
+],
+[
+"HKTM",
+"Hidropar Hareket Kontrol Teknolojileri",
+"Metal Eşya"
+],
+[
+"HLGYO",
+"Halk Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"HOROZ",
+"Horoz Lojistik Kargo Hizmetleri",
+"Ulaştırma"
+],
+[
+"HRKET",
+"Hareket Proje Taşımacılığı",
+"Ulaştırma"
+],
+[
+"HTTBT",
+"Hitit Bilgisayar Hizmetleri",
+"Teknoloji"
+],
+[
+"HUBVC",
+"Hub Girişim Sermayesi Yatırım",
+"GSYO"
+],
+[
+"HUNER",
+"Hun Yenilenebilir Enerji",
+"Enerji"
+],
+[
+"HURGZ",
+"Hürriyet Gazetecilik Ve Matbaacılık",
+"Medya"
+],
+[
+"ICBCT",
+"Icbc Turkey Bank",
+"Banka"
+],
+[
+"ICUGS",
+"Icu Girişim Sermayesi Yatırım",
+"GSYO"
+],
+[
+"IDGYO",
+"İdealist Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"IEYHO",
+"Işıklar Enerji Ve Yapı",
+"Holding"
+],
+[
+"IHAAS",
+"İhlas Haber Ajansı",
+"Teknoloji"
+],
+[
+"IHEVA",
+"İhlas Ev Aletleri İmalat",
+"Metal Eşya"
+],
+[
+"IHGZT",
+"İhlas Gazetecilik",
+"Medya"
+],
+[
+"IHLAS",
+"İhlas Holding",
+"Holding"
+],
+[
+"IHLGM",
+"İhlas Gayrimenkul Proje Geliştirme",
+"GYO"
+],
+[
+"IHYAY",
+"İhlas Yayın Holding",
+"Holding"
+],
+[
+"IMASM",
+"İmaş Makina",
+"Metal Eşya"
+],
+[
+"INDES",
+"İndeks Bilgisayar Sistemleri Mühendislik",
+"Teknoloji"
+],
+[
+"INFO",
+"İnfo Yatırım Menkul Değerler",
+"Aracı Kurum"
+],
+[
+"INGRM",
+"Ingram Micro Bilişim Sistemleri",
+"Teknoloji"
+],
+[
+"INTEM",
+"İntema İnşaat Ve Tesisat",
+"Toptan Ticaret"
+],
+[
+"INTET",
+"İntetra Teknoloji Ve Bilişim",
+"Teknoloji"
+],
+[
+"INVEO",
+"Inveo Yatırım Holding",
+"Holding"
+],
+[
+"INVES",
+"Investco Holding",
+"Holding"
+],
+[
+"ISATR",
+"Türkiye İş Bankası",
+"Banka"
+],
+[
+"ISBTR",
+"Türkiye İş Bankası",
+"Banka"
+],
+[
+"ISCTR",
+"Türkiye İş Bankası",
+"Banka"
+],
+[
+"ISDMR",
+"İskenderun Demir Ve Çelik",
+"Metal"
+],
+[
+"ISFIN",
+"İş Finansal Kiralama",
+"Finans"
+],
+[
+"ISGSY",
+"İş Girişim Sermayesi Yatırım",
+"GSYO"
+],
+[
+"ISGYO",
+"İş Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"ISKPL",
+"Işık Plastik Sanayi",
+"Kimya"
+],
+[
+"ISMEN",
+"İş Yatırım Menkul Değerler",
+"Aracı Kurum"
+],
+[
+"ISSEN",
+"İşbir Sentetik Dokuma",
+"Tekstil"
+],
+[
+"ISVEA",
+"İsvea Seramik Ve Banyo",
+"Çimento"
+],
+[
+"IZENR",
+"İzdemir Enerji Elektrik",
+"Enerji"
+],
+[
+"IZFAS",
+"İzmir Fırça",
+"Kimya"
+],
+[
+"IZINV",
+"İz Yatırım Holding",
+"Tarım"
+],
+[
+"IZMDC",
+"İzmir Demir Çelik",
+"Metal"
+],
+[
+"JANTS",
+"Jantsa Jant",
+"Metal Eşya"
+],
+[
+"KAPLM",
+"Kaplamin Ambalaj",
+"Kağıt"
+],
+[
+"KARCL",
+"Kardemir Çelik",
+"Metal"
+],
+[
+"KAREL",
+"Karel Elektronik",
+"Teknoloji"
+],
+[
+"KARSN",
+"Karsan Otomotiv Sanayii",
+"Metal Eşya"
+],
+[
+"KARTN",
+"Kartonsan Karton",
+"Kağıt"
+],
+[
+"KATMR",
+"Katmerciler Araç Üstü Ekipman",
+"Metal Eşya"
+],
+[
+"KAYSE",
+"Kayseri Şeker Fabrikası",
+"Gıda-İçecek"
+],
+[
+"KBORU",
+"Kuzey Boru",
+"Kimya"
+],
+[
+"KCAER",
+"Kocaer Çelik",
+"Metal"
+],
+[
+"KCHOL",
+"Koç Holding",
+"Holding"
+],
+[
+"KFEIN",
+"Kafein Yazılım Hizmetleri",
+"Teknoloji"
+],
+[
+"KGYO",
+"Koray Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"KIMMR",
+"Ersan Alışveriş Hizmetleri",
+"Perakende"
+],
+[
+"KLGYO",
+"Kiler Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"KLKIM",
+"Kalekim Kimyevi Maddeler",
+"Çimento"
+],
+[
+"KLMSN",
+"Klimasan Klima",
+"Metal Eşya"
+],
+[
+"KLRHO",
+"Kiler Holding",
+"Holding"
+],
+[
+"KLSER",
+"Kaleseramik Çanakkale Kalebodur Seramik",
+"Çimento"
+],
+[
+"KLSYN",
+"Koleksiyon Mobilya",
+"Orman Ürünleri"
+],
+[
+"KLYPV",
+"Kalyon Güneş Teknolojileri",
+"Enerji"
+],
+[
+"KMPUR",
+"Kimteks Poliüretan",
+"Kimya"
+],
+[
+"KNFRT",
+"Konfrut Tarım",
+"Tarım"
+],
+[
+"KOCMT",
+"Koç Metalurji",
+"Metal"
+],
+[
+"KONKA",
+"Konya Kağıt",
+"Kağıt"
+],
+[
+"KONYA",
+"Konya Çimento Sanayii",
+"Çimento"
+],
+[
+"KOPOL",
+"Koza Polyester",
+"Kimya"
+],
+[
+"KORDS",
+"Kordsa Teknik Tekstil",
+"Tekstil"
+],
+[
+"KOTON",
+"Koton Mağazacılık Tekstil",
+"Perakende"
+],
+[
+"KPEKS",
+"Kapeks Kimya",
+"Kimya"
+],
+[
+"KRDMA",
+"Kardemir Karabük Demir Çelik",
+"Metal"
+],
+[
+"KRDMB",
+"Kardemir Karabük Demir Çelik",
+"Metal"
+],
+[
+"KRDMD",
+"Kardemir Karabük Demir Çelik",
+"Metal"
+],
+[
+"KRGYO",
+"Körfez Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"KRONT",
+"Kron Teknoloji",
+"Teknoloji"
+],
+[
+"KRPLS",
+"Koroplast Temizlik Ambalaj Ürünleri",
+"Kimya"
+],
+[
+"KRSTL",
+"Kristal Kola Ve Meşrubat",
+"Gıda-İçecek"
+],
+[
+"KRTEK",
+"Karsu Tekstil Sanayii",
+"Tekstil"
+],
+[
+"KRVGD",
+"Kervan Gıda",
+"Gıda-İçecek"
+],
+[
+"KTLEV",
+"Katılımevim Tasarruf Finansman",
+"Finans"
+],
+[
+"KTSKR",
+"Kütahya Şeker Fabrikası",
+"Gıda-İçecek"
+],
+[
+"KUTPO",
+"Kütahya Porselen",
+"Çimento"
+],
+[
+"KUVVA",
+"Kuvva Gıda Ticaret",
+"Toptan Ticaret"
+],
+[
+"KUYAS",
+"Kuyaş Yatırım",
+"İnşaat"
+],
+[
+"KZBGY",
+"Kızılbük Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"KZGYO",
+"Kuzugrup Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"LIDER",
+"Ldr Turizm",
+"Finans"
+],
+[
+"LIDFA",
+"Lider Faktoring",
+"Finans"
+],
+[
+"LILAK",
+"Lila Kağıt",
+"Kağıt"
+],
+[
+"LINK",
+"Link Bilgisayar Sistemleri Yazılımı",
+"Teknoloji"
+],
+[
+"LKMNH",
+"Lokman Hekim Engürüsağ Sağlık",
+"Sağlık"
+],
+[
+"LMKDC",
+"Limak Doğu Anadolu Çimento",
+"Çimento"
+],
+[
+"LOGO",
+"Logo Yazılım",
+"Teknoloji"
+],
+[
+"LRSHO",
+"Loras Holding",
+"Holding"
+],
+[
+"LUKSK",
+"Lüks Kadife Ticaret",
+"Tekstil"
+],
+[
+"LXGYO",
+"Luxera Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"LYDHO",
+"Lydia Holding",
+"Holding"
+],
+[
+"LYDYE",
+"Lydia Yeşil Enerji Kaynakları",
+"Enerji"
+],
+[
+"MAALT",
+"Marmaris Altınyunus Turistik Tesisler",
+"Turizm"
+],
+[
+"MACKO",
+"Mackolik İnternet Hizmetleri",
+"Spor"
+],
+[
+"MAGEN",
+"Margün Enerji",
+"Enerji"
+],
+[
+"MAKIM",
+"Makim Makina Teknolojileri",
+"Metal Eşya"
+],
+[
+"MAKTK",
+"Makina Takım Endüstrisi",
+"Metal Eşya"
+],
+[
+"MANAS",
+"Manas Enerji Yönetimi",
+"Teknoloji"
+],
+[
+"MARBL",
+"Tureks Turunç Madencilik İç",
+"Çimento"
+],
+[
+"MARMR",
+"Marmara Holding",
+"Kimya"
+],
+[
+"MARTI",
+"Martı Otel",
+"Turizm"
+],
+[
+"MASFN",
+"Masfen Enerji",
+"Enerji"
+],
+[
+"MAVI",
+"Mavi Giyim",
+"Perakende"
+],
+[
+"MCARD",
+"Metropal Kurumsal Hizmetler",
+"Teknoloji"
+],
+[
+"MEDTR",
+"Meditera Tıbbi Malzeme",
+"Kimya"
+],
+[
+"MEGMT",
+"Mega Metal",
+"Metal"
+],
+[
+"MEKAG",
+"Meka Global Makine İmalat",
+"Metal Eşya"
+],
+[
+"MEPET",
+"Mepet Metro Petrol",
+"Perakende"
+],
+[
+"MERCN",
+"Mercan Kimya",
+"Kimya"
+],
+[
+"MERIT",
+"Merit Turizm Yatırım",
+"Turizm"
+],
+[
+"MERKO",
+"Merko Gıda",
+"Gıda-İçecek"
+],
+[
+"METEN",
+"Metgün Enerji Yatırımları",
+"Enerji"
+],
+[
+"METRO",
+"Metro Ticari Ve Mali",
+"Holding"
+],
+[
+"MEYSU",
+"Meysu Gıda",
+"Gıda-İçecek"
+],
+[
+"MGROS",
+"Migros",
+"Perakende"
+],
+[
+"MHRGY",
+"Mhr Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"MIATK",
+"Mia Teknoloji",
+"Teknoloji"
+],
+[
+"MNDRS",
+"Menderes Tekstil",
+"Tekstil"
+],
+[
+"MNDTR",
+"Mondi Turkey Oluklu Mukavva",
+"Kağıt"
+],
+[
+"MOBTL",
+"Mobiltel İletişim Hizmetleri",
+"Teknoloji"
+],
+[
+"MOGAN",
+"Mogan Enerji Yatırım Holding",
+"Enerji"
+],
+[
+"MOPAS",
+"Mopaş Marketçilik Gıda",
+"Perakende"
+],
+[
+"MPARK",
+"Mlp Sağlık Hizmetleri",
+"Sağlık"
+],
+[
+"MRGYO",
+"Martı Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"MRSHL",
+"Marshall Boya Ve Vernik",
+"Kimya"
+],
+[
+"MSGYO",
+"Mistral Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"MTRKS",
+"Matriks Finansal Teknolojiler",
+"Teknoloji"
+],
+[
+"MZHLD",
+"Mazhar Zorlu Holding",
+"Holding"
+],
+[
+"NATEN",
+"Naturel Yenilenebilir Enerji",
+"Enerji"
+],
+[
+"NETAS",
+"Netaş Telekomünikasyon",
+"Teknoloji"
+],
+[
+"NETCD",
+"Netcad Yazılım",
+"Teknoloji"
+],
+[
+"NETGL",
+"Net Global Endüstriyel Yatırımlar",
+"Kimya"
+],
+[
+"NIBAS",
+"Niğbaş Niğde Beton",
+"Çimento"
+],
+[
+"NTGAZ",
+"Naturelgaz",
+"Enerji"
+],
+[
+"NTHOL",
+"Net Holding",
+"Holding"
+],
+[
+"NUGYO",
+"Nurol Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"NUHCM",
+"Nuh Çimento",
+"Çimento"
+],
+[
+"OBAMS",
+"Oba Makarnacılık",
+"Gıda-İçecek"
+],
+[
+"OBASE",
+"Obase Bilgisayar Ve Danışmanlık",
+"Teknoloji"
+],
+[
+"ODAS",
+"Odaş Elektrik",
+"Enerji"
+],
+[
+"ODINE",
+"Odine Solutions Teknoloji",
+"Teknoloji"
+],
+[
+"OFSYM",
+"Ofis Yem Gıda",
+"Gıda-İçecek"
+],
+[
+"ONCSM",
+"Oncosem Onkolojik Sistemler",
+"Kimya"
+],
+[
+"ONRYT",
+"Onur Yüksek Teknoloji",
+"Savunma"
+],
+[
+"ORCAY",
+"Orçay Ortaköy Çay",
+"Gıda-İçecek"
+],
+[
+"ORGE",
+"Orge Enerji Elektrik Taahhüt",
+"İnşaat"
+],
+[
+"ORZAX",
+"Orzaks İlaç Ve Kimya",
+"Kimya"
+],
+[
+"OSMEN",
+"Osmanlı Yatırım Menkul Değerler",
+"Aracı Kurum"
+],
+[
+"OSTIM",
+"Ostim Endüstriyel Yatırımlar",
+"Holding"
+],
+[
+"OTKAR",
+"Otokar Otomotiv Ve Savunma",
+"Metal Eşya"
+],
+[
+"OTTO",
+"Otto Holding",
+"Holding"
+],
+[
+"OYAKC",
+"Oyak Çimento Fabrikaları",
+"Çimento"
+],
+[
+"OYLUM",
+"Oylum Sınai Yatırımlar",
+"Gıda-İçecek"
+],
+[
+"OYYAT",
+"Oyak Yatırım Menkul Değerler",
+"Aracı Kurum"
+],
+[
+"OZATD",
+"Özata Denizcilik",
+"Metal Eşya"
+],
+[
+"OZGYO",
+"Özderici Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"OZKGY",
+"Özak Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"OZRDN",
+"Özerden Ambalaj",
+"Kimya"
+],
+[
+"OZSUB",
+"Özsu Balık",
+"Balıkçılık Ve Su Ürünleri"
+],
+[
+"OZYSR",
+"Özyaşar Tel Ve Galvanizleme",
+"Metal"
+],
+[
+"PAGYO",
+"Panora Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"PAHOL",
+"Pasifik Holding",
+"Holding"
+],
+[
+"PAMEL",
+"Pamel Yenilenebilir Elektrik",
+"Enerji"
+],
+[
+"PAPIL",
+"Papilon Savunma Teknoloji",
+"Teknoloji"
+],
+[
+"PARSN",
+"Parsan Makina Parçaları Sanayii",
+"Metal Eşya"
+],
+[
+"PASEU",
+"Pasifik Eurasia Lojistik Dış",
+"Ulaştırma"
+],
+[
+"PATEK",
+"Pasifik Teknoloji",
+"Teknoloji"
+],
+[
+"PCILT",
+"Pc İletişim Ve Medya",
+"Reklamcılık Ve Pazar Araştırması"
+],
+[
+"PEKGY",
+"Peker Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"PENGD",
+"Penguen Gıda",
+"Gıda-İçecek"
+],
+[
+"PENTA",
+"Penta Teknoloji Ürünleri Dağıtım",
+"Teknoloji"
+],
+[
+"PETKM",
+"Petkim Petrokimya Holding",
+"Kimya"
+],
+[
+"PETUN",
+"Pınar Entegre Et",
+"Gıda-İçecek"
+],
+[
+"PGSUS",
+"Pegasus Hava Taşımacılığı",
+"Ulaştırma"
+],
+[
+"PINSU",
+"Pınar Su Ve İçecek",
+"Gıda-İçecek"
+],
+[
+"PKART",
+"Plastikkart Akıllı Kart İletişim",
+"Teknoloji"
+],
+[
+"PKENT",
+"Petrokent Turizm",
+"Turizm"
+],
+[
+"PLTUR",
+"Platform Turizm Taşımacılık Gıda",
+"Finans"
+],
+[
+"PNLSN",
+"Panelsan Çatı Cephe Sistemleri",
+"Metal"
+],
+[
+"PNSUT",
+"Pınar Süt Mamülleri Sanayii",
+"Gıda-İçecek"
+],
+[
+"POLHO",
+"Polisan Holding",
+"Holding"
+],
+[
+"POLTK",
+"Politeknik Metal",
+"Kimya"
+],
+[
+"PRDGS",
+"Pardus Girişim Sermayesi Yatırım",
+"GSYO"
+],
+[
+"PRKAB",
+"Türk Prysmian Kablo",
+"Metal Eşya"
+],
+[
+"PRKME",
+"Park Elektrik Üretim Madencilik",
+"Madencilik"
+],
+[
+"PRZMA",
+"Prizma Pres Matbaacılık Yayıncılık",
+"Kağıt"
+],
+[
+"PSDTC",
+"Pergamon Status Dış",
+"Toptan Ticaret"
+],
+[
+"PSGYO",
+"Pasifik Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"QUAGR",
+"Qua Granıte Hayal Yapı",
+"Çimento"
+],
+[
+"QUICK",
+"Quick Sigorta",
+"Sigorta"
+],
+[
+"RALYH",
+"Ral Yatırım Holding",
+"Holding"
+],
+[
+"RAYSG",
+"Ray Sigorta",
+"Sigorta"
+],
+[
+"REEDR",
+"Reeder Teknoloji",
+"Teknoloji"
+],
+[
+"RGYAS",
+"Rönesans Gayrimenkul Yatırım",
+"GYO"
+],
+[
+"RNPOL",
+"Rainbow Polikarbonat",
+"Kimya"
+],
+[
+"RODRG",
+"Rodrigo Tekstil",
+"Tekstil"
+],
+[
+"RTALB",
+"Rta Laboratuvarları Biyolojik Ürünler",
+"Kimya"
+],
+[
+"RUBNS",
+"Rubenis Tekstil",
+"Tekstil"
+],
+[
+"RUZYE",
+"Ruzy Madencilik Ve Enerji",
+"Madencilik"
+],
+[
+"RYGYO",
+"Reysaş Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"RYSAS",
+"Reysaş Taşımacılık Ve Lojistik",
+"Ulaştırma"
+],
+[
+"SAFKR",
+"Safkar Ege Soğutmacılık Klima",
+"Metal Eşya"
+],
+[
+"SAHOL",
+"Hacı Ömer Sabancı Holding",
+"Holding"
+],
+[
+"SAMAT",
+"Saray Matbaacılık Kağıtçılık Kırtasiyecilik",
+"Kağıt"
+],
+[
+"SANEL",
+"San-el Mühendislik Elektrik Taahhüt",
+"İnşaat"
+],
+[
+"SANFM",
+"Sanifoam Endüstri Ve Tüketim",
+"Kimya"
+],
+[
+"SANKO",
+"Sanko Pazarlama İthalat İhracat",
+"Toptan Ticaret"
+],
+[
+"SARAE",
+"Şa-ra Enerji İnşaat",
+"Metal Eşya"
+],
+[
+"SARKY",
+"Sarkuysan Elektrolitik Bakır",
+"Metal"
+],
+[
+"SASA",
+"Sasa Polyester",
+"Kimya"
+],
+[
+"SAYAS",
+"Say Yenilenebilir Enerji Ekipmanları",
+"Metal Eşya"
+],
+[
+"SDTTR",
+"Sdt Uzay Ve Savunma",
+"Savunma"
+],
+[
+"SEGMN",
+"Seğmen Kardeşler Gıda Üretim",
+"Gıda-İçecek"
+],
+[
+"SEGYO",
+"Şeker Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"SEKFK",
+"Şeker Finansal Kiralama",
+"Finans"
+],
+[
+"SEKUR",
+"Sekuro Plastik Ambalaj",
+"Kimya"
+],
+[
+"SELEC",
+"Selçuk Ecza Deposu",
+"Toptan Ticaret"
+],
+[
+"SELVA",
+"Selva Gıda",
+"Gıda-İçecek"
+],
+[
+"SERNT",
+"Seranit Granit Seramik",
+"Çimento"
+],
+[
+"SEYKM",
+"Seyitler Kimya",
+"Kimya"
+],
+[
+"SILVR",
+"Silverline Endüstri",
+"Metal Eşya"
+],
+[
+"SISE",
+"Türkiye Şişe Ve Cam",
+"Holding"
+],
+[
+"SKBNK",
+"Şekerbank",
+"Banka"
+],
+[
+"SKTAS",
+"Söktaş Tekstil",
+"Tekstil"
+],
+[
+"SKYLP",
+"Skyalp Finansal Teknolojiler",
+"Hukuk Ve Muhasebe Faaliyetleri"
+],
+[
+"SKYMD",
+"Şeker Yatırım Menkul Değerler",
+"Aracı Kurum"
+],
+[
+"SMART",
+"Smartiks Yazılım",
+"Teknoloji"
+],
+[
+"SMRTG",
+"Smart Güneş Enerjisi Teknolojileri",
+"Enerji"
+],
+[
+"SMRVA",
+"Sümer Varlık Yönetim",
+"Finans"
+],
+[
+"SNGYO",
+"Sinpaş Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"SNICA",
+"Sanica Isı",
+"Metal Eşya"
+],
+[
+"SOHOE",
+"Soho Giyim Ve Enerji",
+"Tekstil"
+],
+[
+"SOKE",
+"Söke Değirmencilik",
+"Gıda-İçecek"
+],
+[
+"SOKM",
+"Şok Marketler",
+"Perakende"
+],
+[
+"SONME",
+"Sönmez Filament Sentetik İplik",
+"GYO"
+],
+[
+"SRVGY",
+"Servet Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"SSAAT",
+"Saat Ve Saat",
+"Perakende"
+],
+[
+"SUNTK",
+"Sun Tekstil",
+"Tekstil"
+],
+[
+"SURGY",
+"Sur Tatil Evleri Gayrimenkul",
+"GYO"
+],
+[
+"SUWEN",
+"Suwen Tekstil",
+"Perakende"
+],
+[
+"SVGYO",
+"Savur Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"TABGD",
+"Tab Gıda",
+"Turizm"
+],
+[
+"TARKM",
+"Tarkim Bitki Koruma",
+"Kimya"
+],
+[
+"TATEN",
+"Tatlıpınar Enerji",
+"Enerji"
+],
+[
+"TATGD",
+"Tat Gıda",
+"Gıda-İçecek"
+],
+[
+"TAVHL",
+"Tav Havalimanları Holding",
+"Holding"
+],
+[
+"TBORG",
+"Türk Tuborg Bira",
+"Gıda-İçecek"
+],
+[
+"TCELL",
+"Turkcell İletişim Hizmetleri",
+"Telekom"
+],
+[
+"TCKRC",
+"Kıraç Galvaniz Telekominikasyon Metal",
+"Metal"
+],
+[
+"TDGYO",
+"Trend Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"TEHOL",
+"Tera Yatırım Teknoloji Holding",
+"Holding"
+],
+[
+"TEKTU",
+"Tek-art İnşaat Ticaret Turizm",
+"Turizm"
+],
+[
+"TEZOL",
+"Europap Tezol Kağıt",
+"Kağıt"
+],
+[
+"TGSAS",
+"Tgs Dış",
+"Toptan Ticaret"
+],
+[
+"THYAO",
+"Türk Hava Yolları",
+"Ulaştırma"
+],
+[
+"TKFEN",
+"Tekfen Holding",
+"Holding"
+],
+[
+"TKNKA",
+"Teknika Plast Teknik Kalıp",
+"Kimya"
+],
+[
+"TKNSA",
+"Teknosa İç Ve Dış",
+"Perakende"
+],
+[
+"TLMAN",
+"Trabzon Liman İşletmeciliği",
+"Ulaştırma"
+],
+[
+"TMPOL",
+"Temapol Polimer Plastik",
+"Kimya"
+],
+[
+"TMSN",
+"Tümosan Motor Ve Traktör",
+"Metal Eşya"
+],
+[
+"TNZTP",
+"Tapdi Oksijen Özel Sağlık",
+"Sağlık"
+],
+[
+"TOASO",
+"Tofaş Türk Otomobil Fabrikası",
+"Metal Eşya"
+],
+[
+"TRALT",
+"Türk Altın",
+"Madencilik"
+],
+[
+"TRCAS",
+"Turcas Holding",
+"Holding"
+],
+[
+"TRENJ",
+"Tr Doğal Enerji Kaynakları",
+"Ham Petrol Ve Doğal Gaz Çıkartılması"
+],
+[
+"TRGYO",
+"Torunlar Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"TRHOL",
+"Tera Finansal Yatırımlar Holding",
+"Holding"
+],
+[
+"TRMET",
+"Tr Anadolu Metal Madencilik",
+"Madencilik"
+],
+[
+"TSGYO",
+"Tskb Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"TSKB",
+"Türkiye Sınai Kalkınma Bankası",
+"Banka"
+],
+[
+"TSPOR",
+"Trabzonspor Sportif Yatırım",
+"Spor"
+],
+[
+"TTKOM",
+"Türk Telekomünikasyon",
+"Telekom"
+],
+[
+"TTRAK",
+"Türk Traktör Ve Ziraat",
+"Metal Eşya"
+],
+[
+"TUCLK",
+"Tuğçelik Alüminyum Ve Metal",
+"Metal"
+],
+[
+"TUKAS",
+"Tukaş Gıda",
+"Gıda-İçecek"
+],
+[
+"TUPRS",
+"Tüpraş-türkiye Petrol Rafinerileri",
+"Kimya"
+],
+[
+"TUREX",
+"Tureks Turizm Taşımacılık",
+"Ulaştırma"
+],
+[
+"TURGG",
+"Türker Proje Gayrimenkul",
+"İnşaat"
+],
+[
+"TURSG",
+"Türkiye Sigorta",
+"Sigorta"
+],
+[
+"UCAYM",
+"Üçay Mühendislik Enerji",
+"İnşaat"
+],
+[
+"UFUK",
+"Ufuk Yatırım Yönetim",
+"Holding"
+],
+[
+"ULAS",
+"Ulaşlar Turizm Enerji Tarım",
+"Turizm"
+],
+[
+"ULKER",
+"Ülker Bisküvi",
+"Gıda-İçecek"
+],
+[
+"ULUFA",
+"Ulusal Faktoring",
+"Finans"
+],
+[
+"ULUSE",
+"Ulusoy Elektrik İmalat Taahhüt",
+"Metal Eşya"
+],
+[
+"ULUUN",
+"Ulusoy Un",
+"Gıda-İçecek"
+],
+[
+"UNLU",
+"Ünlü Yatırım Holding",
+"Holding"
+],
+[
+"USHOL",
+"Us Yatırım Holding",
+"Holding"
+],
+[
+"VAKBN",
+"Türkiye Vakıflar Bankası T.",
+"Banka"
+],
+[
+"VAKFA",
+"Vakıf Faktoring",
+"Finans"
+],
+[
+"VAKFN",
+"Vakıf Finansal Kiralama",
+"Finans"
+],
+[
+"VAKKO",
+"Vakko Tekstil Ve Hazır",
+"Perakende"
+],
+[
+"VANGD",
+"Vanet Gıda Sanayi İç",
+"Gıda-İçecek"
+],
+[
+"VBTYZ",
+"Vbt Yazılım",
+"Teknoloji"
+],
+[
+"VERTU",
+"Verusaturk Girişim Sermayesi Yatırım",
+"GSYO"
+],
+[
+"VERUS",
+"Verusa Holding",
+"Holding"
+],
+[
+"VESBE",
+"Vestel Beyaz Eşya",
+"Metal Eşya"
+],
+[
+"VESTL",
+"Vestel Elektronik",
+"Metal Eşya"
+],
+[
+"VEYAS",
+"Türker Vangölü Enerji Yatırım",
+"Enerji"
+],
+[
+"VKGYO",
+"Vakıf Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"VKING",
+"Viking Kağıt Ve Selüloz",
+"Kağıt"
+],
+[
+"VRGYO",
+"Vera Konsept Gayrimenkul Yatırım",
+"GYO"
+],
+[
+"VSNMD",
+"Vişne Madencilik",
+"Madencilik"
+],
+[
+"YAPRK",
+"Yaprak Süt Ve Besi",
+"Tarım"
+],
+[
+"YATAS",
+"Yataş Yatak Ve Yorgan",
+"Tekstil"
+],
+[
+"YAYLA",
+"Yayla Enerji Üretim Turizm",
+"İnşaat"
+],
+[
+"YEOTK",
+"Yeo Teknoloji Enerji",
+"Mimarlık Ve Mühendislik Faaliyetleri; Teknik Muayene Ve Analiz"
+],
+[
+"YESIL",
+"Yeşil Yatırım Holding",
+"Holding"
+],
+[
+"YGGYO",
+"Yeni Gimat Gayrimenkul Yatırım",
+"GYO"
+],
+[
+"YIGIT",
+"Yiğit Akü Malzemeleri Nakliyat",
+"Metal Eşya"
+],
+[
+"YKBNK",
+"Yapı Ve Kredi Bankası",
+"Banka"
+],
+[
+"YKSLN",
+"Yükselen Çelik",
+"Metal"
+],
+[
+"YUNSA",
+"Yünsa Yünlü",
+"Tekstil"
+],
+[
+"YYLGD",
+"Yayla Agro Gıda",
+"Gıda-İçecek"
+],
+[
+"ZEDUR",
+"Zedur Enerji Elektrik",
+"Enerji"
+],
+[
+"ZERGY",
+"Zeray Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"ZGYO",
+"Z Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+],
+[
+"ZOREN",
+"Zorlu Enerji Elektrik",
+"Enerji"
+],
+[
+"ZRGYO",
+"Ziraat Gayrimenkul Yatırım Ortaklığı",
+"GYO"
+]
+],
+"endeksler": {
+"XU100": [
+"BINHO",
+"AGHOL",
+"AHGAZ",
+"AKBNK",
+"AKCNS",
+"AKFYE",
+"AKSA",
+"AKSEN",
+"ALARK",
+"ALBRK",
+"ALTNY",
+"ANSGR",
+"AEFES",
+"ANHYT",
+"ARCLK",
+"ASELS",
+"ASTOR",
+"AYGAZ",
+"BTCIM",
+"BERA",
+"BIMAS",
+"BRSAN",
+"BRYAT",
+"CCOLA",
+"CVKMD",
+"CWENE",
+"CANTE",
+"CIMSA",
+"DOHOL",
+"DOAS",
+"ECZYT",
+"EGEEN",
+"EGGUB",
+"ECILC",
+"EKGYO",
+"ENJSA",
+"ENERY",
+"ENKAI",
+"EREGL",
+"EUREN",
+"FENER",
+"FROTO",
+"GWIND",
+"GLYHO",
+"GUBRF",
+"GLRMK",
+"GRSEL",
+"SAHOL",
+"HEKTS",
+"ENTRA",
+"ISDMR",
+"ISMEN",
+"KRDMD",
+"KARSN",
+"KATMR",
+"TCKRC",
+"KCAER",
+"KCHOL",
+"KORDS",
+"LMKDC",
+"MAVI",
+"MGROS",
+"MPARK",
+"OBAMS",
+"ODAS",
+"OTKAR",
+"OYAKC",
+"PAHOL",
+"PGSUS",
+"PETKM",
+"RYSAS",
+"RGYAS",
+"SASA",
+"SNGYO",
+"SOKM",
+"TABGD",
+"TAVHL",
+"TKFEN",
+"TOASO",
+"TRGYO",
+"TRMET",
+"TRENJ",
+"TUKAS",
+"TCELL",
+"TUPRS",
+"TRALT",
+"THYAO",
+"GARAN",
+"HALKB",
+"ISCTR",
+"TSKB",
+"TURSG",
+"SISE",
+"VAKBN",
+"TTKOM",
+"TTRAK",
+"ULKER",
+"VESTL",
+"YKBNK",
+"ZOREN"
+],
+"XU050": [
+"AKBNK",
+"AKSEN",
+"ALARK",
+"AEFES",
+"ASELS",
+"ASTOR",
+"BTCIM",
+"BIMAS",
+"BRSAN",
+"CCOLA",
+"CVKMD",
+"CWENE",
+"CANTE",
+"CIMSA",
+"DOAS",
+"ECILC",
+"EKGYO",
+"ENERY",
+"ENKAI",
+"EREGL",
+"FROTO",
+"GUBRF",
+"GLRMK",
+"SAHOL",
+"HEKTS",
+"KRDMD",
+"KCHOL",
+"MAVI",
+"MGROS",
+"OYAKC",
+"PGSUS",
+"PETKM",
+"SASA",
+"TAVHL",
+"TOASO",
+"TRMET",
+"TCELL",
+"TUPRS",
+"TRALT",
+"THYAO",
+"GARAN",
+"HALKB",
+"ISCTR",
+"TSKB",
+"TURSG",
+"SISE",
+"VAKBN",
+"TTKOM",
+"ULKER",
+"YKBNK"
+],
+"XU030": [
+"AKBNK",
+"AEFES",
+"ASELS",
+"ASTOR",
+"BIMAS",
+"EKGYO",
+"ENKAI",
+"EREGL",
+"FROTO",
+"GUBRF",
+"SAHOL",
+"KRDMD",
+"KCHOL",
+"MGROS",
+"PGSUS",
+"PETKM",
+"SASA",
+"TAVHL",
+"TOASO",
+"TRMET",
+"TCELL",
+"TUPRS",
+"TRALT",
+"THYAO",
+"GARAN",
+"ISCTR",
+"SISE",
+"VAKBN",
+"TTKOM",
+"YKBNK"
+]
+}
+}

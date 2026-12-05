@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#132545">
+<meta name="description" content="Bilgi Vitrini: 15 basamaklı bilgi merdiveni, kategori çarkı, hızlı tur, kelime tahmini ve kronolojik sıralama. Tarih, coğrafya, bilim, edebiyat, sanat, spor ve dil soruları her gün yeni.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Bilgi Vitrini | Bilgi Yarışması</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Mono:wght@500&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800;9..40,900&family=Pacifico&display=swap">
+<link rel="stylesheet" href="app.css?v=1">
+<link rel="stylesheet" href="yayin.css?v=1">
+</head>
+<body>
+<div class="app">
+  <header class="band">
+    <div class="crest" id="crest"></div>
+    <div class="brand"><h1>Bilgi <em>Vitrini</em></h1><small id="subline">Bilgi Yarışması</small></div>
+    <span class="demo" id="demo" hidden>DEMO</span>
+    <div class="band-right"><span class="sess" id="sess">BAĞLANIYOR</span><time id="clock">--:--</time></div>
+    <nav class="tabs" id="tabs" role="tablist">
+      <button class="on" data-tab="oyna" role="tab">🎮 Oyna</button>
+      <button data-tab="cark" role="tab">🎡 Çark</button>
+      <button data-tab="hizli" role="tab">⚡ Hızlı Tur</button>
+      <button data-tab="kesfet" role="tab">✨ Keşfet</button>
+      <button data-tab="skor" role="tab">🏅 Skorlarım</button>
+      <a class="tab-yayin" href="?yayin=1" title="1920×1080 yayın görünümü (OBS)">📺 Yayın</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pane on" id="p-oyna"><div id="game"></div></section>
+    <section class="pane" id="p-cark"><div id="wheel"></div></section>
+    <section class="pane" id="p-hizli"><div id="quick"></div></section>
+    <section class="pane" id="p-kesfet">
+      <h3 class="sec">🔤 Kelime tahmini</h3><div id="word"></div>
+      <h3 class="sec">⏳ Kronolojik sıralama</h3><div id="order"></div>
+      <h3 class="sec">📌 Tarihte bugün</h3><div class="tb-app" id="bugunBox"></div>
+      <h3 class="sec">💡 Biliyor muydun?</h3><div class="facts" id="facts"></div>
+      <h3 class="sec">📰 Bilim ve kültür gündemi</h3><div class="news" id="news"></div>
+      <details class="health"><summary>Kaynak durumu</summary><div id="health"></div></details>
+    </section>
+    <section class="pane" id="p-skor"><div id="stats"></div></section>
+
+    <p class="legal"><strong>Bir Mr. Anduv! yapımıdır.</strong> Bilgi Vitrini bağımsız bir bilgi yarışması uygulamasıdır. Soru bankası bu uygulama için yazılmıştır. Otomatik sorular: Türkçe Vikipedi “Tarihte bugün” sayfaları (CC BY-SA), Wikidata (CC0), Open Trivia DB (CC BY-SA 4.0). Puanlar sanal puandır, para ödülü yoktur.</p>
+  </main>
+
+  <div class="ticker"><b class="tk-label">⏳ KRONOLOJİ</b><div class="tk-win"><div class="tk-track" id="track"></div></div></div>
+</div>
+
+<dialog class="sheet" id="sheet">
+  <form method="dialog"><button class="x" aria-label="Kapat">×</button></form>
+  <div id="sheetBody"></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="common.js?v=1"></script>
+<script src="app.js?v=1"></script>
+<script src="yayin.js?v=1"></script>
+<script>BA.start();</script>
+</body>
+</html>

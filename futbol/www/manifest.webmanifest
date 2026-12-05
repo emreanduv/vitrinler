@@ -1,0 +1,11 @@
+{
+  "name": "Futbol Vitrini — Canlı Skor Merkezi",
+  "short_name": "Futbol Vitrini",
+  "description": "Süper Lig, 1. Lig, Avrupa kupaları ve dünya liglerinden canlı skorlar, fikstür, puan durumu ve futbol gündemi; menajerlik oyunu tadında.",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf7ef",
+  "theme_color": "#12352a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

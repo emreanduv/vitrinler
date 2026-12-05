@@ -1,0 +1,10 @@
+first_seen.json
+sunucu.log*
+__pycache__
+node_modules
+ios
+android
+web
+magaza
+*.tgz
+.DS_Store

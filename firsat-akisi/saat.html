@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saat Vitrini | Mr. Anduv!</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@500;700;800;900&family=Pacifico&display=swap">
+<style>
+/* Saat Vitrini — Fırsat/Borsa/Futbol Akışı menajer çizgisi. Tuval 1920×792: birleşik yayında üst LED pano (144) ile alt bant (144) arası.
+   Tek başına açılınca pencereye sığar. Veri: /api/saat (saat/saat_kaynak.py). */
+:root{--ink:#173b40;--deep:#0f2a30;--teal:#1f8a70;--orange:#ed713c;--gold:#ffd23f;--paper:#fbf7ef;--line:#e2d8c6;--red:#e3262c}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#05100e;overflow:hidden}
+#sv{position:absolute;left:0;top:0;width:1920px;height:792px;transform-origin:0 0;overflow:hidden;background:var(--paper);color:var(--ink);font:500 24px/1.3 'DM Sans',Arial,sans-serif}
+
+/* başlık bandı (menajer ekranı) */
+.sv-band{position:absolute;left:0;top:0;width:1920px;height:124px;color:#fff;background:radial-gradient(ellipse at 18% -30%,#2c5d63,transparent 60%),linear-gradient(#123036,#0b1e22)}
+.sv-crest{position:absolute;left:36px;top:10px;width:96px;height:104px;border-radius:16px 16px 50% 50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ff9a52,#ed713c 60%,#b94a17);box-shadow:0 0 0 4px #fff,0 0 0 7px #0b1e22,0 10px 20px #0008}
+.sv-crest svg{width:66px;height:66px;margin-top:-6px;animation:svTick 1s steps(1) infinite}
+.sv-title{position:absolute;left:164px;top:12px;display:flex;align-items:baseline;gap:18px;white-space:nowrap}
+.sv-title h1{margin:0;font:900 48px/1 'DM Sans',sans-serif;letter-spacing:.5px}
+.sv-title span{font-size:26px;color:#cfe9e4;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.sv-title{max-width:calc(100% - 164px - var(--sag,760px) - 66px)}
+.sv-right{position:absolute;right:36px;top:14px;display:flex;align-items:center;gap:24px;white-space:nowrap}
+.sv-imza{font:800 22px/1 'DM Sans',sans-serif;color:#cfe9e4}
+.sv-imza b{font:400 28px/1 Pacifico,cursive;color:var(--gold);margin:0 4px}
+.sv-live{display:flex;align-items:center;gap:10px;font:900 22px/1 'DM Sans',sans-serif;letter-spacing:2px;color:#ff8a80}
+.sv-live i{width:13px;height:13px;border-radius:50%;background:#ff3b30;box-shadow:0 0 14px #ff3b30;animation:blink 1.2s infinite}
+.sv-right time{font:800 42px/1 'DM Sans',sans-serif}
+.sv-tabs{position:absolute;left:164px;bottom:0;display:flex;gap:8px}
+.sv-tabs span{padding:10px calc(var(--tf,22px) * .9) 11px;font-size:var(--tf,22px)!important;border-radius:12px 12px 0 0;background:linear-gradient(#4a6a6e,#30504f);color:#d9e8e5;font-weight:800;font-size:22px;white-space:nowrap;transition:background .3s,color .3s}
+.sv-tabs span em{font-style:normal;font-weight:700;font-size:.78em;opacity:.75;margin-left:6px}
+.sv-tabs span.on{background:var(--paper);color:var(--ink)}
+.sv-tabs span.off{opacity:.45}
+
+/* ana alan */
+.sv-main{position:absolute;left:0;top:124px;width:1920px;height:668px}
+.sv-photo{position:absolute;left:30px;top:22px;width:640px;height:624px;border-radius:18px;background:#fff;box-shadow:0 0 0 2px var(--line),0 10px 24px #0b1e2220;overflow:hidden}
+.sv-photo img{position:absolute;inset:26px 26px 58px;width:calc(100% - 52px);height:calc(100% - 84px);object-fit:contain}
+.sv-photo .src{position:absolute;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;justify-content:center;gap:8px;background:#f4efe4;border-top:2px solid var(--line);font:700 18px/1 'DM Sans',sans-serif;color:#5f7477}
+.sv-off{position:absolute;right:18px;top:18px;padding:12px 18px;border-radius:14px;background:var(--red);color:#fff;font:900 46px/1 'Barlow Condensed',sans-serif;box-shadow:0 0 0 4px #fff,0 8px 16px #0004;transform:rotate(6deg)}
+.sv-no{position:absolute;left:18px;top:18px;padding:8px 14px;border-radius:10px;background:var(--ink);color:#fff;font:800 20px/1 'DM Sans',sans-serif;letter-spacing:1px}
+.sv-no b{color:var(--gold)}
+
+.sv-info{position:absolute;left:706px;top:22px;width:740px;height:624px;display:flex;flex-direction:column}
+.sv-brand{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:10px;background:var(--bc,#173b40);color:#fff;font:900 30px/1 'DM Sans',sans-serif;letter-spacing:1px;box-shadow:0 3px 0 #0003}
+.sv-name{margin:14px 0 0;font:900 46px/1.08 'DM Sans',sans-serif;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sv-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;min-height:38px}
+.sv-chips span{padding:7px 14px;border-radius:999px;background:#fff;box-shadow:0 0 0 2px var(--line);font:800 19px/1 'DM Sans',sans-serif;color:#36505a;white-space:nowrap}
+.sv-chips span.k{background:#eaf5f0;box-shadow:0 0 0 2px #1f8a7066;color:var(--teal)}
+.sv-tbl{margin-top:16px;border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px var(--line)}
+.sv-tbl div{display:flex;justify-content:space-between;gap:20px;padding:9px 16px;font-size:22px;background:#fffdf8}
+.sv-tbl div:nth-child(even){background:#f4efe4}
+.sv-tbl dt{color:#5f7477;font-weight:700}
+.sv-tbl dd{margin:0;font-weight:800;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:470px;text-align:right}
+.sv-tbl dd.s{color:var(--orange)}
+
+/* fiyat: son fiyat damgası */
+.sv-price{position:relative;margin-top:auto;height:210px;border-radius:16px;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 85% -40%,#2c5d63,transparent 60%),linear-gradient(#123036,#0b1e22);box-shadow:0 10px 22px #0b1e2240}
+.sv-price .lbl{position:absolute;left:24px;top:18px;padding:7px 14px;border-radius:8px;background:var(--orange);font:900 22px/1 'DM Sans',sans-serif;letter-spacing:2px}
+.sv-price .old{position:absolute;left:226px;top:21px;font:800 30px/1 'Barlow Condensed',sans-serif;color:#9fb3b5;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:3px}
+.sv-price .now{position:absolute;left:22px;top:58px;height:120px;display:flex;align-items:center;font:900 118px/1 'Barlow Condensed',sans-serif;color:var(--gold);letter-spacing:1px;text-shadow:0 0 22px #ffd23f66,0 5px 0 #0006;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sv-price .now small{font-size:64px;margin-left:6px}
+.sv-price .save{position:absolute;right:24px;bottom:40px;padding:8px 14px;border-radius:10px;background:#2fa45f;font:900 26px/1 'DM Sans',sans-serif;white-space:nowrap}
+.sv-price .note{position:absolute;left:24px;right:24px;bottom:10px;font:700 16px/1 'DM Sans',sans-serif;color:#9fb3b5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sv-price .bar{position:absolute;left:0;top:0;height:6px;width:0;background:linear-gradient(90deg,var(--teal),var(--orange))}
+.sv-price.go .bar{animation:svFill var(--d,12s) linear forwards}
+.sv-price .stamp{position:absolute;right:30px;top:30px;padding:8px 16px;border:5px solid var(--gold);border-radius:12px;color:var(--gold);font:900 40px/1 'Barlow Condensed',sans-serif;letter-spacing:3px;transform:rotate(-8deg) scale(2.4);opacity:0}
+.sv-price.go .stamp{animation:svStamp .45s 1.1s cubic-bezier(.3,1.6,.5,1) forwards}
+
+/* sıradakiler */
+.sv-next{position:absolute;left:1476px;top:22px;width:414px;height:624px;border-radius:16px;background:#fffdf8;box-shadow:0 0 0 2px var(--line);overflow:hidden}
+.sv-next h3{margin:0;height:52px;display:flex;align-items:center;gap:10px;padding:0 18px;background:linear-gradient(#efe7d8,#e4dac7);font:900 22px/1 'DM Sans',sans-serif;letter-spacing:1px;color:var(--ink)}
+.sv-next h3 em{margin-left:auto;font-style:normal;font-weight:800;font-size:18px;color:#5f7477}
+.sv-q{display:flex;align-items:center;gap:14px;height:92px;padding:0 16px;border-bottom:1px solid var(--line)}
+.sv-q:nth-child(odd){background:#f8f3e9}
+.sv-q img{width:72px;height:72px;flex:0 0 72px;object-fit:contain;border-radius:10px;background:#fff;box-shadow:0 0 0 2px var(--line)}
+.sv-q div{min-width:0;flex:1}
+.sv-q b{display:block;font:900 19px/1.15 'DM Sans',sans-serif;color:var(--bc,#173b40);letter-spacing:.5px}
+.sv-q span{display:block;font:700 18px/1.2 'DM Sans',sans-serif;color:#36505a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sv-q i{flex:0 0 auto;font:900 28px/1 'Barlow Condensed',sans-serif;font-style:normal;color:var(--ink)}
+.sv-next h3.sv-h-on{border-top:2px solid var(--line);background:linear-gradient(#e9e4da,#ddd5c6);color:#4d5f63}
+.sv-q.on{opacity:.82}.sv-q.on img{filter:saturate(.85)}
+.sv-q small{display:block;font:800 14px/1.1 'DM Sans',sans-serif;letter-spacing:.6px;color:#8a7a55;margin-top:2px}
+.sv-foot{position:absolute;left:0;right:0;bottom:0;height:48px;display:flex;align-items:center;justify-content:center;padding:0 14px;background:var(--ink);color:#cfe9e4;font:700 16px/1.2 'DM Sans',sans-serif;text-align:center}
+
+/* geçiş */
+.sv-in .sv-photo img{animation:svPop .6s cubic-bezier(.2,.9,.3,1.2) both}
+.sv-in .sv-info>*{animation:svIn .5s cubic-bezier(.2,.8,.2,1) both}
+.sv-in .sv-info>*:nth-child(2){animation-delay:.06s}.sv-in .sv-info>*:nth-child(3){animation-delay:.12s}.sv-in .sv-info>*:nth-child(4){animation-delay:.18s}.sv-in .sv-info>*:nth-child(5){animation-delay:.24s}
+.sv-in .sv-off{animation:svBadge .6s .5s cubic-bezier(.3,1.6,.5,1) both}
+
+/* hazırlanıyor */
+.sv-empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
+.sv-empty b{font:900 54px/1 'DM Sans',sans-serif}
+.sv-empty span{font-size:28px;color:#5f7477}
+.sv-empty p{display:flex;gap:10px;margin:10px 0 0}
+.sv-empty p i{font-style:normal;padding:8px 16px;border-radius:10px;background:#fff;box-shadow:0 0 0 2px var(--line);font-weight:800}
+[hidden]{display:none!important}
+
+/* ═══ Saatin Fırsatı: her saat başı vitrinin en büyük indirimi tam ekran, geri sayımlı ═══ */
+.sv-hotchip{display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:12px;background:#ffd23f1a;box-shadow:inset 0 0 0 2px #ffd23f88;font:800 20px/1 'DM Sans',sans-serif;color:#ffe79a}
+.sv-hotchip b{font:900 28px/1 'Barlow Condensed',sans-serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.sv-hotchip.soon{background:var(--red);box-shadow:0 0 0 2px #fff,0 0 22px #e3262c;color:#fff;animation:svPulse 1s ease-in-out infinite}
+.sv-hotchip.soon b{color:#fff}
+#svHot{position:absolute;inset:0;z-index:20;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 30% 50%,#2c5d63,#0b1e22 70%)}
+#svHot:before{content:'';position:absolute;left:-30%;top:-80%;width:160%;height:260%;background:repeating-conic-gradient(from 0deg at 30% 50%,#ffd23f14 0 7deg,transparent 7deg 18deg);animation:svRays 30s linear infinite}
+.sh-photo{position:absolute;left:70px;top:70px;width:660px;height:652px;border-radius:24px;background:#fff;box-shadow:0 0 0 6px var(--gold),0 0 60px #ffd23f88,0 20px 40px #0008;animation:svPop .8s cubic-bezier(.2,.9,.3,1.2) both}
+.sh-photo img{position:absolute;inset:30px 30px 70px;width:calc(100% - 60px);height:calc(100% - 100px);object-fit:contain}
+.sh-photo .src{position:absolute;left:0;right:0;bottom:0;height:48px;display:flex;align-items:center;justify-content:center;border-radius:0 0 24px 24px;background:#f4efe4;color:#5f7477;font:700 19px/1 'DM Sans',sans-serif}
+.sh-off{position:absolute;right:-26px;top:-26px;width:190px;height:190px;border-radius:50%;display:grid;place-items:center;background:var(--red);box-shadow:0 0 0 6px #fff,0 12px 24px #0007;font:900 64px/1 'Barlow Condensed',sans-serif;transform:rotate(10deg);animation:svBadge .7s 1.4s cubic-bezier(.3,1.6,.5,1) both}
+.sh-info{position:absolute;left:800px;top:56px;right:70px;bottom:40px;display:flex;flex-direction:column}
+.sh-kick{align-self:flex-start;display:flex;align-items:center;gap:14px;padding:10px 22px;border-radius:14px;background:var(--gold);color:#0b1e22;font:900 54px/1 'Barlow Condensed',sans-serif;letter-spacing:3px;box-shadow:0 6px 0 #0006;animation:svIn .5s both}
+.sh-sub{margin-top:14px;font:800 24px/1.2 'DM Sans',sans-serif;color:#cfe9e4;animation:svIn .5s .1s both}
+.sh-brand{margin-top:22px;align-self:flex-start;padding:8px 18px;border-radius:10px;background:var(--bc,#173b40);font:900 30px/1 'DM Sans',sans-serif;letter-spacing:1px;box-shadow:0 0 0 2px #fff6;animation:svIn .5s .2s both}
+.sh-name{margin:12px 0 0;font:900 46px/1.1 'DM Sans',sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;animation:svIn .5s .3s both}
+.sh-prices{position:relative;margin-top:auto;height:250px}
+.sh-old{position:absolute;left:0;top:0;font:900 76px/1 'Barlow Condensed',sans-serif;color:#cfd8d9;font-variant-numeric:tabular-nums}
+.sh-old:after{content:'';position:absolute;left:-8px;right:-8px;top:50%;height:8px;border-radius:4px;background:var(--red);transform:scaleX(0) rotate(-6deg);transform-origin:0 50%;animation:shSlash .35s .9s cubic-bezier(.6,0,.4,1) forwards}
+.sh-old{animation:shDim .4s 1.3s forwards}
+.sh-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;animation:svIn .5s .4s both}
+.sh-chips span{padding:8px 16px;border-radius:999px;background:#ffffff14;box-shadow:inset 0 0 0 2px #ffffff33;font:800 22px/1 'DM Sans',sans-serif;color:#e6f2ef;white-space:nowrap}
+.sh-chips span.k{background:#ffd23f22;box-shadow:inset 0 0 0 2px #ffd23f99;color:var(--gold)}
+@keyframes shDim{to{opacity:.55}}
+.sh-now{position:absolute;left:0;top:80px;font:900 150px/1 'Barlow Condensed',sans-serif;color:var(--gold);text-shadow:0 0 34px #ffd23f88,0 6px 0 #0007;font-variant-numeric:tabular-nums;white-space:nowrap;opacity:0;transform:scale(1.6);transform-origin:0 50%;animation:shSlam .5s 1.3s cubic-bezier(.3,1.5,.5,1) forwards}
+.sh-save{position:absolute;right:0;top:110px;padding:12px 20px;border-radius:14px;background:#2fa45f;font:900 34px/1 'DM Sans',sans-serif;white-space:nowrap;box-shadow:0 0 0 3px #fff;opacity:0;animation:svBadge .6s 1.9s cubic-bezier(.3,1.6,.5,1) forwards}
+.sh-note{margin-top:8px;font:700 18px/1.2 'DM Sans',sans-serif;color:#9fb3b5}
+.sh-cd{position:absolute;right:70px;top:56px;display:flex;align-items:center;gap:12px;padding:10px 18px;border-radius:14px;background:#0b1e22cc;box-shadow:inset 0 0 0 2px #ffd23f88;font:800 22px/1 'DM Sans',sans-serif;color:#cfe9e4}
+.sh-cd b{font:900 44px/1 'Barlow Condensed',sans-serif;color:var(--gold);min-width:56px;text-align:right;font-variant-numeric:tabular-nums}
+.sh-bar{position:absolute;left:0;bottom:0;height:10px;width:0;background:linear-gradient(90deg,var(--gold),var(--orange),var(--red));animation:svFill var(--d,45s) linear forwards}
+#svHot.out{animation:shOut .6s ease-in forwards}
+.sh-prices.tek .sh-now{top:30px;animation-delay:.4s}
+.su-card{position:absolute;left:170px;right:170px;top:140px;bottom:50px;display:flex;flex-direction:column;align-items:flex-start;padding:46px 60px;border-radius:26px;background:#0b1e22cc;box-shadow:0 0 0 4px var(--gold),0 0 60px #ffd23f55}
+.su-ad{margin:22px 0 0;font:900 84px/1 'DM Sans',sans-serif;color:#fff;animation:svIn .5s .15s both}
+.su-alt{margin-top:12px;font:800 34px/1.2 'DM Sans',sans-serif;color:var(--gold);animation:svIn .5s .25s both}
+.su-metin{margin:22px 0 0;max-width:1400px;font:600 32px/1.4 'DM Sans',sans-serif;color:#e6f2ef;animation:svIn .5s .35s both}
+.su-card .sh-note{margin-top:auto}
+@keyframes shSlash{to{transform:scaleX(1) rotate(-6deg)}}
+@keyframes shSlam{to{opacity:1;transform:none}}
+@keyframes shOut{to{opacity:0;transform:scale(1.04)}}
+@keyframes svRays{to{transform:rotate(360deg)}}
+@keyframes svPulse{50%{transform:scale(1.06)}}
+@keyframes blink{50%{opacity:.25}}
+@keyframes svFill{to{width:100%}}
+@keyframes svStamp{to{transform:rotate(-8deg) scale(1);opacity:1}}
+@keyframes svPop{from{transform:scale(.82) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes svIn{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes svBadge{from{transform:rotate(30deg) scale(0)}to{transform:rotate(6deg) scale(1)}}
+@keyframes svTick{50%{transform:rotate(1.5deg)}}
+</style>
+</head>
+<body>
+<div id="sv">
+  <header class="sv-band">
+    <div class="sv-crest"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="22" y="2" width="20" height="14" rx="4" fill="#0b1e22"/><rect x="22" y="48" width="20" height="14" rx="4" fill="#0b1e22"/><circle cx="32" cy="32" r="20" fill="#fff" stroke="#0b1e22" stroke-width="5"/><rect x="52" y="28" width="6" height="8" rx="2" fill="#0b1e22"/><path d="M32 32V19M32 32l8 5" stroke="#0b1e22" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="2.6" fill="#ed713c"/></svg></div>
+    <div class="sv-title"><h1 id="svH1">Saat Vitrini</h1><span id="svSub">Kol saatleri · saatçilerin güncel fiyatları</span></div>
+    <div class="sv-right"><span class="sv-hotchip" id="svHotChip" hidden>⏰ SAATİN FIRSATI <b id="svHotAt"></b></span><span class="sv-imza">Bir <b>Mr. Anduv!</b> yapımıdır.</span><span class="sv-live"><i></i>CANLI</span><time id="svClock">--:--</time></div>
+    <nav class="sv-tabs" id="svTabs"></nav>
+  </header>
+  <main class="sv-main" id="svMain">
+    <div class="sv-empty" id="svEmpty"><b>⌚ Vitrin hazırlanıyor</b><span>Saatçilerin sayfaları taranıyor; birkaç dakika içinde ürünler burada.</span><p id="svEmptyBrands"></p></div>
+    <section id="svCard" hidden>
+      <div class="sv-photo"><img id="svImg" alt=""><span class="sv-no" id="svNo"></span><span class="sv-off" id="svOff" hidden></span><div class="src" id="svSrc"></div></div>
+      <div class="sv-info">
+        <span class="sv-brand" id="svBrand"></span>
+        <h2 class="sv-name" id="svName"></h2>
+        <div class="sv-chips" id="svChips"></div>
+        <dl class="sv-tbl" id="svTbl"></dl>
+        <div class="sv-price" id="svPrice"><i class="bar"></i><span class="lbl">SON FİYAT</span><span class="old" id="svOld"></span><span class="now" id="svNow"></span><span class="stamp">VİTRİNDE</span><span class="save" id="svSave" hidden></span><span class="note" id="svNote"></span></div>
+      </div>
+      <aside class="sv-next"><h3>⏭ SIRADAKİLER <em id="svLeft"></em></h3><div id="svQueue"></div><h3 class="sv-h-on">⏮ ÖNCEKİLER <em>az önce ekranda</em></h3><div id="svPrev"></div><div class="sv-foot">Satış bizde değil · fiyat ve stok satıcının sitesinde</div></aside>
+    </section>
+  </main>
+  <section id="svHot" hidden></section>
+</div>
+<script>
+// Hata bildirimi: yayın tarayıcısında (OBS) bir şey bozulursa sunucu günlüğüne (sunucu.log) düşsün
+window.addEventListener('error', function(e){ try { var m = (e.message || 'hata') + ' @' + (e.lineno || '?') + ':' + (e.colno || '?') + ' · ' + navigator.userAgent;
+  (new Image()).src = '/api/hata?k=saat&m=' + encodeURIComponent(m.slice(0, 600)); } catch(_){} });
+</script>
+<script>
+(function(){
+  const qs = new URLSearchParams(location.search);
+  const SURE = Math.min(60, Math.max(5, Number(qs.get('sure')) || 12));           // kart başına saniye
+  const API = (qs.get('api') || '') + '/api/saat';
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const two = (n) => String(n).padStart(2, '0');
+  const ist = () => { const d = new Date(); return new Date(d.getTime() + (d.getTimezoneOffset() + 180) * 60000); };
+  const NF0 = new Intl.NumberFormat('tr-TR', { maximumFractionDigits:0 }), NF2 = new Intl.NumberFormat('tr-TR', { minimumFractionDigits:2, maximumFractionDigits:2 });
+  const fmt = (v) => v == null ? '—' : (Math.abs(v - Math.round(v)) < .005 ? NF0.format(Math.round(v)) : NF2.format(v));
+  const BC = { 'Nacar':'#8f1d2c', 'Quantum':'#0e6b5c', 'Dice Kayek':'#7a2048', 'TAF Watch':'#1d3c78', 'Pomander':'#5b2a86', 'Svenn':'#8a5a2b', 'Zebrino':'#4f6b2a', 'ZEN Pırlanta':'#1b1b1b', 'Altınbaş':'#9a7b2f', 'Zippo':'#b3121f', 'S.T. Dupont':'#2a2a2a', 'Sümer Telkari':'#6d7b86', 'Orient':'#7a1f1f', 'Daniel Klein':'#3b4a5a', 'Kronen & Söhne':'#24323f', 'Homies':'#5a4a8a', 'Garmin':'#1a5a8a', 'Samsung':'#1428a0', 'Huawei':'#c7000b', 'Apple':'#3a3a3c', 'Amazfit':'#2b6f4e', 'Xiaomi':'#d4570f', 'Fenerbahçe':'#0d2c6c', 'Galatasaray':'#a90432', 'Beşiktaş':'#1a1a1a', 'Trabzonspor':'#6e1630', 'Festina':'#0f4c81', 'Fossil':'#5a3e2b', 'Freelook':'#2d6a6a', 'Ferrè Milano':'#1c1c3a', 'Ferro':'#6b6b6b', 'Momentus':'#2b4c7e', 'Hislon':'#7a5a2b', 'David Guner':'#1d2427', 'Reward':'#c2410c', 'Seiko':'#0b3d91', 'Casio':'#1a5fb4' };
+  const GUN = ['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'], AY = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+
+  // tek başına açılınca pencereye sığdır (birleşik yayında iframe zaten 1920×792)
+  function fit(){ const s = Math.min(innerWidth / 1920, innerHeight / 792); $('sv').style.transform = `scale(${s})`; $('sv').style.left = `${(innerWidth - 1920 * s) / 2}px`; $('sv').style.top = `${(innerHeight - 792 * s) / 2}px`; }
+  addEventListener('resize', fit); fit();
+  function clock(){ const d = ist(); $('svClock').textContent = `${two(d.getHours())}:${two(d.getMinutes())}`; }
+  setInterval(clock, 5000); clock();
+
+  let data = null, queue = [], at = 0, timer = null, brandOrder = [], gecmis = [];
+  const sig = (d) => (d.items || []).map(u => u.id + u.fiyat).join();
+  // markalar sırayla: her kartta başka marka (Nacar → Momentus → … → Casio → Nacar …), marka içinde indirimli önce
+  // 01.11 (Emre): yayın her yenilendiğinde baştan aynı ürünler gelmesin —
+  // her marka kendi içinde güne göre karışır (gün içinde sıra sabit), açılışta sıra saate göre kaldığı yerden sürer
+  const gunTohum = () => { const d = ist(); return d.getFullYear() * 1000 + Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5); };
+  function karistir(a, tohum){
+    let t = tohum >>> 0; const r = () => { t += 0x6D2B79F5; let x = Math.imul(t ^ t >>> 15, 1 | t); x ^= x + Math.imul(x ^ x >>> 7, 61 | x); return ((x ^ x >>> 14) >>> 0) / 4294967296; };
+    for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+  function build(items, markalar){
+    const by = {}; items.forEach(u => (by[u.marka] = by[u.marka] || []).push(u));
+    const tohum = gunTohum(); Object.keys(by).forEach((m, i) => karistir(by[m], tohum * 31 + i));
+    brandOrder = (markalar || Object.keys(by)).filter(m => by[m] && by[m].length);
+    const out = [];
+    while(brandOrder.some(m => by[m].length)) for(const m of brandOrder) if(by[m].length) out.push(by[m].shift());
+    return fiyatSirala(out);
+  }
+  // 01.11 (Emre): üst üste hep pahalı ya da hep uygun gelmesin — uygun · orta · pahalı dilimleri sırayla, yan yana aynı marka da gelmesin
+  function fiyatSirala(out){
+    if(out.length < 6) return out;
+    const f = out.map(u => u.fiyat).sort((a, b) => a - b), e1 = f[Math.floor(f.length / 3)], e2 = f[Math.floor(f.length * 2 / 3)];
+    const dilim = [[], [], []]; out.forEach(u => dilim[u.fiyat < e1 ? 0 : u.fiyat < e2 ? 1 : 2].push(u));
+    const sira = [1, 2, 0], son = []; let i = 0;
+    while(dilim.some(d => d.length)){
+      const d = dilim[sira[i++ % 3]]; if(!d.length) continue;
+      const onceki = son[son.length - 1];
+      let k = 0; while(onceki && k < d.length - 1 && k < 6 && d[k].marka === onceki.marka) k++;
+      son.push(d.splice(k, 1)[0]);
+    }
+    return son;
+  }
+  async function load(){
+    try {
+      const r = await fetch(API, { cache:'no-store' }); if(!r.ok) throw 0;
+      const d = await r.json();
+      if(!data || sig(d) !== sig(data)){
+        const first = !data || !queue.length;
+        data = d; const cur = queue[at];
+        queue = build(d.items || [], d.markalar);
+        at = cur ? Math.max(0, queue.findIndex(u => u.id === cur.id)) : 0;
+        tabs(); if(first && queue.length){ at = Math.floor(Date.now() / 1000 / SURE) % queue.length; show(); }
+      }
+      empty();
+    } catch(e){ empty(); }
+  }
+  function empty(){
+    const none = !queue.length;
+    $('svEmpty').hidden = !none; $('svCard').hidden = none;
+    if(none){ const m = (data && data.markalar) || ['Nacar','Quantum','Momentus','Hislon','TAF Watch','Pomander','Svenn','Zebrino','Dice Kayek','David Guner','Reward','Seiko','Casio','Orient','Daniel Klein','Festina','Fossil','Freelook','Ferrè Milano','Ferro','ZEN Pırlanta','Altınbaş','Zippo','S.T. Dupont','Sümer Telkari'];
+      $('svEmptyBrands').innerHTML = m.map(x => `<i style="color:${BC[x] || '#173b40'}">${esc(x)}</i>`).join(''); tabs(); }
+  }
+  function tabs(cur){
+    const m = (data && data.markalar) || ['Nacar','Quantum','Momentus','Hislon','TAF Watch','Pomander','Svenn','Zebrino','Dice Kayek','David Guner','Reward','Seiko','Casio','Orient','Daniel Klein','Festina','Fossil','Freelook','Ferrè Milano','Ferro','ZEN Pırlanta','Altınbaş','Zippo','S.T. Dupont','Sümer Telkari'];
+    const n = {}; queue.forEach(u => n[u.marka] = (n[u.marka] || 0) + 1);
+    const vis = m.filter(x => n[x] || !queue.length || m.length <= 9);   // çok marka varsa boş olanlar sekmede görünmez
+    const tb = $('svTabs'); tb.innerHTML = vis.map(x => `<span class="${x === cur ? 'on' : n[x] ? '' : 'off'}">${esc(x)}${n[x] ? `<em>${n[x]}</em>` : ''}</span>`).join('');
+    // sekmeler sağdaki imzaya taşmasın: sığana kadar punto/boşluk küçülür
+    let fs = 22; tb.style.setProperty('--tf', fs + 'px');
+    while(tb.scrollWidth > 1920 - 164 - 24 && fs > 14){ fs -= 1; tb.style.setProperty('--tf', fs + 'px'); }
+    const d = ist(), na = queue.filter(u => u.tur === 'aksesuar').length, nk = queue.filter(u => u.tur === 'akilli').length, nc = queue.filter(u => u.tur === 'kulup').length, ns = queue.length - na - nk - nc;
+    $('svSub').textContent = `${ns ? ns + ' saat · ' : ''}${nk ? nk + ' akıllı saat · ' : ''}${nc ? nc + ' kulüp ürünü · ' : ''}${na ? na + ' aksesuar · ' : ''}${d.getDate()} ${AY[d.getMonth()]} ${GUN[d.getDay()]}`;
+  }
+  function when(iso){ if(!iso) return ''; const t = new Date(iso); if(isNaN(t)) return ''; const d = new Date(t.getTime() + (t.getTimezoneOffset() + 180) * 60000);
+    return `${two(d.getDate())}.${two(d.getMonth() + 1)} ${two(d.getHours())}:${two(d.getMinutes())}`; }
+  function show(){
+    clearTimeout(timer);
+    if(hotOn) return;
+    if(!queue.length) return empty();
+    if(at >= queue.length) at = 0;
+    const u = queue[at], bc = BC[u.marka] || '#173b40';
+    const card = $('svCard'); card.classList.remove('sv-in'); void card.offsetWidth; card.classList.add('sv-in');
+    card.style.setProperty('--bc', bc);
+    const img = $('svImg'); img.src = u.resim; img.alt = u.ad;
+    $('svNo').innerHTML = `SIRA <b>${two(at + 1)}</b> / ${queue.length}`;
+    $('svOff').hidden = !u.indirim; $('svOff').textContent = u.indirim ? `−%${u.indirim}` : '';
+    $('svSrc').innerHTML = `📷 Fotoğraf: ${esc(u.site)}`;
+    $('svBrand').textContent = u.marka.toUpperCase(); $('svBrand').style.setProperty('--bc', bc);
+    let name = u.ad; if(name.toLocaleLowerCase('tr-TR').startsWith(u.marka.toLocaleLowerCase('tr-TR'))) name = name.slice(u.marka.length).trim();
+    $('svName').textContent = name || u.model || u.ad;
+    $('svChips').innerHTML = (u.model ? `<span class="k">${esc(u.model)}</span>` : '') + (u.ozellik || []).slice(0, 4).map(x => `<span>${esc(x)}</span>`).join('');
+    const ayni = queue.filter(x => x.marka === u.marka).map(x => x.fiyat), lo = Math.min(...ayni), hi = Math.max(...ayni);
+    const rows = [u.cins ? ['Kullanım', u.cins] : null, ['Satıcı', `${u.satici} · ${u.site}`, 's'], ['Stok', u.stok ? 'Satıcıda var' : 'Satıcıda tükenmiş olabilir'],
+                  ayni.length > 1 ? [`${u.marka} vitrinde`, `${ayni.length} ${u.tur === 'aksesuar' || u.tur === 'kulup' ? 'ürün' : 'saat'} · ₺${NF0.format(Math.round(lo))} – ₺${NF0.format(Math.round(hi))}`] : null].filter(Boolean);
+    $('svTbl').innerHTML = rows.map(([k, v, c]) => `<div><dt>${esc(k)}</dt><dd class="${c || ''}">${esc(v)}</dd></div>`).join('');
+    // ad iki satıra taşınca tablo fiyat kutusuna değmesin: sığmayan son satırları at
+    const tbx = $('svTbl'), prx = $('svPrice');
+    while(tbx.children.length > 2 && tbx.getBoundingClientRect().bottom > prx.getBoundingClientRect().top - 10) tbx.lastElementChild.remove();
+    $('svOld').textContent = u.eski ? `₺${NF0.format(Math.round(u.eski))}` : '';
+    $('svSave').hidden = !u.eski; $('svSave').textContent = u.eski ? `₺${NF0.format(Math.round(u.eski - u.fiyat))} indirim` : '';
+    $('svNote').textContent = `Fiyat ${u.satici} sitesinden · ${when(data && data.checkedAt)} itibarıyla · değişmiş olabilir`;
+    // fiyat sayacı: hızla yükselip son fiyatta durur, sonra damga
+    const now = $('svNow'), target = u.fiyat, t0 = performance.now(), dur = 1000;
+    // fiyat kutuya sığsın (damgaya değmesin): son metne göre punto küçülür
+    now.style.fontSize = ''; now.textContent = `₺${NF0.format(Math.round(target))}`;
+    const room = $('svPrice').clientWidth - 330; let fs = 118;
+    while(now.scrollWidth > room && fs > 70){ fs -= 6; now.style.fontSize = fs + 'px'; }
+    (function tick(t){ const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      now.textContent = `₺${NF0.format(Math.round(k < 1 ? target * e : target))}`; if(k < 1) requestAnimationFrame(tick); })(t0);
+    const pr = $('svPrice'); pr.style.setProperty('--d', SURE + 's'); pr.classList.remove('go'); void pr.offsetWidth; pr.classList.add('go');
+    // sıradakiler
+    // 01.11 (Emre): sıradaki iki ürün + öncekiler (bir ve iki önce ekrandakiler: yayına yeni gelen geri dönüp bakabilsin)
+    const satir = (x, ek, not) => `<div class="sv-q${ek}" style="--bc:${BC[x.marka] || '#173b40'}"><img src="${esc(x.resim)}" alt=""><div><b>${esc(x.marka.toUpperCase())}</b><span>${esc(x.model || x.ad)}</span>${not ? `<small>${not}</small>` : ''}</div><i>₺${NF0.format(Math.round(x.fiyat))}</i></div>`;
+    const nx = [1, 2, 3].map(i => queue[(at + i) % queue.length]).filter((x, i, a) => x && x !== u && a.indexOf(x) === i).slice(0, 2);
+    $('svQueue').innerHTML = nx.map(x => satir(x, '', '')).join('');
+    if(gecmis[gecmis.length - 1] !== u.id){ gecmis.push(u.id); if(gecmis.length > 6) gecmis.shift(); }
+    let onc = gecmis.slice(0, -1).reverse().map(id => queue.find(x => x.id === id)).filter(Boolean);
+    if(!onc.length) onc = [1, 2].map(i => queue[(at - i + queue.length * 2) % queue.length]);   // yayın yeni açıldıysa sıradaki listeden
+    onc = onc.filter((x, i, a) => x && x !== u && a.indexOf(x) === i).slice(0, 2);
+    $('svPrev').innerHTML = onc.map((x, i) => satir(x, ' on', i ? '2 ÜRÜN ÖNCE' : '1 ÜRÜN ÖNCE')).join('');
+    $('svLeft').textContent = `${queue.length} ürün`;
+    $('svH1').textContent = u.tur === 'aksesuar' ? 'Aksesuar Vitrini' : u.tur === 'akilli' ? 'Akıllı Saat Vitrini' : u.tur === 'kulup' ? 'Kulüp Vitrini' : 'Saat Vitrini';
+    document.querySelector('.sv-title').style.setProperty('--sag', document.querySelector('.sv-right').offsetWidth + 'px');
+    tabs(u.marka);
+    timer = setTimeout(() => { at = (at + 1) % queue.length; show(); }, SURE * 1000);
+  }
+  // fotoğraf açılmazsa o kartı atla
+  $('svImg').addEventListener('error', () => { clearTimeout(timer); timer = setTimeout(() => { at = (at + 1) % queue.length; show(); }, 400); });
+  // ═════════ Saatin Fırsatı ═════════
+  // Her saat başı (&firsatdk=30 → yarım saatte bir) vitrinin en büyük indirimi 45 sn tam ekran. Son 5 dakikada başlıkta geri sayım.
+  // Aynı saat arka arkaya gelmez (son 6 seçim hariç). İndirimli saat yoksa o saat atlanır.
+  const ARALIK = [15, 20, 30, 60].includes(Number(qs.get('firsatdk'))) ? Number(qs.get('firsatdk')) : 60, HOT_SURE = 30;   // 01.11 (Emre): Saatin Fırsatı ve Aksesuar Seçkisi en çok yarım dakika
+  let hotOn = false, hotT = null, lastSlot = null; const recent = [];
+  try { JSON.parse(localStorage.getItem('svHotRecent') || '[]').forEach(x => recent.push(x)); } catch(e){}
+  const nextSlot = () => { const d = ist(), m = d.getHours() * 60 + d.getMinutes(), n = (Math.floor(m / ARALIK) + 1) * ARALIK;
+    const left = (n - m) * 60 - d.getSeconds(); return { left, hh: `${two(Math.floor(n / 60) % 24)}:${two(n % 60)}` }; };
+  function pickHot(){
+    const c = queue.filter(u => u.indirim > 0 && u.eski).sort((a, b) => b.indirim - a.indirim || (b.eski - b.fiyat) - (a.eski - a.fiyat));
+    return c.find(u => !recent.includes(u.id)) || c[0] || null;
+  }
+  function hotChip(){
+    const has = queue.some(u => u.indirim > 0);
+    $('svHotChip').hidden = !has || hotOn;
+    if(!has) return;
+    const { left, hh } = nextSlot(), soon = left <= 300;
+    $('svHotChip').classList.toggle('soon', soon);
+    $('svHotAt').textContent = soon ? `${two(Math.floor(left / 60))}:${two(left % 60)}` : `${hh}'de`;
+  }
+  // 💎 Aksesuar Seçkisi (31.10): her saatin buçuğunda (xx:30) tesbih · bileklik · kol düğmesi · çakmak — en şık parça, sırayla
+  const reSecki = [];
+  function pickSecki(){
+    const c = queue.filter(u => u.tur === 'aksesuar').sort((a, b) => b.fiyat - a.fiyat);
+    if(!c.length) return null;
+    const by = {}; c.forEach(u => (by[u.marka] = by[u.marka] || []).push(u));      // markalar sırayla, her markadan en değerlisi önce
+    const markalar = Object.keys(by), m = markalar[(Math.floor(Date.now() / 1800000)) % markalar.length];
+    return by[m].find(u => !reSecki.includes(u.id)) || c.find(u => !reSecki.includes(u.id)) || c[0];
+  }
+  // 🎖️ Usta Köşesi (31.10): her saatin 45. dakikasında 20 sn tanıtım — fiyatı/online satışı olmayan ustalar (fotoğraf yok, kaynaklı metin)
+  const USTALAR = [
+    { ad:'Sevan Bıçakçı', alt:'İstanbullu mücevher ustası', metin:'Bizans ve Osmanlı motiflerini kendi çizgisiyle işleyen, eserleri dünya müzayedelerinde yer alan usta. İlk saat koleksiyonunu 85 el yapımı parçayla Watches & Wonders Miami\'de tanıttı.', kaynak:'sevanbicakci.com' },
+    { ad:'Jacob & Co.', etiket:'💎 PRESTİJ KÖŞESİ', alt:'New York · 1986', metin:'Jacob Arabo\'nun 1986\'da New York\'ta kurduğu, iri pırlantalı ve karmaşık mekanizmalı saatleriyle bilinen marka. Dünyadaki en büyük butiğini 2023\'te Riyad\'da Cristiano Ronaldo\'nun katılımıyla açtı. Türkiye\'de yetkili satış noktası yok.', kaynak:'thehourmarkers.com · velvetboxsociety.com' },
+    { ad:'Oltu taşı', alt:'Erzurum · coğrafi işaretli', metin:'Erzurum Oltu\'dan çıkan siyah, hafif ve sıcak dokulu taş. Tesbih, yüzük ve takıda kullanılır; menşei TÜRKPATENT coğrafi işaretiyle korunur.', kaynak:'ci.turkpatent.gov.tr' },
+  ];
+  // 🧭 Koleksiyoner Köşesi (01.11): her saatin 15. dakikasında 20 sn — saat tarihinin efsaneleri, müzayede rekorları, müzeler (kaynaklı, fotoğrafsız)
+  const KOLEKSIYON = [
+    { ad:'Patek Philippe · Henry Graves', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'Süperkomplikasyon · 1933 · 18 ayar altın cep saati', metin:'Bankacı Henry Graves için yapıldı; 24 fonksiyonuyla bilgisayar yardımı olmadan yapılmış en karmaşık mekanik saat. Tasarımı 3, yapımı 5 yıl sürdü. 2014\'te Cenevre\'de 23.237.000 İsviçre frangına satıldı.', kaynak:'wikipedia.org · Sotheby\'s' },
+    { ad:'Paul Newman\'ın Daytona\'sı', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'Rolex Ref. 6239 · 2017 New York', metin:'Oyuncu Paul Newman\'ın yıllarca kolunda taşıdığı Daytona, 26 Ekim 2017\'de Phillips müzayedesinde 17.752.500 dolara satıldı ve o güne kadarki en pahalı kol saati oldu. Gelirin bir kısmı Newman ailesinin vakıflarına gitti.', kaynak:'phillips.com' },
+    { ad:'Patek · Grandmaster Chime', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'Ref. 6300A · 2019 · tek parça · çelik kasa', metin:'Patek\'in en karmaşık kol saatinin çelik kasalı tek örneği, kas hastalıkları araştırmasına bağış için yapıldı. 9 Kasım 2019\'da Christie\'s\'teki Only Watch müzayedesinde 31.000.000 İsviçre frangına satılarak açık artırmadaki en pahalı saat oldu.', kaynak:'monochrome-watches.com' },
+    { ad:'Breguet No. 160 · Marie Antoinette', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'1783 sipariş · 1827 teslim', metin:'Kraliçe Marie Antoinette için 1783\'te sipariş edildi, kraliçenin ölümünden 34 yıl sonra 1827\'de bitebildi. Dakika tekrarı, sürekli takvim, termometre… 1983\'te Kudüs\'teki bir müzeden çalındı, 2007\'de bulundu.', kaynak:'thenakedwatchmaker.com · breguet.com' },
+    { ad:'Omega Speedmaster · Ay Saati', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'NASA onayı 1965 · Ay 21 Temmuz 1969', metin:'NASA\'nın 1965\'te tüm insanlı uçuşlar için onayladığı saat, 21 Temmuz 1969\'da Ay\'da takılan ilk saat oldu. Apollo 13\'te ekip eve dönüşü sağlayan 14 saniyelik motor ateşlemesini bu saatle ölçtü; Omega, NASA\'nın Gümüş Snoopy ödülünü aldı.', kaynak:'omegawatches.com' },
+    { ad:'Rolex Deep Sea Special', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'23 Ocak 1960 · 10.916 metre', metin:'Batiskaf Trieste\'nin dışına bağlanan deneme saati, Jacques Piccard ve Don Walsh ile Mariana Çukuru\'nun dibine indi. Yukarı çıktığında çalışıyordu; Piccard Rolex\'e: 11.000 metrede yüzeydeki kadar iyi çalışıyor, diye telgraf çekti.', kaynak:'lacotedesmontres.com' },
+    { ad:'Seiko Quartz Astron', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'25 Aralık 1969 · Tokyo · 100 adet', metin:'Dünyanın ilk kuvars kol saati. 450.000 yene satılan 100 altın saat bir haftada tükendi; ayda ±5 saniye sapmasıyla mekanik saatleri geride bıraktı ve saatçilikte kuvars devrimini başlattı. IEEE mühendislik kilometre taşları listesinde.', kaynak:'wikipedia.org' },
+    { ad:'Andersen Genève · Kolomb', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'1492–1992 · 500 adet · 18 ayar altın', metin:'Kolomb\'un ilk yolculuğunun 500. yılı için 1992\'de çıkarılan dünya saati. Çin lakesi kadranda Atlas Okyanusu haritası, Kolomb\'un rotası 24 ayar altınla işlenmiş; döner halkada 30 şehrin saati okunuyor. Yalnız sarı ve pembe altından 500 adet yapıldı; bugün sadece müzayedelerde çıkıyor (2023 Cenevre: 12.065 İsviçre frangı).', kaynak:'phillips.com' },
+    { ad:'Jacob & Co. Casino Tourbillon', etiket:'🎰 RULET SAAT', alt:'2023 · 101 adet · 44 mm 18 ayar gül altını', metin:'Kadranında gerçek bir rulet var: saat masaya düz konur, saat 8 hizasındaki düğmeye basılınca rulet çarkı döner, seramik top iki safir cam arasında yuvarlanıp rastgele bir sayıda durur. Arkasında uçan tourbillon, elle kurmalı JCAM51 mekanizma. Fiyatı vergiler hariç 280.000 dolar.', kaynak:'watchesbysjx.com · ablogtowatch.com' },
+    { ad:'Audemars Piguet Royal Oak', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'Basel · 15 Nisan 1972 · Ref. 5402', metin:'Gérald Genta\'nın tek gecede çizdiği söylenen sekizgen kasalı çelik saat, çeliği ilk kez altınla aynı lüks sınıfına taşıdı. 3.300 İsviçre frangıyla piyasadaki en pahalı çelik saatti; ilk 490 adet 1972\'de tükendi.', kaynak:'webchronos.net' },
+    { ad:'Cartier Santos', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'Paris · 1904 · ilk pilot saati', metin:'Louis Cartier, havacı dostu Alberto Santos-Dumont uçuşta ellerini kumandadan ayırmadan saate bakabilsin diye yaptı. Santos-Dumont 12 Kasım 1906\'da 220 metrelik uçuşunu bu saatle yaptı; saat ancak 1911\'de satışa çıktı.', kaynak:'quillandpad.com' },
+    { ad:'Rolex Oyster · Mercedes Gleitze', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'1926 su geçirmez kasa · 1927 Manş Denizi', metin:'Manş\'ı yüzerek geçen ilk İngiliz kadın Mercedes Gleitze, Ekim 1927\'deki denemesinde buz gibi suda yaklaşık 10 saat kaldı; kolundaki Oyster hâlâ çalışıyordu. Hans Wilsdorf bunu tam sayfa ilanlarla duyurdu. Saat 2025\'te Sotheby\'s\'te 1,73 milyon dolara satıldı.', kaynak:'everestbands.com · Sotheby\'s' },
+    { ad:'Cezerî · Fil Saati', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'1136–1206 · Artuklu mühendisi', metin:'Cezerî\'nin mekanik düzenekler kitabında anlattığı su saati: suya oturtulmuş delikli bir tas yarım saatte batıyor, bir top düşürüp yılanı harekete geçiriyor, yarım ve tam saatleri zil çalan figürler haber veriyor. Çalışan tam boy bir kopyası Dubai\'deki Ibn Battuta Mall\'da.', kaynak:'wikipedia.org' },
+    { ad:'Takiyüddin er-Râsıd', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'1526–1585 · İstanbul Rasathanesi', metin:'Mekanik saat yapımını anlatan el-Kevâkibü\'d-Dürriyye\'yi yazdı; dakika ve saniye gösteren saatleri gözlem aleti olarak kullandı, saniyeli saat bu yüzden Batı\'dan önce İstanbul\'da gökyüzü ölçümüne girdi. 1577\'de Tophane\'de kurduğu rasathane 1580\'de yıkıldı.', kaynak:'TDV İslâm Ansiklopedisi' },
+    { ad:'Ahmed Eflâkî Dede', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'1808–1875 · Mevlevî saat ustası', metin:'Yenikapı Mevlevîhanesi dervişi; saatçiliği kendi kendine öğrendi, 1840\'ta II. Mahmud Türbesi muvakkithanesinin ilk muvakkiti oldu. 1847\'de padişaha ayda bir kurulan bir saat sundu. İmzalı 11 saatinden bazıları Topkapı ve Dolmabahçe\'de sergileniyor.', kaynak:'istiklal.com.tr' },
+    { ad:'İzmir Saat Kulesi', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'1 Eylül 1901 · 25 metre', metin:'II. Abdülhamid\'in tahta çıkışının 25. yılı için Fransız mimar Raymond Charles Père\'in çizimiyle Konak\'ta yapıldı. Dört yanında küçük sütunlar üzerinde çeşmeler var; 125 yıldır İzmir\'in simgesi.', kaynak:'kureansiklopedi.com' },
+    { ad:'Mekke Saat Kulesi', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'Mekke · 2011 · Guinness rekoru', metin:'Kâbe\'ye bakan Abrac el-Beyt kulesinin tepesindeki saat, 43 metre çapıyla dünyanın en büyük saat kadranı olarak Guinness Rekorlar Kitabı\'nda.', kaynak:'guinnessworldrecords.com' },
+    { ad:'Abdülhamid\'in Cep Saati', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'Edward Prior · 18 ayar altın · tuğralı · köstekli', metin:'Londralı Edward Prior\'ın II. Abdülhamid için yaptığı, Osmanlı rakamlı beyaz mine kadranlı 146 gramlık cep saati, 34 gramlık kösteğiyle 2020\'de Nişantaşı\'nda müzayedeye çıktı. 1,1 milyon liraya satıldığı duyuruldu; galeri sonra satışın gerçekleşmediğini açıkladı.', kaynak:'haberler.com · hukukihaber.net' },
+    { ad:'Topkapı Sarayı · Saat Koleksiyonu', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'İstanbul · yaklaşık 380 saat', metin:'Sarayın Has Ahırlar bölümünde "Zaman ve Sanat" temasıyla sergilenen koleksiyonda 16. yüzyıldan kalma bir Türk saati, Ahmed Eflâki Dede\'nin saatleri ve Avrupa\'dan padişahlara gelen hediye saatler var.', kaynak:'diken.com.tr · Millî Saraylar' },
+    { ad:'Mehmet Çebi Koleksiyonu', etiket:'🧭 KOLEKSİYONER KÖŞESİ', alt:'İstanbul · yaklaşık 1.000 cep saati · Osmanlı pazarı', metin:'1600\'lerden 1900\'lerin başına uzanan koleksiyonda Abdülmecid ve Abdülaziz portreli, II. Abdülhamid tuğralı saatler ve Breguet\'nin Osmanlı pazarı için yaptığı parçalar var. 330 saati 2026\'da Tophane-i Âmire\'de sergilendi.', kaynak:'turkiyegazetesi.com.tr' },
+  ];
+  let ustaAt = 0, kolAt = Math.floor(Date.now() / 3600000);
+  function hotTick(){
+    hotChip();
+    const d = ist(), m = d.getHours() * 60 + d.getMinutes(), slot = `${d.getDate()}-${m}`;
+    if(d.getSeconds() >= 20 || lastSlot === slot || hotOn) return;
+    if(m % ARALIK === 0){ lastSlot = slot; startHot(); }
+    else if(m % 60 === 30 && ARALIK === 60){ lastSlot = slot; startHot('secki'); }
+    else if(m % 60 === 45 && !qs.has('usta0')){ lastSlot = slot; startUsta(); }
+    else if(m % 60 === 15 && !qs.has('kol0')){ lastSlot = slot; startUsta(KOLEKSIYON[kolAt++ % KOLEKSIYON.length]); }
+  }
+  function startUsta(secili){
+    const u = secili || USTALAR[ustaAt++ % USTALAR.length]; if(!u) return;
+    hotOn = true; clearTimeout(timer); hotChip();
+    const SURE = 20, el = $('svHot');
+    el.innerHTML = `<div class="su-card"><span class="sh-kick">${esc(u.etiket || '🎖️ USTA KÖŞESİ')}</span>
+        <h2 class="su-ad">${esc(u.ad)}</h2><div class="su-alt">${esc(u.alt)}</div><p class="su-metin">${esc(u.metin)}</p>
+        <div class="sh-note">Kaynak: ${esc(u.kaynak)} · tanıtımdır, satış bizde değil</div></div>
+      <div class="sh-cd">ekranda <b id="shLeft">${SURE}</b> sn</div><i class="sh-bar" style="--d:${SURE}s"></i>`;
+    el.classList.remove('out'); el.hidden = false;
+    const t0 = Date.now(); clearInterval(hotT);
+    hotT = setInterval(() => { const left = SURE - Math.floor((Date.now() - t0) / 1000); const lf = document.getElementById('shLeft'); if(lf) lf.textContent = Math.max(0, left);
+      if(left <= 0){ clearInterval(hotT); el.classList.add('out'); setTimeout(endHot, 600); } }, 250);
+  }
+  function startHot(mod){
+    const secki = mod === 'secki';
+    const u = secki ? pickSecki() : pickHot(); if(!u) return;
+    if(secki){ reSecki.unshift(u.id); reSecki.splice(8); }
+    hotOn = true; clearTimeout(timer); hotChip();
+    if(!secki){ recent.unshift(u.id); recent.splice(6); try { localStorage.setItem('svHotRecent', JSON.stringify(recent)); } catch(e){} }
+    const bc = BC[u.marka] || '#173b40', n0 = u.eski ? NF0.format(Math.round(u.eski)) : '', n1 = NF0.format(Math.round(u.fiyat));
+    let name = u.ad; if(name.toLocaleLowerCase('tr-TR').startsWith(u.marka.toLocaleLowerCase('tr-TR'))) name = name.slice(u.marka.length).trim();
+    const el = $('svHot');
+    el.innerHTML = `<div class="sh-photo"><img src="${esc(u.resim)}" alt="">${u.indirim ? `<span class="sh-off">−%${u.indirim}</span>` : ''}<div class="src">📷 Fotoğraf: ${esc(u.site)}</div></div>
+      <div class="sh-info" style="--bc:${bc}"><span class="sh-kick">${secki ? '💎 AKSESUAR SEÇKİSİ' : '⏰ SAATİN FIRSATI'}</span>
+        <span class="sh-sub">${secki ? 'Saatin yanına: tesbih · bileklik · kol düğmesi · çakmak' : `Vitrindeki ${queue.length} ürünün en büyük indirimi`}</span>
+        <span class="sh-brand">${esc(u.marka.toUpperCase())}</span><h2 class="sh-name">${esc(name || u.model || u.ad)}</h2>
+        <div class="sh-chips">${u.model ? `<span class="k">${esc(u.model)}</span>` : ''}${(u.ozellik || []).slice(0, 3).map(x => `<span>${esc(x)}</span>`).join('')}<span>🏪 ${esc(u.satici)}</span></div>
+        <div class="sh-prices ${n0 ? '' : 'tek'}">${n0 ? `<span class="sh-old">₺${n0}</span>` : ''}<span class="sh-now">₺${n1}</span>${u.eski ? `<span class="sh-save">₺${NF0.format(Math.round(u.eski - u.fiyat))} indirim</span>` : ''}</div>
+        <div class="sh-note">${esc(u.satici)} · ${esc(u.site)} · fiyat ${esc(when(data && data.checkedAt))} itibarıyla, satıcıda değişebilir · satış bizde değil</div></div>
+      <div class="sh-cd">ekranda <b id="shLeft">${HOT_SURE}</b> sn</div><i class="sh-bar" style="--d:${HOT_SURE}s"></i>`;
+    el.classList.remove('out'); el.hidden = false;
+    const t0 = Date.now();
+    clearInterval(hotT); hotT = setInterval(() => {
+      const left = HOT_SURE - Math.floor((Date.now() - t0) / 1000);
+      const lf = document.getElementById('shLeft'); if(lf) lf.textContent = Math.max(0, left);
+      if(left <= 0){ clearInterval(hotT); el.classList.add('out'); setTimeout(endHot, 600); }
+    }, 250);
+  }
+  function endHot(){ $('svHot').hidden = true; $('svHot').innerHTML = ''; hotOn = false; hotChip(); show(); }
+  setInterval(hotTick, 1000);
+
+  window.SAAT_VITRIN = { firsat: () => startHot(), secki: () => startHot('secki'), usta: () => startUsta(), koleksiyon: () => startUsta(KOLEKSIYON[kolAt++ % KOLEKSIYON.length]), firsatta: () => hotOn, durum: () => ({ kart: at, toplam: queue.length, marka: queue[at] && queue[at].marka, fiyat: queue[at] && queue[at].fiyat, checkedAt: data && data.checkedAt }), sonraki: () => { at = (at + 1) % Math.max(1, queue.length); show(); } };
+  load(); setInterval(load, 60000);
+  addEventListener('keydown', (e) => { if(e.key === 'n' || e.key === 'ArrowRight') SAAT_VITRIN.sonraki(); if(e.key === 'f') startHot(); if(e.key === 'a') startHot('secki'); if(e.key === 'u') startUsta(); if(e.key === 'k') SAAT_VITRIN.koleksiyon(); });
+})();
+</script>
+</body>
+</html>

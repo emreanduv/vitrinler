@@ -1,0 +1,11 @@
+{
+  "name": "Bilgi Vitrini — Bilgi Yarışması",
+  "short_name": "Bilgi Vitrini",
+  "description": "15 basamaklı bilgi merdiveni, kategori çarkı, hızlı tur, kelime tahmini ve kronolojik sıralama. Her gün yeni sorular.",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf7ef",
+  "theme_color": "#132545",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

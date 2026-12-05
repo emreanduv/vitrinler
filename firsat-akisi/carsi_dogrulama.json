@@ -1,0 +1,2023 @@
+{
+ "Hakmar": {
+  "durum": "dogrulandi",
+  "qid": "Q110454434",
+  "satir": [
+   "Q110454434",
+   "Hakmar",
+   "market",
+   null,
+   "İstanbul",
+   "https://hakmar.com.tr",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Bizim Toptan": {
+  "durum": "dogrulandi",
+  "qid": "Q127414799",
+  "satir": [
+   "Q127414799",
+   "Bizim Toptan",
+   "market",
+   2001,
+   "İstanbul",
+   "https://www.bizimtoptan.com.tr/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Pehlivanoğlu": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q94772914",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Adese": {
+  "durum": "dogrulandi",
+  "qid": "Q17507971",
+  "satir": [
+   "Q17507971",
+   "Adese",
+   "market",
+   1991,
+   "Konya",
+   "https://adese.com.tr/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Çağrı": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q588464",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Happy Center": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Özhan Market": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Groseri": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Esenlik Market": {
+  "durum": "dogrulandi",
+  "qid": "Q28605791",
+  "satir": [
+   "Q28605791",
+   "Esenlik Market",
+   "market",
+   1990,
+   "Malatya",
+   "http://www.esenlik.com.tr/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Altun Market": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Çetinkaya Market": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Grosper": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Pekdemir Market": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Akyurt Market": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "UCZ": {
+  "durum": "yabanci",
+  "qid": "Q13036254",
+  "neden": "ülke: Q953",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Türk Telekom": {
+  "durum": "dogrulandi",
+  "qid": "Q263700",
+  "satir": [
+   "Q263700",
+   "Türk Telekom",
+   "market",
+   1995,
+   "Ankara",
+   "https://www.turktelekom.com.tr/",
+   "Türk_Telekom",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Grundig": {
+  "durum": "yabanci",
+  "qid": "Q680019",
+  "neden": "ülke: Q183",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Altus": {
+  "durum": "dogrulandi",
+  "qid": "Q6014219",
+  "satir": [
+   "Q6014219",
+   "Altus",
+   "ev",
+   1998,
+   null,
+   "http://www.altus.com.tr/",
+   "Altus",
+   [
+    [
+     "Arçelik",
+     "Q43"
+    ]
+   ]
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Sunny": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q233894",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Arnica": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q693908",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Blue House": {
+  "durum": "yabanci",
+  "qid": "Q31186036",
+  "neden": "ülke: Q403",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Homend": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Luxell": {
+  "durum": "yabanci",
+  "qid": "Q132027254",
+  "neden": "ülke: Q142",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Raks": {
+  "durum": "dogrulandi",
+  "qid": "Q6047234",
+  "satir": [
+   "Q6047234",
+   "Raks",
+   "ev",
+   null,
+   "İstanbul",
+   "http://www.raks.com.tr/",
+   "Raks",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Sinbo": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "UFO": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q251657",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Reeder": {
+  "durum": "yabanci",
+  "qid": "Q110152530",
+  "neden": "ülke: Q145",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Piranha": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q7197723",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Preo": {
+  "durum": "yabanci",
+  "qid": "Q123819435",
+  "neden": "ülke: Q142",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Quatro": {
+  "durum": "yabanci",
+  "qid": "Q104251914",
+  "neden": "ülke: Q298",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Dark": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q28443710",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Excon": {
+  "durum": "yabanci",
+  "qid": "Q137639479",
+  "neden": "ülke: Q668",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Escort": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q814356",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Trident": {
+  "durum": "yabanci",
+  "qid": "Q7841367",
+  "neden": "ülke: Q145",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Venus": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q47652",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Finlux": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q4413656",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "Telefunken": {
+  "durum": "yabanci",
+  "qid": "Q325635",
+  "neden": "ülke: Q183",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "FLO": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q111548374",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Colin's": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Tudors": {
+  "durum": "yabanci",
+  "qid": "Q101978",
+  "neden": "ülke: Q179876, Q215530",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Twist": {
+  "durum": "yabanci",
+  "qid": "Q654304",
+  "neden": "ülke: Q183",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Panço": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q468794",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Joker": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q217533",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Superstep": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Kinetix": {
+  "durum": "dogrulandi",
+  "qid": "Q28940536",
+  "satir": [
+   "Q28940536",
+   "Kinetix",
+   "giyim",
+   null,
+   null,
+   "http://kinetix.com.tr/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Polaris": {
+  "durum": "yabanci",
+  "qid": "Q3907198",
+  "neden": "ülke: Q38",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Lumberjack": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q1124183",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Loft": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q37459155",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Abbate": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q21502314",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Bisse": {
+  "durum": "yabanci",
+  "qid": "Q804056",
+  "neden": "ülke: Q28",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Butigo": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Chakra": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q180720",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Gezer": {
+  "durum": "yabanci",
+  "qid": "Q1466687",
+  "neden": "ülke: Q801",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Leke": {
+  "durum": "yabanci",
+  "qid": "Q2191008",
+  "neden": "ülke: Q31",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Mexx": {
+  "durum": "yabanci",
+  "qid": "Q1837290",
+  "neden": "ülke: Q55",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Scooter": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q193234",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Sport in Street": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Enza": {
+  "durum": "yabanci",
+  "qid": "Q543567",
+  "neden": "ülke: Q38",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Kilim": {
+  "durum": "yabanci",
+  "qid": "Q37755519",
+  "neden": "ülke: Q159",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "İpek": {
+  "durum": "dogrulandi",
+  "qid": "Q109386484",
+  "satir": [
+   "Q109386484",
+   "İpek",
+   "ev",
+   null,
+   null,
+   null,
+   "İpek,_Kızıltepe",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Atlas": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q162827",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Bia": {
+  "durum": "yabanci",
+  "qid": "Q3442745",
+  "neden": "ülke: Q408",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Evidea": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Merinos": {
+  "durum": "dogrulandi",
+  "qid": "Q61074958",
+  "satir": [
+   "Q61074958",
+   "Merinos",
+   "ev",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Mondi": {
+  "durum": "dogrulandi",
+  "qid": "Q106803578",
+  "satir": [
+   "Q106803578",
+   "Mondi",
+   "ev",
+   null,
+   null,
+   "https://mondi.com.tr/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Royal Halı": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Saray Halı": {
+  "durum": "dogrulandi",
+  "qid": "Q126728119",
+  "satir": [
+   "Q126728119",
+   "Saray Halı",
+   "ev",
+   null,
+   null,
+   "https://sarayhali.com.tr",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Soley": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q20001384",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Yataş Bedding": {
+  "durum": "dogrulandi",
+  "qid": "Q19613071",
+  "satir": [
+   "Q19613071",
+   "Yataş Bedding",
+   "ev",
+   1976,
+   null,
+   "https://www.yatasbedding.com.tr/",
+   "Yataş",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Tariş": {
+  "durum": "yabanci",
+  "qid": "Q80053",
+  "neden": "ülke: Q794",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Yudum": {
+  "durum": "yabanci",
+  "qid": "Q132076376",
+  "neden": "ülke: Q142",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Filiz": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q1057052",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Hamidiye": {
+  "durum": "dogrulandi",
+  "qid": "Q989080",
+  "satir": [
+   "Q989080",
+   "Hamidiye",
+   "gida",
+   null,
+   null,
+   null,
+   "Hamidiye,_Pozantı",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Sarıyer": {
+  "durum": "dogrulandi",
+  "qid": "Q10818628",
+  "satir": [
+   "Q10818628",
+   "Sarıyer",
+   "gida",
+   null,
+   null,
+   null,
+   "Sarıyer,_Erdemli",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Tukaş": {
+  "durum": "yabanci",
+  "qid": "Q58206149",
+  "neden": "ülke: Q213",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Tamek": {
+  "durum": "dogrulandi",
+  "qid": "Q20471647",
+  "satir": [
+   "Q20471647",
+   "Tamek",
+   "gida",
+   1955,
+   "İstanbul",
+   "http://www.tamek.com.tr/",
+   "Tamek_Holding",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Uludağ": {
+  "durum": "dogrulandi",
+  "qid": "Q925688",
+  "satir": [
+   "Q925688",
+   "Uludağ",
+   "gida",
+   null,
+   null,
+   null,
+   "Uludağ",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Tat": {
+  "durum": "dogrulandi",
+  "qid": "Q6082725",
+  "satir": [
+   "Q6082725",
+   "Tat",
+   "gida",
+   null,
+   null,
+   null,
+   "Tatköy,_Yıldızeli",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Afia": {
+  "durum": "yabanci",
+  "qid": "Q13545220",
+  "neden": "ülke: Q252",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Aroma": {
+  "durum": "dogrulandi",
+  "qid": "Q85743077",
+  "satir": [
+   "Q85743077",
+   "Aroma",
+   "gida",
+   null,
+   null,
+   null,
+   "Aroma_(Karya)",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Bifa": {
+  "durum": "yabanci",
+  "qid": "Q919525",
+  "neden": "ülke: Q145",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Café Crown": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q16954789",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Didi": {
+  "durum": "yabanci",
+  "qid": "Q12481495",
+  "neden": "ülke: Q252",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Halk": {
+  "durum": "yabanci",
+  "qid": "Q2630741",
+  "neden": "ülke: Q145",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Kebir": {
+  "durum": "yabanci",
+  "qid": "Q27431002",
+  "neden": "ülke: Q232",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Kızılay": {
+  "durum": "dogrulandi",
+  "qid": "Q1059602",
+  "satir": [
+   "Q1059602",
+   "Kızılay",
+   "gida",
+   1868,
+   "Ankara",
+   "https://www.kizilay.org.tr/",
+   "Türk_Kızılay",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "SuperFresh": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat"
+ },
+ "Molfix": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Molped": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Dalin": {
+  "durum": "dogrulandi",
+  "qid": "Q6020841",
+  "satir": [
+   "Q6020841",
+   "Dalin",
+   "bakim",
+   null,
+   null,
+   null,
+   "Dalin",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Duru": {
+  "durum": "dogrulandi",
+  "qid": "Q3676672",
+  "satir": [
+   "Q3676672",
+   "Duru",
+   "bakim",
+   null,
+   null,
+   null,
+   "Duru,_Silvan",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Bebem": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Evy Baby": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Ersağ": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Fonex": {
+  "durum": "yabanci",
+  "qid": "Q134649743",
+  "neden": "ülke: Q142",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Bioxcin": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Bioblas": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Bellissima": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q112717211",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Blade": {
+  "durum": "yabanci",
+  "qid": "Q30936020",
+  "neden": "ülke: Q17",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Derby": {
+  "durum": "yabanci",
+  "qid": "Q1199967",
+  "neden": "ülke: Q30",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Evony": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q1074671",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Focus": {
+  "durum": "yabanci",
+  "qid": "Q9261100",
+  "neden": "ülke: Q36",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Gibbs": {
+  "durum": "yabanci",
+  "qid": "Q63521018",
+  "neden": "ülke: Q408",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Joly": {
+  "durum": "yabanci",
+  "qid": "Q6270159",
+  "neden": "ülke: Q16",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Naturex": {
+  "durum": "yabanci",
+  "qid": "Q3337125",
+  "neden": "ülke: Q142",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Privacy": {
+  "durum": "yabanci",
+  "qid": "Q111918080",
+  "neden": "ülke: Q155",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Sanino": {
+  "durum": "yabanci",
+  "qid": "Q19859990",
+  "neden": "ülke: Q159",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Teno": {
+  "durum": "yabanci",
+  "qid": "Q2383688",
+  "neden": "ülke: Q298",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "ABC": {
+  "durum": "yabanci",
+  "qid": "Q169889",
+  "neden": "ülke: Q30",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Activex": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q302022",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Bingo": {
+  "durum": "yabanci",
+  "qid": "Q1049113",
+  "neden": "ülke: Q17",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Emotion": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q9415",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Eti Matik": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Fax": {
+  "durum": "yabanci",
+  "qid": "Q300402",
+  "neden": "ülke: Q29",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "First Class": {
+  "durum": "yabanci",
+  "qid": "Q3653657",
+  "neden": "ülke: Q31",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Has": {
+  "durum": "yabanci",
+  "qid": "Q265058",
+  "neden": "ülke: Q28",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Kalyon": {
+  "durum": "dogrulandi",
+  "qid": "Q121863548",
+  "satir": [
+   "Q121863548",
+   "Kalyon",
+   "bakim",
+   2005,
+   null,
+   null,
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Nix": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q102694",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Papia": {
+  "durum": "yabanci",
+  "qid": "Q34822",
+  "neden": "ülke: Q1009",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Peros": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q37251434",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Puruva": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Test": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q27318",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Viking": {
+  "durum": "yabanci",
+  "qid": "Q3558263",
+  "neden": "ülke: Q16",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Pegasus": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q8864",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "yolculuk",
+  "kaynak": "firsat"
+ },
+ "SunExpress": {
+  "durum": "ortakli",
+  "qid": "Q1137136",
+  "neden": "yurt dışı sahip: Lufthansa, Lufthansa Group",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "yolculuk",
+  "kaynak": "firsat"
+ },
+ "Freebird": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q251304",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "yolculuk",
+  "kaynak": "firsat"
+ },
+ "Tailwind": {
+  "durum": "yabanci",
+  "qid": "Q61261225",
+  "neden": "ülke: Q96",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "yolculuk",
+  "kaynak": "firsat"
+ },
+ "İzair": {
+  "durum": "dogrulandi",
+  "qid": "Q140587",
+  "satir": [
+   "Q140587",
+   "İzair",
+   "yolculuk",
+   2005,
+   "İzmir",
+   "http://www.izair.com.tr/",
+   "İzmir_Hava_Yolları",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "yolculuk",
+  "kaynak": "firsat"
+ },
+ "AtlasGlobal": {
+  "durum": "dogrulandi",
+  "qid": "Q757295",
+  "satir": [
+   "Q757295",
+   "AtlasGlobal",
+   "yolculuk",
+   2001,
+   "İstanbul",
+   "http://www.atlasjet.com/",
+   "Atlasglobal",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "yolculuk",
+  "kaynak": "firsat"
+ },
+ "Borajet": {
+  "durum": "dogrulandi",
+  "qid": "Q893310",
+  "satir": [
+   "Q893310",
+   "Borajet",
+   "yolculuk",
+   2008,
+   "İstanbul",
+   "http://www.borajet.com.tr/",
+   "Borajet",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "yolculuk",
+  "kaynak": "firsat"
+ },
+ "Onur Air": {
+  "durum": "dogrulandi",
+  "qid": "Q1479225",
+  "satir": [
+   "Q1479225",
+   "Onur Air",
+   "yolculuk",
+   1992,
+   "İstanbul",
+   "https://www.onurair.com/",
+   "Onur_Air",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "yolculuk",
+  "kaynak": "firsat"
+ },
+ "CarrefourSA": {
+  "durum": "dogrulandi",
+  "qid": "Q28870164",
+  "satir": [
+   "Q28870164",
+   "CarrefourSA",
+   "market",
+   1993,
+   null,
+   "https://www.carrefoursa.com/",
+   "CarrefourSA",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Flormar": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q85970564",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Pazarama": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "dijital",
+  "kaynak": "firsat"
+ },
+ "Pardus": {
+  "durum": "yabanci",
+  "qid": "Q27568259",
+  "neden": "ülke: Q236",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "teknoloji",
+  "kaynak": "firsat"
+ },
+ "File": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q986291",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat"
+ },
+ "Fiskobirlik": {
+  "durum": "dogrulandi",
+  "qid": "Q131431803",
+  "satir": [
+   "Q131431803",
+   "Fiskobirlik",
+   "gida",
+   1938,
+   "Giresun",
+   "https://www.fiskobirlik.com.tr",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "gida",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Tarım Kredi": {
+  "durum": "dogrulandi",
+  "qid": "Q20010130",
+  "satir": [
+   "Q20010130",
+   "Tarım Kredi",
+   "market",
+   1863,
+   "Ankara",
+   "http://www.tarimkredi.org.tr/",
+   "Türkiye_Tarım_Kredi_Kooperatifleri",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Karaca": {
+  "durum": "dogrulandi",
+  "qid": "Q6062602",
+  "satir": [
+   "Q6062602",
+   "Karaca",
+   "ev",
+   null,
+   null,
+   null,
+   "Karacaköy,_Nusaybin",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Emsan": {
+  "durum": "yabanci",
+  "qid": "Q53106122",
+  "neden": "ülke: Q213",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Vivense": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "ev",
+  "kaynak": "firsat"
+ },
+ "Penelope": {
+  "durum": "yabanci",
+  "qid": "Q982202",
+  "neden": "ülke: Q30",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Toyzz Shop": {
+  "durum": "dogrulandi",
+  "qid": "Q28606323",
+  "satir": [
+   "Q28606323",
+   "Toyzz Shop",
+   "hobi",
+   null,
+   null,
+   "https://www.toyzzshop.com/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "hobi",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "D&R": {
+  "durum": "dogrulandi",
+  "qid": "Q27431235",
+  "satir": [
+   "Q27431235",
+   "D&R",
+   "market",
+   1996,
+   null,
+   "https://www.dr.com.tr",
+   "D&R",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "market",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Süvari": {
+  "durum": "dogrulandi",
+  "qid": "Q97321029",
+  "satir": [
+   "Q97321029",
+   "Süvari",
+   "giyim",
+   null,
+   null,
+   null,
+   "Süvari,_Etimesgut",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Yargıcı": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q2234405",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "İpekyol": {
+  "durum": "bekliyor",
+  "neden": "sorgu hatası: TimeoutError",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Machka": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q20994945",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "giyim",
+  "kaynak": "firsat"
+ },
+ "Golden Rose": {
+  "durum": "dogrulandi",
+  "qid": "Q28940506",
+  "satir": [
+   "Q28940506",
+   "Golden Rose",
+   "bakim",
+   null,
+   null,
+   "http://www.goldenrose.com.tr/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Pastel": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q37535277",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "bakim",
+  "kaynak": "firsat"
+ },
+ "Kahve Dünyası": {
+  "durum": "dogrulandi",
+  "qid": "Q28008050",
+  "satir": [
+   "Q28008050",
+   "Kahve Dünyası",
+   "lokanta",
+   null,
+   "İstanbul",
+   "https://www.kahvedunyasi.com/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "lokanta",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Simit Sarayı": {
+  "durum": "dogrulandi",
+  "qid": "Q28042608",
+  "satir": [
+   "Q28042608",
+   "Simit Sarayı",
+   "lokanta",
+   2002,
+   "İstanbul",
+   "https://www.simitsarayi.com/",
+   "Simit_Sarayı",
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "lokanta",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Tavuk Dünyası": {
+  "durum": "dogrulandi",
+  "qid": "Q126924105",
+  "satir": [
+   "Q126924105",
+   "Tavuk Dünyası",
+   "lokanta",
+   null,
+   null,
+   "https://www.tavukdunyasi.com",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "lokanta",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Baydöner": {
+  "durum": "dogrulandi",
+  "qid": "Q28940521",
+  "satir": [
+   "Q28940521",
+   "Baydöner",
+   "lokanta",
+   null,
+   null,
+   "https://baydoner.com/",
+   null,
+   null
+  ],
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "lokanta",
+  "kaynak": "firsat",
+  "carsi": "31.10.2026 eklendi (yasam-rehberi PR #1)",
+  "v": 2
+ },
+ "Nacar": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q37443191",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-nacar"
+ },
+ "Quantum": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q46344",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-quantum"
+ },
+ "Momentus": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q102241994",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-momentus"
+ },
+ "Hislon": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-hislon"
+ },
+ "Serhat Saat": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-serhat-saat"
+ },
+ "TAF Watch": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-taf-watch"
+ },
+ "Pomander": {
+  "durum": "yabanci",
+  "qid": "Q125094286",
+  "neden": "ülke: Q30",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-pomander"
+ },
+ "Svenn": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q30652665",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-svenn"
+ },
+ "Zebrino": {
+  "durum": "bekliyor",
+  "neden": "adı birebir tutan Wikidata kaydı yok",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-zebrino"
+ },
+ "Dice Kayek": {
+  "durum": "bekliyor",
+  "neden": "kayıt var ama ülke/merkez bilgisi yok",
+  "qid": "Q5272346",
+  "t": 1793473926.6271439,
+  "tarih": "31.10.2026",
+  "deneme": 1,
+  "r": "saat",
+  "kaynak": "carsi-elle",
+  "elle_id": "x-dice-kayek"
+ }
+}

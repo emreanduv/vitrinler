@@ -1,0 +1,16 @@
+{
+  "tanrilar": [
+    {"id":"an","ad":"An","akad":"Anu","alan":"Gök; tanrıların atası","sehir":"Uruk","tapinak":"E-anna","simge":"Boynuzlu taç","isaret":"𒀭","renk":"#1f4fa0","wiki":{"tr":"Anu","en":"Anu"}},
+    {"id":"enlil","ad":"Enlil","akad":"Ellil","alan":"Rüzgâr ve hava; tanrıların kralı, yazgıların sahibi","sehir":"Nippur","tapinak":"E-kur ('Dağ Evi')","simge":"Boynuzlu taç, kazma","isaret":"𒀭𒂗𒆤","renk":"#2c6b8f","wiki":{"tr":"Enlil","en":"Enlil"}},
+    {"id":"enki","ad":"Enki","akad":"Ea","alan":"Tatlı yeraltı suları, bilgelik, büyü, zanaat","sehir":"Eridu","tapinak":"E-abzu","simge":"Keçi-balık, omzundan akan sular","isaret":"𒀭𒂗𒆠","renk":"#14808a","wiki":{"tr":"Enki","en":"Enki"}},
+    {"id":"inanna","ad":"İnanna","akad":"İştar","alan":"Aşk, bereket ve savaş; Venüs yıldızı","sehir":"Uruk","tapinak":"E-anna","simge":"Sekiz köşeli yıldız, sazdan düğüm, aslan","isaret":"𒀭𒈹","renk":"#b0306a","wiki":{"tr":"İnanna","en":"Inanna"}},
+    {"id":"nanna","ad":"Nanna","akad":"Sin","alan":"Ay; zaman ve takvim","sehir":"Ur","tapinak":"E-kişnugal ve büyük ziggurat","simge":"Hilal","isaret":"𒀭𒋀𒆠","renk":"#5a6fa8","wiki":{"tr":"Nanna","en":"Sin (mythology)"}},
+    {"id":"utu","ad":"Utu","akad":"Şamaş","alan":"Güneş, adalet ve doğruluk","sehir":"Larsa ve Sippar","tapinak":"E-babbar ('Beyaz Ev')","simge":"Güneş kursu, testere","isaret":"𒀭𒌓","renk":"#d0861a","wiki":{"tr":"Utu","en":"Utu"}},
+    {"id":"ninhursag","ad":"Ninhursag","akad":"Belet-ili","alan":"Ana tanrıça; dağlar, doğum ve yaratılış","sehir":"Keş ve Adab","tapinak":"E-maḫ","simge":"Omega biçimli işaret","isaret":"𒀭𒊩𒌆𒄯𒊕","renk":"#8a5a2b","wiki":{"tr":"Ninhursag","en":"Ninhursag"}},
+    {"id":"ereskigal","ad":"Ereşkigal","akad":"Allatu","alan":"Yeraltı dünyasının kraliçesi","sehir":"Kutha","tapinak":"Ganzer sarayı (yeraltı)","simge":"Yedi kapılı saray","isaret":"𒀭𒊩𒆠𒃲","renk":"#4b2d5c","wiki":{"tr":"Ereşkigal","en":"Ereshkigal"}},
+    {"id":"ninurta","ad":"Ninurta","akad":"Ninurta","alan":"Savaş, fırtına ve tarım","sehir":"Nippur, Girsu (Ningirsu)","tapinak":"E-şumeşa","simge":"Konuşan topuz Şarur","isaret":"𒀭𒊩𒌆𒅁","renk":"#9b3b2a","wiki":{"tr":"Ninurta","en":"Ninurta"}},
+    {"id":"nisaba","ad":"Nisaba","akad":"Nisaba","alan":"Yazı, hesap ve tahıl; kâtiplerin koruyucusu","sehir":"Ereş, Umma","tapinak":"E-zagin ('Lapis Lazuli Evi')","simge":"Başak, kalem","isaret":"𒀭𒊺𒉀","renk":"#3f7a3a","wiki":{"tr":"Nisaba","en":"Nisaba"}},
+    {"id":"dumuzi","ad":"Dumuzi","akad":"Tammuz","alan":"Çobanlar ve sürüler; ölen ve geri dönen tanrı","sehir":"Bad-tibira, Uruk","tapinak":"E-muşkalama","simge":"Çoban asası, koyun","isaret":"𒀭𒌉𒍣","renk":"#6b7f3a","wiki":{"tr":"Dumuzi","en":"Dumuzid"}},
+    {"id":"marduk","ad":"Marduk","akad":"Marduk","alan":"Babil'in baş tanrısı; kaosu yenen düzen","sehir":"Babil","tapinak":"E-sagila ve Etemenanki zigguratı","simge":"Mušḫuššu ejderi, kürek","isaret":"𒀭𒀫𒌓","renk":"#7a4fd1","wiki":{"tr":"Marduk","en":"Marduk"}}
+  ]
+}

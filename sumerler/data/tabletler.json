@@ -1,0 +1,703 @@
+{
+  "_not": "Satırlar ETCSL ve yayımlanmış çevirilerin birebir çevirisi DEĞİLDİR: metnin içeriğini izleyen serbest Türkçe anlatımdır (yayın için kısaltılmış). Tam ve bilimsel metin için her tabletteki 'kaynak' bağlantısına bakılmalı. Yeni tablet eklemek için bir nesneyi kopyalayıp alanları doldurmak yeter.",
+  "tabletler": [
+    {
+      "id": "inanna-inis", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "İnanna'nın Yeraltı Dünyasına İnişi", "ozgun": "an gal-ta ki gal-še₃",
+      "etcsl": "1.4.1", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi (Philadelphia) ve İstanbul Arkeoloji Müzeleri'ndeki Nippur tabletleri",
+      "kisiler": ["İnanna", "Ereşkigal", "Ninşubur", "Enki", "Dumuzi"],
+      "satirlar": [
+        "Yüce gökten, yüce yere çevirdi aklını.",
+        "Tanrıça gökyüzünü bıraktı, yeryüzünü bıraktı; yeraltına indi.",
+        "Yedi me'yi kuşandı; başında bozkırın tacı, elinde lapis lazuli ölçü çubuğu.",
+        "Yedi kapıdan geçti; her kapıda bir süsü alındı, her kapıda bir parçası eksildi.",
+        "Ablası Ereşkigal ona ölüm gözüyle baktı; İnanna bir çiviye asılı cansız bir beden oldu.",
+        "Üç gün, üç gece geçti. Sadık yardımcısı Ninşubur tanrıların kapısını çaldı.",
+        "Bilge Enki tırnağının altındaki kirden iki varlık yarattı; onlara hayat yemeği ve hayat suyu verdi.",
+        "İnanna yeraltından çıktı. Ama yeraltı bir bedel istedi: yerine birini."
+      ],
+      "ne": "Aşk ve savaş tanrıçası İnanna'nın ölüler diyarına inişi, ölümü ve dirilişi.",
+      "bilgi": "Hikâyenin sonunda İnanna'nın yerine kocası Dumuzi yeraltına gönderilir; yılın yarısında kız kardeşi Geştinanna onun yerine geçer. Mevsimlerin döngüsünün bilinen en eski anlatımlarından biri.",
+      "isaret": "𒀭𒈹", "wiki": {"tr": "İnanna'nın Yeraltına İnişi", "en": "Inanna's Descent to the Netherworld"}
+    },
+    {
+      "id": "gilgamis-huvava", "tur": "Destan", "dil": "Sümerce",
+      "baslik": "Gılgamış ve Huvava", "ozgun": "en-e kur lu₂ ti-la-še₃",
+      "etcsl": "1.8.1.5", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur, Ur", "muze": "Penn Müzesi ve İstanbul Arkeoloji Müzeleri",
+      "kisiler": ["Gılgamış", "Enkidu", "Utu", "Huvava", "Enlil"],
+      "satirlar": [
+        "Efendi, yaşayan adamın dağına çevirdi aklını.",
+        "Gılgamış Enkidu'ya dedi: 'Hiç kimse ölümün sınırını aşamaz. Ben adımı kalıcı kılacağım.'",
+        "Uruk surlarının üstünden baktı; ırmakta sürüklenen cesetleri gördü.",
+        "'Benim de sonum böyle olacak' dedi ve sedir ormanına yürümeye karar verdi.",
+        "Güneş tanrısı Utu ona yedi yiğit verdi; yolu gösteren yedi ışık.",
+        "Ormanın bekçisi Huvava korkunç ışıltılarını salıyordu; dağlar titredi.",
+        "Gılgamış onu tatlı sözlerle kandırdı; ışıltılarını birer birer aldı.",
+        "Huvava yalvardı. Enkidu acımadı. Ve Enlil bu işe öfkelendi."
+      ],
+      "ne": "Ölümlülüğünü kavrayan Gılgamış'ın ün için sedir ormanına yolculuğu.",
+      "bilgi": "Bu Sümerce öykü, ünlü Babil Gılgamış Destanı'ndan yüzyıllarca önce ayrı bir şiir olarak dolaşıyordu; destan sonradan bu ayrı öykülerden örüldü.",
+      "isaret": "𒄑𒂆𒈦", "wiki": {"tr": "Gılgamış", "en": "Gilgamesh and Humbaba"}
+    },
+    {
+      "id": "gilgamis-yeralti", "tur": "Destan", "dil": "Sümerce",
+      "baslik": "Gılgamış, Enkidu ve Yeraltı Dünyası", "ozgun": "u₄ re-a u₄ su₃-ra₂ re-a",
+      "etcsl": "1.8.1.4", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur, Ur", "muze": "Penn Müzesi, British Museum",
+      "kisiler": ["İnanna", "Gılgamış", "Enkidu", "Enki"],
+      "satirlar": [
+        "İnanna ırmak kıyısında bir huluppu ağacı buldu ve bahçesine dikti.",
+        "Kökünde bir yılan, dalında Anzu kuşu, gövdesinde bir hayalet kız yuva kurdu.",
+        "Gılgamış baltasını aldı; ağacı kesti, tanrıçaya bir taht ve bir yatak yaptı.",
+        "Kalanından kendine bir top ve bir sopa yaptı; ama oyuncakları yeraltına düştü.",
+        "Enkidu onları getirmek için indi; kurallara uymadı ve yeraltı onu bırakmadı.",
+        "Enki göğe bir delik açtırdı; Enkidu'nun gölgesi bir rüzgâr gibi yukarı çıktı.",
+        "Gılgamış sordu: 'Orada kimleri gördün?' Enkidu bir bir anlattı.",
+        "'Yanarak ölenin gölgesi orada yoktur; dumanı göğe karışmıştır.'"
+      ],
+      "ne": "Ölüler diyarından dönen Enkidu'nun, orada ölülerin nasıl yaşadığını anlatması.",
+      "bilgi": "Babil Gılgamış Destanı'nın 12. tableti, bu Sümerce hikâyenin ikinci yarısının neredeyse satır satır Akadca çevirisidir.",
+      "isaret": "𒄑𒂆𒈦", "wiki": {"en": "Gilgamesh, Enkidu, and the Netherworld"}
+    },
+    {
+      "id": "gilgamis-aga", "tur": "Destan", "dil": "Sümerce",
+      "baslik": "Gılgamış ve Kiş Kralı Aga", "ozgun": "lu₂ kin-gi₄-a ag-ga",
+      "etcsl": "1.8.1.1", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi ve İstanbul Arkeoloji Müzeleri",
+      "kisiler": ["Gılgamış", "Aga", "Enmebaragesi"],
+      "satirlar": [
+        "Kiş kralı Enmebaragesi'nin oğlu Aga'nın elçileri Uruk'a geldi.",
+        "Gılgamış şehrin yaşlılarına sordu: 'Kiş'e boyun mu eğelim, savaş mı açalım?'",
+        "Yaşlılar dedi: 'Boyun eğelim.' Gılgamış bu sözü yüreğine koymadı.",
+        "Bu kez şehrin genç savaşçılarına sordu. Gençler dedi: 'Savaşalım!'",
+        "Aga, Uruk surlarını kuşattı; surun üstünde Gılgamış'ın parıltısı göründü.",
+        "Kiş ordusu dağıldı. Gılgamış Aga'yı esir aldı, sonra onu serbest bıraktı:",
+        "'Bir zaman sen bana sığınak olmuştun; bugün iyiliğini ödüyorum.'"
+      ],
+      "ne": "Uruk'un Kiş'e karşı ayaklanması ve Gılgamış'ın düşmanına gösterdiği vefa.",
+      "bilgi": "S. N. Kramer bu metni, bir şehrin 'yaşlılar meclisi' ile 'gençler meclisi'ne danıştığı için 'tarihin ilk iki meclisli kurultayı' diye anar.",
+      "isaret": "𒆧𒆠", "wiki": {"en": "Gilgamesh and Aga"}
+    },
+    {
+      "id": "gilgamis-olum", "tur": "Destan", "dil": "Sümerce",
+      "baslik": "Gılgamış'ın Ölümü", "ozgun": "am gal-e ba-nu₂",
+      "etcsl": "1.8.1.3", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur, Me-Turan", "muze": "Penn Müzesi, Irak Müzesi",
+      "kisiler": ["Gılgamış", "Enlil", "Enki"],
+      "satirlar": [
+        "Büyük dağ Enlil, Gılgamış'a bir rüya gönderdi.",
+        "Tanrılar meclisinde karar verildi: 'Ona krallık verildi; sonsuz hayat verilmedi.'",
+        "'Ey Gılgamış, insanlığın yazgısı budur; göbek bağın kesildiği gün yazıldı.'",
+        "Yaban boğası yattı; bir daha kalkmadı.",
+        "Fırat'ın yatağı çevrildi; nehrin dibine taştan bir mezar kuruldu.",
+        "Yeraltının tanrılarına armağanlar sunuldu; her birine payı verildi.",
+        "Sonra nehir yeniden akıtıldı; mezarın yeri sular altında kayboldu."
+      ],
+      "ne": "Ölümsüzlüğe ulaşamayan kralın ölümü ve nehrin altına gömülüşü.",
+      "bilgi": "Irak'taki Me-Turan (Tell Haddad) kazılarında bulunan kopya sayesinde, mezar için Fırat'ın yatağının çevrildiği ayrıntısı öğrenildi.",
+      "isaret": "𒄑𒂆𒈦", "wiki": {"en": "The Death of Gilgamesh"}
+    },
+    {
+      "id": "enki-ninhursag", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "Enki ve Ninhursag: Dilmun Cenneti", "ozgun": "iri ku₃-ga-am₃",
+      "etcsl": "1.1.1", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi",
+      "kisiler": ["Enki", "Ninhursag", "Utu", "Nin-ti"],
+      "satirlar": [
+        "Dilmun ülkesi temizdi, Dilmun ülkesi parlaktı.",
+        "Dilmun'da kuzgun ötmezdi; aslan öldürmez, kurt kuzu kapmazdı.",
+        "Gözü ağrıyan 'gözüm ağrıyor' demezdi; başı ağrıyan 'başım ağrıyor' demezdi.",
+        "Yaşlı kadın 'yaşlıyım' demezdi; yaşlı adam 'yaşlıyım' demezdi.",
+        "Ama Dilmun'un tatlı suyu yoktu. Enki emretti; güneşle birlikte tatlı sular fışkırdı.",
+        "Sonra Enki, Ninhursag'ın yetiştirdiği sekiz bitkiyi birer birer tattı.",
+        "Ninhursag lanet etti: 'Ölene dek ona hayat gözüyle bakmayacağım!' Enki'nin sekiz yeri hastalandı.",
+        "Tanrılar yalvardı; tanrıça geri döndü ve her ağrıyan yer için bir şifa tanrısı doğurdu."
+      ],
+      "ne": "Acının ve yaşlılığın olmadığı Dilmun ülkesi ve Enki'nin cezası.",
+      "bilgi": "Enki'nin 'kaburgası' için doğan tanrıçanın adı Nin-ti'dir; Sümercede 'ti' hem 'kaburga' hem 'hayat' demektir. Kimi araştırmacılar bu kelime oyunuyla Havva'nın kaburgadan yaratılışı arasında bağ kurar.",
+      "isaret": "𒂗𒆠", "wiki": {"en": "Enki and Ninhursag"}
+    },
+    {
+      "id": "enki-dunya-duzeni", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "Enki ve Dünya Düzeni", "ozgun": "en gal an-ki-a",
+      "etcsl": "1.1.3", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur, Ur", "muze": "Penn Müzesi, British Museum",
+      "kisiler": ["Enki", "İnanna", "Enlil"],
+      "satirlar": [
+        "Ulu efendi; gökte ve yerde eşi olmayan Enki.",
+        "Dicle'ye baktı; onu bereketli bir boğa gibi parlak, köpüklü suyla doldurdu.",
+        "Denizi düzene koydu; rüzgârları ve yağmuru yerine yerleştirdi.",
+        "Sabanı, boyunduruğu, tarlayı düzenledi; arpayı yeşil bir demet gibi büyüttü.",
+        "Kazmayı ve tuğla kalıbını verdi; temelleri attı, evleri yükseltti.",
+        "Her işin başına bir tanrı koydu; her şehre yazgısını biçti.",
+        "Sonra İnanna geldi: 'Bana hiçbir pay vermedin!' dedi. Enki ona da görevlerini saydı."
+      ],
+      "ne": "Bilgelik tanrısının evreni bir yönetici gibi görev dağıtarak düzenlemesi.",
+      "bilgi": "Metinde her mesleğin ve her doğa olayının sorumlu bir tanrısı vardır: Sümerler evreni iyi yönetilen büyük bir çiftlik gibi düşünüyordu.",
+      "isaret": "𒂗𒆠", "wiki": {"en": "Enki and the World Order"}
+    },
+    {
+      "id": "inanna-enki-me", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "İnanna ve Enki: Uygarlığın Armağanı", "ozgun": "inana-ke₄ abzu-še₃",
+      "etcsl": "1.3.1", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi",
+      "kisiler": ["İnanna", "Enki", "Isimud", "Ninşubur"],
+      "satirlar": [
+        "İnanna, Eridu'ya, bilgelik tanrısı Enki'nin Abzu'suna gitti.",
+        "Enki onu tereyağlı kek, serin su ve bira ile karşıladı.",
+        "Bronz kaplardan içtiler, birbirlerine meydan okudular; Enki'nin başı biradan döndü.",
+        "'Kızım İnanna'ya vereyim!' dedi; ve uygarlığın me'lerini birer birer verdi:",
+        "Efendilik, krallık, tapınak hizmeti; müzik, zanaat, yazı; dürüstlük ve hile…",
+        "İnanna me'leri Göğün Kayığı'na yükledi ve Uruk'a doğru yola çıktı.",
+        "Enki ayıldı: 'Me'ler nerede?' Peşinden canavarlar gönderdi; ama kayık Uruk'a vardı."
+      ],
+      "ne": "İnanna'nın, sarhoş Enki'den uygarlığın kurallarını alıp Uruk'a götürmesi.",
+      "bilgi": "'Me', Sümer düşüncesinde uygarlığı oluşturan ilahi kurallar ve yeteneklerdir. Listede krallıktan marangozluğa, müzikten yazıya kadar 100'den fazla madde sayılır.",
+      "isaret": "𒈨", "wiki": {"en": "Inanna and Enki"}
+    },
+    {
+      "id": "lugale", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "Ninurta'nın Kahramanlıkları (Lugal-e)", "ozgun": "lugal-e u₄ me-lam₂-bi nir-ĝal₂",
+      "etcsl": "1.6.2", "donem": "Eski Babil · MÖ 1800; Asur'da iki dilli kopyalar", "yil": -1800,
+      "yer": "Nippur, Ninova", "muze": "Penn Müzesi, British Museum",
+      "kisiler": ["Ninurta", "Asag", "Şarur", "Ninmah"],
+      "satirlar": [
+        "Ey kral, fırtına; parıltısı göz kamaştıran yiğit Ninurta!",
+        "Dağlarda Asag doğdu; taşları kendine ordu yaptı, ırmakları bulandırdı.",
+        "Ninurta'nın konuşan silahı Şarur ona haber getirdi: 'Dağ ayaklandı!'",
+        "Kahraman fırtına gibi esti; Asag'ı yere serdi.",
+        "Dağların sularını bir setle topladı; Dicle'yi tarlalara yöneltti.",
+        "Sonra taşları birer birer yargıladı: kimini lanetledi, kimini kutsadı.",
+        "Annesine dağ yığınını armağan etti ve ona Ninhursag, yani 'Dağların Hanımı' adını verdi."
+      ],
+      "ne": "Savaş ve tarım tanrısı Ninurta'nın taş canavar Asag'ı yenmesi.",
+      "bilgi": "Ninurta'nın silahı Şarur konuşabilen, haber taşıyan bir silahtır: dünya edebiyatındaki 'canlı silah' motifinin en eski örneklerinden.",
+      "isaret": "𒀭𒊩𒌆𒅁", "wiki": {"en": "Lugal-e"}
+    },
+    {
+      "id": "enlil-ninlil", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "Enlil ve Ninlil", "ozgun": "uru na-nam uru na-nam",
+      "etcsl": "1.2.1", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi",
+      "kisiler": ["Enlil", "Ninlil", "Nanna"],
+      "satirlar": [
+        "Bir şehir vardı, işte o şehir: Nippur. Orada genç adam Enlil, genç kız Ninlil yaşardı.",
+        "Annesi Ninlil'e öğüt verdi: 'Kızım, ırmakta yıkanma; kıyıda yalnız yürüme.'",
+        "Ninlil dinlemedi; Enlil onu gördü. Ninlil ay tanrısı Nanna'ya gebe kaldı.",
+        "Tanrılar meclisi karar verdi: 'Enlil kuralı çiğnedi; şehri terk etsin.'",
+        "Enlil yeraltına doğru yürüdü; Ninlil peşinden gitti.",
+        "Enlil kapı bekçisi, ırmak adamı, kayıkçı kılığına girdi; her seferinde bir tanrı doğdu.",
+        "Ay tanrısı Nanna gökte kaldı; kardeşleri yeraltında. Övgü olsun Enlil'e ve Ninlil'e!"
+      ],
+      "ne": "Tanrıların kralı Enlil'in sürgünü ve ay tanrısı Nanna'nın doğuşu.",
+      "bilgi": "Tanrıların kralı bile meclisin kararına uymak zorundadır: Sümer mitlerinde 'yasanın tanrılardan da üstün' tutulduğu ender anlardan biri.",
+      "isaret": "𒀭𒂗𒆤", "wiki": {"en": "Enlil and Ninlil"}
+    },
+    {
+      "id": "tufan-sumer", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "Sümer Tufan Öyküsü (Ziusudra)", "ozgun": "—",
+      "etcsl": "1.7.4", "donem": "Eski Babil kopyası · MÖ 1700 civarı", "yil": -1700,
+      "yer": "Nippur", "muze": "Penn Müzesi (CBS 10673)",
+      "kisiler": ["Ziusudra", "Enki", "Utu", "An", "Enlil"],
+      "satirlar": [
+        "İnsanlar, otlar, hayvanlar yaratıldı; krallık gökten indi.",
+        "Beş şehir kuruldu: Eridu, Bad-tibira, Larak, Sippar ve Şuruppak.",
+        "Sonra tanrılar meclisi karar verdi: insan tohumu yok edilecekti.",
+        "Bir duvarın arkasından Ziusudra'ya bir ses geldi: 'Duvarın yanında dur, sözümü dinle!'",
+        "Bütün fırtınalar bir arada esti; tufan yedi gün yedi gece ülkeyi süpürdü.",
+        "Dev kayık dalgalarda savruldu; sonra Utu çıktı, ışığını göğe ve yere saldı.",
+        "Ziusudra kayığın penceresini açtı; Utu'nun önünde secde etti, bir öküz kurban etti.",
+        "Tanrılar ona bir tanrı gibi hayat verdi; onu güneşin doğduğu ülkeye, Dilmun'a yerleştirdiler."
+      ],
+      "ne": "Tufanı haber alan bilge kral Ziusudra'nın gemisiyle insan soyunu kurtarması.",
+      "bilgi": "Ziusudra, Babil'de Atrahasis ve Utnapiştim adlarıyla anılan tufan kahramanının Sümerce adıdır; adı 'uzun günlerin hayatı' anlamına gelir.",
+      "isaret": "𒍣𒋤𒁺", "wiki": {"en": "Eridu Genesis"}
+    },
+    {
+      "id": "enmerkar-aratta", "tur": "Destan", "dil": "Sümerce",
+      "baslik": "Enmerkar ve Aratta Efendisi: Yazının Doğuşu", "ozgun": "uru₂ ḫuš gu₃-de₂ an ki-a",
+      "etcsl": "1.8.2.3", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur, Ur", "muze": "Penn Müzesi, İstanbul Arkeoloji Müzeleri",
+      "kisiler": ["Enmerkar", "Aratta efendisi", "İnanna", "İşkur"],
+      "satirlar": [
+        "Uruk kralı Enmerkar, dağların ötesindeki Aratta'dan değerli taş ve maden istedi.",
+        "Elçi yedi dağ aştı; Aratta'nın efendisi boyun eğmedi.",
+        "Gidip gelen sözler uzadı; elçinin ağzı ağırlaştı, sözleri aklında tutamadı.",
+        "Bunun üzerine Enmerkar bir kil parçasını düzledi ve sözlerini onun üstüne koydu.",
+        "O güne dek kile söz konmamıştı; o gün, güneş doğarken, böyle oldu.",
+        "Aratta'nın efendisi kile baktı; sözler çivi gibiydi, kaşları çatıldı.",
+        "Sonra fırtına tanrısı İşkur yağmur getirdi; Aratta'nın tarlaları bereketlendi."
+      ],
+      "ne": "Sümerlerin yazının icadını anlattığı efsane.",
+      "bilgi": "Sümerler yazının icadını bir krala bağlar: elçi mesajı ezberleyemeyince yazı doğar. Arkeoloji de bilinen en eski yazılı tabletleri Uruk'ta bulmuştur.",
+      "isaret": "𒂗𒈨𒅕𒃸", "wiki": {"en": "Enmerkar and the Lord of Aratta"}
+    },
+    {
+      "id": "lugalbanda-magara", "tur": "Destan", "dil": "Sümerce",
+      "baslik": "Lugalbanda Dağ Mağarasında", "ozgun": "u₄ ul an ki-ta bad-a-ba",
+      "etcsl": "1.8.2.1", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi",
+      "kisiler": ["Lugalbanda", "Enmerkar", "Utu", "İnanna", "Suen"],
+      "satirlar": [
+        "Enmerkar'ın ordusu Aratta'ya yürüyordu; genç Lugalbanda yolda hastalandı.",
+        "Kardeşleri onu Hurrum dağının mağarasında azıkla bıraktılar.",
+        "Lugalbanda gözyaşıyla Utu'ya, İnanna'ya ve ay tanrısı Suen'e yakardı.",
+        "Gün doğdu, yıldızlar parladı; dağın otları ve suları onu iyileştirdi.",
+        "Dağda tek başına çakmak taşından ateş çıkardı, közde ekmek pişirdi.",
+        "Bir yaban boğası ve keçiler yakaladı; tanrılara kurban edip sofra kurdu."
+      ],
+      "ne": "Yalnız bırakılan genç savaşçının dağda hayatta kalışı.",
+      "bilgi": "Sümer Kral Listesi'ne göre Lugalbanda Uruk'ta 1.200 yıl hüküm sürdü; geleneğe göre Gılgamış'ın babasıydı.",
+      "isaret": "𒈗𒌉𒁕", "wiki": {"en": "Lugalbanda"}
+    },
+    {
+      "id": "dumuzi-ruya", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "Dumuzi'nin Rüyası", "ozgun": "šag₄-ga-ni er₂ im-si",
+      "etcsl": "1.4.3", "donem": "Eski Babil kopyaları · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi",
+      "kisiler": ["Dumuzi", "Geştinanna", "Utu"],
+      "satirlar": [
+        "Çoban Dumuzi'nin yüreği gözyaşıyla doldu; bozkıra çıktı.",
+        "Yattı ve bir rüya gördü; uyandı, rüyasından ürperdi.",
+        "Kız kardeşi Geştinanna'yı çağırdı: 'Rüyamı yorumla!'",
+        "'Sazlar başıma dikildi, ocağım söndü, kupam çengelinden düştü…'",
+        "Geştinanna dedi: 'Kardeşim, rüyan iyi değil; seni almaya geliyorlar.'",
+        "Yeraltının iblisleri geldi; Utu, Dumuzi'yi bir ceylana çevirdi, kaçtı, saklandı.",
+        "Sonunda ağılını buldular; yıkık ağılda rüzgâr esti ve Dumuzi götürüldü."
+      ],
+      "ne": "Ölümünü rüyasında gören çoban tanrının kaçışı.",
+      "bilgi": "Dumuzi, sonraki çağlarda Temmuz (Tammuz) adıyla anıldı; Arapça ve Türkçedeki 'Temmuz' ayının adı ondan gelir.",
+      "isaret": "𒀭𒌉𒍣", "wiki": {"en": "Dumuzid"}
+    },
+    {
+      "id": "agade-laneti", "tur": "Ağıt", "dil": "Sümerce",
+      "baslik": "Akad'ın Laneti", "ozgun": "sag ĝiš-ra-a",
+      "etcsl": "2.1.5", "donem": "Ur III / Eski Babil · MÖ 2000 civarı", "yil": -2000,
+      "yer": "Nippur", "muze": "Penn Müzesi, İstanbul Arkeoloji Müzeleri",
+      "kisiler": ["Enlil", "Sargon", "Naram-Sin", "İnanna"],
+      "satirlar": [
+        "Enlil kaşlarını çatınca Kiş yıkıldı; Uruk bir boğa gibi yere serildi.",
+        "Sonra Akadlı Sargon'a güneyden kuzeye krallık verildi.",
+        "Akad'ın ambarları doldu; uzak ülkelerin hayvanları sokaklarında dolaştı.",
+        "Kral Naram-Sin yedi yıl bekledi; Enlil'den bir işaret gelmedi.",
+        "Sabrı tükendi; Nippur'daki Ekur tapınağına kazma ve balta götürdü.",
+        "Enlil dağlardan Gutileri saldı; sürü gibi gelen, yasa tanımayan bir halk.",
+        "Büyük tanrılar lanet etti: 'Akad, harabeye dön!' Ve Akad harabeye döndü.",
+        "Akad yıkıldı. Övgü olsun İnanna'ya!"
+      ],
+      "ne": "İlk imparatorluk Akad'ın çöküşünü, bir kralın kutsala saygısızlığına bağlayan şiir.",
+      "bilgi": "Tarihte Naram-Sin, Akad'ın en güçlü krallarındandır. Bu şiir, bir imparatorluğun çöküşünü tanrıların öfkesiyle açıklayan 'tarih felsefesi'nin en eski örneklerinden.",
+      "isaret": "𒀀𒂵𒉈", "wiki": {"en": "The Cursing of Agade"}
+    },
+    {
+      "id": "ur-agiti", "tur": "Ağıt", "dil": "Sümerce",
+      "baslik": "Ur Ağıtı", "ozgun": "tur₃-ra-ni ba-an-šub",
+      "etcsl": "2.2.2", "donem": "Eski Babil · MÖ 1950 civarı", "yil": -1950,
+      "yer": "Ur, Nippur", "muze": "British Museum, Penn Müzesi",
+      "kisiler": ["Ningal", "Nanna", "Enlil"],
+      "satirlar": [
+        "Ağıl terk edildi; ahır rüzgâra açıldı.",
+        "Ur'un kraliçesi Ningal, şehri için gözyaşı döktü.",
+        "'Ey şehrim, adın duruyor ama sen yok edildin' diye ağladı.",
+        "Fırtına geldi; günü kararttı, güneşi söndürdü.",
+        "Kapılarda ve yollarda ölüler yatıyordu; insanlar ateşe atılmış çömlekler gibi kırıldı.",
+        "Babalar evlerinden çıktı; anneler çocuklarına seslenemedi.",
+        "Ey Nanna, şehrini yeniden kur; adını yeniden yücelt!"
+      ],
+      "ne": "Ur'un MÖ 2004 civarında Elamlılarca yıkılışı üzerine yakılan ağıt.",
+      "bilgi": "Mezopotamya'nın 'şehir ağıtı' türünün en ünlü örneğidir; kimi araştırmacılar Tevrat'taki Ağıtlar Kitabı ile benzerliklerine dikkat çeker.",
+      "isaret": "𒋀𒀊𒆠", "wiki": {"en": "Lament for Ur"}
+    },
+    {
+      "id": "kral-listesi", "tur": "Kral Listesi", "dil": "Sümerce",
+      "baslik": "Sümer Kral Listesi", "ozgun": "nam-lugal an-ta e₁₁-de₃-a-ba",
+      "etcsl": "2.1.1", "donem": "İsin dönemi · MÖ 1800 civarı", "yil": -1810,
+      "yer": "Larsa (?)", "muze": "Ashmolean Müzesi, Oxford (Weld-Blundell Prizması, WB 444)",
+      "kisiler": ["Alulim", "Etana", "Gılgamış", "Kubaba"],
+      "satirlar": [
+        "Krallık gökten indiğinde, krallık Eridu'daydı.",
+        "Eridu'da Alulim kral oldu ve 28.800 yıl hüküm sürdü.",
+        "Alalgar 36.000 yıl hüküm sürdü. İki kral, 64.800 yıl.",
+        "Beş şehir, sekiz kral; toplam 241.200 yıl.",
+        "Sonra tufan her şeyi süpürdü.",
+        "Tufandan sonra, krallık yeniden gökten indiğinde, krallık Kiş'teydi.",
+        "Göğe çıkan çoban Etana, bütün ülkeleri sağlamlaştıran, 1.500 yıl hüküm sürdü.",
+        "Uruk'ta tanrısal Gılgamış 126 yıl hüküm sürdü."
+      ],
+      "ne": "Krallığın gökten inişinden itibaren şehir şehir hükümdarları sayan liste.",
+      "bilgi": "Listedeki tek kadın hükümdar Kiş'li Kubaba'dır: 'meyhaneci kadın' olarak anılır ve 100 yıl hüküm sürdüğü yazılıdır.",
+      "isaret": "𒈗", "wiki": {"tr": "Sümer Kral Listesi", "en": "Sumerian King List"}
+    },
+    {
+      "id": "enheduanna-ninmesara", "tur": "İlahi", "dil": "Sümerce",
+      "baslik": "İnanna'ya Yücelti (Nin-me-šara) · Enheduanna", "ozgun": "nin me šar₂-ra",
+      "etcsl": "4.07.2", "donem": "Yazılışı MÖ 2250 civarı · kopyalar MÖ 1800", "yil": -2250,
+      "yer": "Ur, Nippur", "muze": "Penn Müzesi, Yale Babil Koleksiyonu",
+      "kisiler": ["Enheduanna", "İnanna", "Nanna", "Sargon"],
+      "satirlar": [
+        "Bütün me'lerin hanımı, parlak ışık; ışıkla giyinmiş doğru kadın!",
+        "Göğün ve yerin sevgilisi, An'ın tapınak hanımı, İnanna!",
+        "Sen fırtına gibi kükrediğinde, dağlar önünde eğilir.",
+        "Ben Enheduanna, Ur'da Nanna'nın yüksek rahibesi;",
+        "Beni yurdumdan sürdüler; bir kırlangıç gibi pencereden uçurdular.",
+        "Gece yarısı sana okuduğumu, şarkıcı öğle vakti yeniden okusun.",
+        "Ve İnanna'nın yüreği yatıştı; onun duasını kabul etti."
+      ],
+      "ne": "Adı bilinen ilk yazarın, sürgündeyken İnanna'ya yazdığı ilahi.",
+      "bilgi": "Akadlı Sargon'un kızı Enheduanna, eserlerini kendi adıyla imzalayan bilinen ilk yazardır (MÖ 23. yüzyıl).",
+      "isaret": "𒂗𒃶𒌌𒀭𒈾", "wiki": {"tr": "Enheduanna", "en": "Enheduanna"}
+    },
+    {
+      "id": "ninkasi", "tur": "İlahi", "dil": "Sümerce",
+      "baslik": "Ninkasi İlahisi: İlk Bira Tarifi", "ozgun": "a ĝeštin-na",
+      "etcsl": "4.23.1", "donem": "Eski Babil · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi",
+      "kisiler": ["Ninkasi", "Ninhursag", "Enki"],
+      "satirlar": [
+        "Akan sudan doğdun Ninkasi; Ninhursag seni şefkatle büyüttü.",
+        "Hamuru büyük kürekle yoğuran, bappir'i çukurda tatlı otlarla karıştıran sensin.",
+        "Bappir'i büyük fırında pişiren, ayıklanmış tahılı yığın yığın dizen sensin.",
+        "Toprağa serilmiş maltı suyla ıslatan sensin.",
+        "Şırayı büyük hasırların üstüne yayıp serinleten sensin.",
+        "Süzme küpünü hoş bir uğultuyla dolduran sensin.",
+        "Süzülmüş birayı döktüğünde, Dicle ile Fırat'ın coşkusu gibidir."
+      ],
+      "ne": "Bira tanrıçası Ninkasi'ye ilahi; satır satır bira yapımını anlatır.",
+      "bilgi": "Bu ilahi bilinen en eski bira tarifidir. Modern bira ustaları da bu satırlardan yola çıkarak Sümer birasını yeniden üretmeyi denedi.",
+      "isaret": "𒀭𒊩𒌆𒆪", "wiki": {"tr": "Ninkasi", "en": "Ninkasi"}
+    },
+    {
+      "id": "sulgi-a", "tur": "İlahi", "dil": "Sümerce",
+      "baslik": "Kral Şulgi'nin Kendi Övgüsü (Şulgi A)", "ozgun": "lugal-me-en šag₄-ta ur-saĝ-me-en",
+      "etcsl": "2.4.2.01", "donem": "Ur III · MÖ 2090 civarı", "yil": -2090,
+      "yer": "Nippur, Ur", "muze": "Penn Müzesi, İstanbul Arkeoloji Müzeleri",
+      "kisiler": ["Şulgi", "Nanna", "Enlil"],
+      "satirlar": [
+        "Ben kralım; ana karnından beri yiğidim. Ben Şulgi'yim.",
+        "Kara başlıların (Sümerlerin) aslanıyım; yolda koşan soylu bir at gibiyim.",
+        "Yolları genişlettim; konaklarda bahçeli dinlenme evleri kurdurdum.",
+        "Nippur'da bayramı kutladım; Ur'a koştum ve aynı gün geri döndüm.",
+        "Fırtına koptu, dolu yağdı; ama ben durmadım.",
+        "Kâtipler bu övgüyü yazsın; şarkıcılar onu dillerinden düşürmesin."
+      ],
+      "ne": "Ur III kralı Şulgi'nin kendi ağzından yazdırdığı övgü şiiri.",
+      "bilgi": "Şulgi, Nippur ile Ur arasındaki yaklaşık 160 km'yi bir günde gidip geldiğini söyler: tarihin ilk 'ultra maraton' kaydı olarak anılır.",
+      "isaret": "𒀭𒂄𒄀", "wiki": {"tr": "Şulgi", "en": "Shulgi"}
+    },
+    {
+      "id": "suruppak-ogutleri", "tur": "Bilgelik", "dil": "Sümerce",
+      "baslik": "Şuruppak'ın Öğütleri", "ozgun": "u₄ re-a u₄ su₃-ra₂ re-a",
+      "etcsl": "5.6.1", "donem": "En eski kopya MÖ 2500 civarı (Ebu Salabih)", "yil": -2500,
+      "yer": "Ebu Salabih, Nippur", "muze": "Irak Müzesi, Penn Müzesi",
+      "kisiler": ["Şuruppak", "Ziusudra"],
+      "satirlar": [
+        "O günlerde, o uzak günlerde; o gecelerde, o uzak gecelerde…",
+        "Bilge Şuruppak, oğlu Ziusudra'ya öğüt verdi:",
+        "'Oğlum, sana öğüt vereyim; öğüdümü tut.'",
+        "'Tarlanı yol kenarına açma; gelen geçen çiğner.'",
+        "'Kavganın olduğu yerde durma; seni tanık yaparlar.'",
+        "'Annene küstahça konuşma; bu sana nefret doğurur.'",
+        "'Anıran eşeği satın alma.'"
+      ],
+      "ne": "Bir babanın oğluna gündelik hayat için verdiği öğütler.",
+      "bilgi": "Bilinen en eski bilgelik metinlerinden biridir. Öğütleri veren Şuruppak, tufan kahramanı Ziusudra'nın babası olarak anılır.",
+      "isaret": "𒋢𒊒𒉺𒆠", "wiki": {"en": "Instructions of Shuruppak"}
+    },
+    {
+      "id": "okul-gunleri", "tur": "Bilgelik", "dil": "Sümerce",
+      "baslik": "Okul Günleri (Edubba)", "ozgun": "dumu e₂-dub-ba-a",
+      "etcsl": "5.1.1", "donem": "Eski Babil · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi, İstanbul Arkeoloji Müzeleri",
+      "kisiler": ["Öğrenci", "Öğretmen", "Baba"],
+      "satirlar": [
+        "'Okulun öğrencisi, bu kadar erken nereye gittin?' — 'Tablet evine gittim.'",
+        "'Tablet evinde ne yaptın?' — 'Tabletimi okudum, öğle yemeğimi yedim.'",
+        "'Sonra yeni tabletimi hazırladım; yazdım, bitirdim.'",
+        "Ertesi sabah geç kaldım; korktum, yüreğim çarptı.",
+        "Kapıdaki bekçi 'Neden izinsiz çıktın?' dedi ve beni cezalandırdı.",
+        "Babam öğretmeni eve çağırdı; ona yemek ikram etti, yeni bir giysi ve yüzük armağan etti.",
+        "Öğretmen dedi: 'Genç adam, sözüme kulak verdin; kâtipliğin zirvesine ulaşacaksın.'"
+      ],
+      "ne": "Sümer okulunda (edubba, 'tablet evi') bir öğrencinin günü.",
+      "bilgi": "S. N. Kramer bu metne 'tarihteki ilk dalkavukluk' der: ceza alan öğrencinin babası öğretmenin gönlünü hediyelerle alır.",
+      "isaret": "𒂍𒁾𒁀", "wiki": {"en": "Edubba"}
+    },
+    {
+      "id": "yaz-kis", "tur": "Tartışma", "dil": "Sümerce",
+      "baslik": "Yaz ile Kış'ın Tartışması", "ozgun": "an-ne₂ saĝ-ĝa₂ nam-tar-tar-re",
+      "etcsl": "5.3.3", "donem": "Eski Babil · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur, Ur", "muze": "Penn Müzesi, British Museum",
+      "kisiler": ["Enlil", "Emeş (Yaz)", "Enten (Kış)"],
+      "satirlar": [
+        "Enlil, yeryüzüne bolluk getirmek için iki kardeş yarattı: Yaz ve Kış.",
+        "Yaz'a ağaçları, tarlaları, hasadı verdi; Kış'a seli, kabaran kanalları.",
+        "Kardeşler Nippur'a, Enlil'in evine armağanlarla geldi ve atışmaya başladılar.",
+        "Yaz dedi: 'Hasat benimle olur; ambarları ben doldururum!'",
+        "Kış dedi: 'Kanallara suyu ben getiririm; ben olmadan hiçbir şey yeşermez!'",
+        "Enlil karar verdi: 'Bütün ülkelerin suyunu yöneten Kış'tır. Yaz, Kış'a boyun eğsin.'",
+        "Yaz, Kış'ın önünde diz çöktü; ona bira ve şarap sundu. Ve barıştılar."
+      ],
+      "ne": "İki mevsimin kimin daha yararlı olduğu üzerine tanrı önünde atışması.",
+      "bilgi": "Sümerlerin sevdiği 'tartışma şiirleri' türündendir: Kazma ile Saban, Koyun ile Tahıl, Kuş ile Balık da birbirleriyle yarışır. Halk edebiyatımızdaki 'münazara'ların en eski atası.",
+      "isaret": "𒌓𒂊𒈨𒌍", "wiki": {"en": "Debate between Winter and Summer"}
+    },
+    {
+      "id": "capa-sarkisi", "tur": "Mit", "dil": "Sümerce",
+      "baslik": "Çapa Şarkısı: İnsanın Topraktan Çıkışı", "ozgun": "u₄-ul-e pa na-an-ga-ma-an-e₃",
+      "etcsl": "5.5.4", "donem": "Eski Babil · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi",
+      "kisiler": ["Enlil", "Nisaba"],
+      "satirlar": [
+        "Efendi yalnızca gerekeni yapmakla kalmadı; yazgıları değişmez biçti.",
+        "Göğü yerden ayırdı; insan tohumu topraktan çıksın diye.",
+        "'Etin fışkırdığı yer' Uzumua'da toprağa çapayı vurdu;",
+        "ve insanın ilk başı topraktan yukarı çıktı.",
+        "Şehirleri kuran, tarlaları açan, ırmakları temizleyen çapadır.",
+        "Övgü olsun çapaya, övgü olsun tahıl ve yazı tanrıçası Nisaba'ya!"
+      ],
+      "ne": "Enlil'in çapasıyla insanların topraktan bitki gibi çıkışı.",
+      "bilgi": "Şiir, aynı ses değerine sahip çivi işaretleriyle oynanan kelime oyunlarıyla doludur: bir anlamda Sümer kâtiplerinin 'tekerlemesi'dir.",
+      "isaret": "𒄑𒀳", "wiki": {"en": "Song of the hoe"}
+    },
+    {
+      "id": "ask-siiri", "tur": "İlahi", "dil": "Sümerce",
+      "baslik": "Şu-Sin'e Aşk Şarkısı: Bilinen En Eski Aşk Şiiri", "ozgun": "—",
+      "etcsl": null, "donem": "Ur III · MÖ 2030 civarı", "yil": -2030,
+      "yer": "Nippur", "muze": "İstanbul Arkeoloji Müzeleri (Ni 2461)",
+      "kisiler": ["Şu-Sin", "İnanna"],
+      "satirlar": [
+        "Yüreğimin sevgilisi; güzelliğin bal kadar tatlı.",
+        "Aslanım, yüreğimin sevgilisi; güzelliğin bal kadar tatlı.",
+        "Beni büyüledin; bırak titreyerek önünde durayım.",
+        "Senin için güzel sözler söyleyeyim, ey benim kralım.",
+        "Şu-Sin, Enlil'in sevdiği; benim efendim, benim kralım."
+      ],
+      "ne": "Ur kralı Şu-Sin için, kutsal evlilik törenlerinde söylendiği düşünülen aşk şarkısı.",
+      "bilgi": "'Dünyanın bilinen en eski aşk şiiri' olarak anılan bu küçük tablet İstanbul Arkeoloji Müzeleri'ndedir; S. N. Kramer onu 1951'de müzenin tablet arşivinde fark etti.",
+      "isaret": "𒀭𒋗𒀭𒂗𒍪", "wiki": {"tr": "İstanbul 2461", "en": "Istanbul #2461"}
+    },
+    {
+      "id": "atasozleri", "tur": "Bilgelik", "dil": "Sümerce",
+      "baslik": "Sümer Atasözleri", "ozgun": "—",
+      "etcsl": "6.1.01", "donem": "Eski Babil · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur, Ur", "muze": "Penn Müzesi, İstanbul Arkeoloji Müzeleri",
+      "kisiler": ["Kâtipler"],
+      "satirlar": [
+        "Efendin olabilir, kralın olabilir; ama asıl korkulacak kişi vergi memurudur.",
+        "Tatlı söz herkesin dostudur.",
+        "Dostluk bir gün sürer; akrabalık sonsuza dek.",
+        "Gerçekle yürüyen, hayat doğurur.",
+        "Çok yiyen uyuyamaz.",
+        "Bir yalan söyle; sonra doğruyu söylesen de yalan sayılır."
+      ],
+      "ne": "Sümer okullarında kopyalanan atasözü derlemelerinden seçmeler.",
+      "bilgi": "Atasözleri, öğrencilerin hem dil hem ahlak öğrendiği ilk ders kitaplarıydı: aynı atasözünün onlarca öğrenci kopyası bulundu.",
+      "isaret": "𒅗𒁲", "wiki": {"en": "Sumerian proverbs"}
+    },
+    {
+      "id": "ludingira-anne", "tur": "Mektup", "dil": "Sümerce",
+      "baslik": "Ludingira'nın Annesine Mektubu", "ozgun": "lugal kaš₄-e kaskal-la",
+      "etcsl": null, "donem": "Eski Babil · MÖ 1800 civarı", "yil": -1800,
+      "yer": "Nippur", "muze": "Penn Müzesi, İstanbul Arkeoloji Müzeleri",
+      "kisiler": ["Ludingira", "Şat-İştar"],
+      "satirlar": [
+        "Kraliyet habercisi, yola çık! Nippur'a git; annem Şat-İştar'a bu sözleri götür.",
+        "'Annemi tanımazsan, sana işaretlerini vereyim:'",
+        "'Annem ufukta parlayan bir ışık, dağ yamacındaki bir ceylandır.'",
+        "'O sabahın yıldızıdır; tatlılığı bal gibi, yumuşaklığı yağ gibidir.'",
+        "'Önüne vardığında söyle: oğlun Ludingira sağ salim; seni selamlıyor.'"
+      ],
+      "ne": "Uzaktaki bir oğlun, haberciye annesini tarif ettiği şiirsel mektup.",
+      "bilgi": "S. N. Kramer bu metni 'tarihin ilk Anneler Günü mektubu' diye anar.",
+      "isaret": "𒊩𒀀𒈠", "wiki": {}
+    },
+    {
+      "id": "enuma-elis", "tur": "Mit", "dil": "Akadca",
+      "baslik": "Enuma Eliş: Babil Yaratılış Destanı", "ozgun": "enūma eliš lā nabû šamāmu",
+      "etcsl": null, "donem": "Derlenişi MÖ 1100 civarı · Ninova kopyaları MÖ 7. yy", "yil": -1100,
+      "yer": "Ninova (Asurbanipal Kütüphanesi), Babil", "muze": "British Museum",
+      "kisiler": ["Apsu", "Tiamat", "Ea", "Marduk"],
+      "satirlar": [
+        "Yukarıda gök henüz adlandırılmamışken,",
+        "aşağıda yer bir adla anılmamışken;",
+        "yalnız ilk baba Apsu ve hepsini doğuran Tiamat vardı,",
+        "suları tek bir bütün olarak birbirine karışıyordu.",
+        "Hiçbir tanrı ortaya çıkmamış, hiçbir yazgı biçilmemişti…",
+        "Sonra tanrılar onların içinden yaratıldı.",
+        "Genç Marduk, deniz ejderi Tiamat'ı yendi; onu kurutulacak bir balık gibi ikiye ayırdı.",
+        "Yarısıyla göğü, yarısıyla yeri kurdu ve yıldızlara yollarını çizdi."
+      ],
+      "ne": "Babil tanrısı Marduk'un kaosu yenip evreni düzenlemesini anlatan yaratılış destanı.",
+      "bilgi": "Babil'in Yeni Yıl (Akitu) bayramında okunduğu bilinir. 'Enuma Eliş', destanın ilk iki kelimesidir: 'Yukarıda iken…'",
+      "isaret": "𒂊𒉡𒈠𒂊𒇺", "wiki": {"tr": "Enuma Eliş", "en": "Enūma Eliš"}
+    },
+    {
+      "id": "gilgamis-tufan", "tur": "Destan", "dil": "Akadca",
+      "baslik": "Gılgamış Destanı, XI. Tablet: Tufan", "ozgun": "ša naqba īmuru",
+      "etcsl": null, "donem": "Standart sürüm MÖ 1200 civarı · Ninova kopyası MÖ 7. yy", "yil": -1200,
+      "yer": "Ninova (Asurbanipal Kütüphanesi)", "muze": "British Museum (K.3375)",
+      "kisiler": ["Gılgamış", "Utnapiştim", "Ea"],
+      "satirlar": [
+        "Gılgamış, ölümsüzlüğün sırrını bulmak için Utnapiştim'e geldi.",
+        "Utnapiştim dedi: 'Sana gizli bir şey açacağım, tanrıların bir sırrını söyleyeceğim.'",
+        "'Sazdan ev, sazdan ev! Duvar, duvar! Evini yık, bir gemi yap!'",
+        "'Malı bırak, canı kurtar; her canlının tohumunu gemiye yükle.'",
+        "'Altı gün yedi gece rüzgâr esti; tufan ülkeyi yerle bir etti.'",
+        "'Gemi Nimuş dağına oturdu. Bir güvercin saldım; konacak yer bulamadı, geri döndü.'",
+        "'Bir kuzgun saldım; suların çekildiğini gördü, yedi, gaga attı ve dönmedi.'",
+        "Gılgamış gençlik otunu buldu; ama o yıkanırken bir yılan onu kaptı ve derisini değiştirdi."
+      ],
+      "ne": "Tufandan kurtulan Utnapiştim'in hikâyesini Gılgamış'a anlatması.",
+      "bilgi": "1872'de British Museum'da bu tableti okuyan George Smith, Nuh tufanına benzeyen satırları görünce heyecandan odada koşmaya başladığı, hatta giysilerini çıkarmaya kalktığı anlatılır.",
+      "isaret": "𒀭𒄑𒂆𒈦", "wiki": {"tr": "Gılgamış Destanı", "en": "Flood myth tablet"}
+    },
+    {
+      "id": "atrahasis", "tur": "Mit", "dil": "Akadca",
+      "baslik": "Atrahasis: İnsan Neden Yaratıldı?", "ozgun": "inūma ilū awīlum",
+      "etcsl": null, "donem": "Eski Babil · MÖ 1640 civarı (Ku-Aya kopyası)", "yil": -1640,
+      "yer": "Sippar", "muze": "British Museum",
+      "kisiler": ["Enlil", "Enki", "Nintu", "Atrahasis"],
+      "satirlar": [
+        "Tanrılar insan gibiyken, işi onlar taşıyor, yükü onlar çekiyordu.",
+        "Küçük tanrılar kanal kazdı; yorulup isyan ettiler, aletlerini ateşe attılar.",
+        "Bilge Enki dedi: 'İnsan yaratılsın; tanrıların yükünü o taşısın.'",
+        "Ana tanrıça Nintu kili bir tanrının kanıyla karıştırdı; insan böyle doğdu.",
+        "İnsanlar çoğaldı; gürültüleri Enlil'in uykusunu kaçırdı.",
+        "Enlil hastalık gönderdi, kıtlık gönderdi; sonunda tufan gönderdi.",
+        "Enki sadık kulu Atrahasis'i uyardı; bir gemi yapıldı ve hayat kurtuldu."
+      ],
+      "ne": "İnsanın tanrıların işini devralmak için yaratılışı ve büyük tufan.",
+      "bilgi": "Atrahasis 'çok bilge' demektir. Destan, insanın varoluş nedenini 'tanrıların yükünü taşımak' olarak açıklar.",
+      "isaret": "𒀜𒊏𒄩𒋛", "wiki": {"tr": "Atrahasis", "en": "Atra-Hasis"}
+    },
+    {
+      "id": "hammurabi", "tur": "Yasa", "dil": "Akadca",
+      "baslik": "Hammurabi Yasaları", "ozgun": "inu Anum ṣīrum",
+      "etcsl": null, "donem": "MÖ 1754 civarı", "yil": -1754,
+      "yer": "Babil (stel 1901'de Susa'da bulundu)", "muze": "Louvre Müzesi, Paris",
+      "kisiler": ["Hammurabi", "Şamaş", "Marduk"],
+      "satirlar": [
+        "Anu ve Enlil, tanrılardan korkan soylu prens Hammurabi'yi çağırdı:",
+        "'Ülkede adaleti görünür kılsın; kötüyü ve haksızı yok etsin;",
+        "güçlü, zayıfı ezmesin diye.'",
+        "§196 · Bir adam, bir soylunun gözünü çıkarırsa, onun da gözünü çıkaracaklar.",
+        "§200 · Bir adam, dengi olan birinin dişini kırarsa, onun da dişini kıracaklar.",
+        "§229 · Bir yapı ustası ev yapar da ev çöküp sahibini öldürürse, usta öldürülecek.",
+        "Haksızlığa uğrayan gelsin, bu taşın önünde dursun; yazılanı okusun, davası aydınlansın."
+      ],
+      "ne": "Babil kralı Hammurabi'nin 282 maddelik yasaları; bazalt bir stel üzerinde.",
+      "bilgi": "Stelin tepesinde Hammurabi, adalet ve güneş tanrısı Şamaş'ın önünde durur. Hammurabi bu yasaları 'tanrıdan aldığını' değil, tanrının kendisine adaleti sağlama görevi verdiğini söyler.",
+      "isaret": "𒄩𒄠𒈬𒊏𒁉", "wiki": {"tr": "Hammurabi Kanunları", "en": "Code of Hammurabi"}
+    },
+    {
+      "id": "ur-nammu", "tur": "Yasa", "dil": "Sümerce",
+      "baslik": "Ur-Nammu Yasaları: Bilinen En Eski Yasa", "ozgun": "—",
+      "etcsl": null, "donem": "Ur III · MÖ 2100 civarı", "yil": -2100,
+      "yer": "Nippur", "muze": "İstanbul Arkeoloji Müzeleri (Ni 3191)",
+      "kisiler": ["Ur-Nammu", "Nanna"],
+      "satirlar": [
+        "An ve Enlil, Ur'un krallığını ay tanrısı Nanna'ya verdiğinde…",
+        "Ur-Nammu yetimi zengine teslim etmedi; dulu güçlüye teslim etmedi.",
+        "Bir şekel'lik adamı, bir mina'lık adama teslim etmedi.",
+        "Eğer bir adam cinayet işlerse, o adam öldürülecek.",
+        "Eğer bir adam başka birinin gözünü çıkarırsa, yarım mina gümüş ödeyecek.",
+        "Eğer bir adam başka birinin dişini kırarsa, iki şekel gümüş ödeyecek."
+      ],
+      "ne": "Ur kralı Ur-Nammu'nun yasaları; Hammurabi'den yaklaşık üç yüzyıl önce.",
+      "bilgi": "Bilinen en eski yasa metni İstanbul'dadır. Hammurabi'nin 'göze göz'ünden önce, Ur-Nammu yaralamalara para cezası öngörüyordu.",
+      "isaret": "𒌨𒀭𒇉", "wiki": {"tr": "Ur-Nammu Kanunları", "en": "Code of Ur-Nammu"}
+    },
+    {
+      "id": "ea-nasir", "tur": "Mektup", "dil": "Akadca",
+      "baslik": "Ea-nasir'e Şikâyet: Tarihin İlk Müşteri Şikâyeti", "ozgun": "ana Ea-nāṣir qibīma",
+      "etcsl": null, "donem": "Eski Babil · MÖ 1750 civarı", "yil": -1750,
+      "yer": "Ur", "muze": "British Museum (BM 131236)",
+      "kisiler": ["Nanni", "Ea-nasir"],
+      "satirlar": [
+        "Ea-nasir'e söyle; Nanni şöyle diyor:",
+        "'Geldiğinde bana, Gimil-Sin'e kaliteli bakır külçeleri vereceğim, demiştin.'",
+        "'Gittin ve sözünü tutmadın; habercime kötü külçeler gösterip: Al ya da git, dedin.'",
+        "'Sen beni ne sanıyorsun ki, bana böyle hor davranıyorsun?'",
+        "'Habercilerimi kese dolusu gümüşle defalarca gönderdim; eli boş döndüler.'",
+        "'Bundan sonra senden kötü bakır kabul etmeyeceğim; külçeleri kendi avlumda tek tek seçeceğim.'"
+      ],
+      "ne": "Bakır tüccarı Ea-nasir'e kalitesiz mal yüzünden yazılmış öfkeli mektup.",
+      "bilgi": "İnternette 'tarihin ilk müşteri şikâyeti' olarak ünlendi. Leonard Woolley'nin Ur kazısında Ea-nasir'in evinde ona yazılmış başka şikâyet mektupları da bulundu.",
+      "isaret": "𒂊𒀀𒈾𒍝𒅕", "wiki": {"tr": "Ea-nasir'e şikâyet tableti", "en": "Complaint tablet to Ea-nasir"}
+    },
+    {
+      "id": "kusim", "tur": "Belge", "dil": "Ön-çivi yazısı",
+      "baslik": "Kuşim Tableti: Kayıtlara Geçen İlk İsim?", "ozgun": "—",
+      "etcsl": null, "donem": "Uruk dönemi · MÖ 3100 civarı", "yil": -3100,
+      "yer": "Uruk", "muze": "Schøyen Koleksiyonu (MS 1717)",
+      "kisiler": ["Kuşim"],
+      "satirlar": [
+        "29.086 ölçek arpa.",
+        "37 ay.",
+        "Kuşim.",
+        "Bu, kayıtlara geçen ilk insan adı olabilir.",
+        "Şiir değil, dua değil: bir ambar hesabı.",
+        "Yazı önce şarkı için değil, arpayı saymak için doğdu."
+      ],
+      "ne": "Bir tapınak ambarının arpa hesabını tutan, bilinen en eski yazılı belgelerden.",
+      "bilgi": "'Kuşim' bir kişi adı mı yoksa bir unvan mı, uzmanlar tartışıyor. Kişi adıysa, tarihte adı bilinen ilk insanlardandır.",
+      "isaret": "𒆪𒅆", "wiki": {"en": "Kushim (Uruk period)"}
+    },
+    {
+      "id": "sargon-dogus", "tur": "Destan", "dil": "Akadca",
+      "baslik": "Akadlı Sargon'un Doğuş Efsanesi", "ozgun": "šarru-kīn šarru dannu",
+      "etcsl": null, "donem": "Yeni Asur kopyaları · MÖ 7. yy", "yil": -700,
+      "yer": "Ninova", "muze": "British Museum",
+      "kisiler": ["Sargon", "Akki", "İştar"],
+      "satirlar": [
+        "Ben Sargon, güçlü kral, Akad'ın kralı.",
+        "Annem bir yüksek rahibeydi; babamı tanımadım.",
+        "Annem beni gizlice doğurdu; sazdan bir sepete koydu, kapağını ziftle kapadı.",
+        "Beni ırmağa bıraktı; ırmak beni yutmadı, taşıdı.",
+        "Su çeken Akki beni sudan çıkardı; oğlu gibi büyüttü, bahçıvan yaptı.",
+        "Ben bahçıvanken İştar beni sevdi; ve ben krallık ettim."
+      ],
+      "ne": "Tarihin ilk imparatorluğunun kurucusunun, kendi ağzından doğuş efsanesi.",
+      "bilgi": "Sepetle ırmağa bırakılan bebek motifi Musa'nın doğum öyküsünü hatırlatır; metin MÖ 7. yüzyıl Asur kopyalarından bilinir.",
+      "isaret": "𒊬𒊒𒄀", "wiki": {"tr": "Sargon", "en": "Sargon of Akkad"}
+    },
+    {
+      "id": "etana", "tur": "Mit", "dil": "Akadca",
+      "baslik": "Etana: Kartalla Göğe Yükselen Kral", "ozgun": "—",
+      "etcsl": null, "donem": "Eski Babil'den Yeni Asur'a kopyalar", "yil": -1700,
+      "yer": "Susa, Ninova", "muze": "British Museum, Morgan Kütüphanesi",
+      "kisiler": ["Etana", "Kartal", "Yılan", "Şamaş"],
+      "satirlar": [
+        "Kiş'in kralı Etana'nın oğlu yoktu; 'doğum otu'nu arıyordu.",
+        "Bir kartal ile bir yılan dost olmuştu; ama kartal yılanın yavrularını yedi.",
+        "Yılan kartalı tuzağa düşürdü; kanatlarını kırdı, onu bir çukura attı.",
+        "Etana çukurdaki kartalı buldu ve onu iyileştirdi.",
+        "Kartal Etana'yı sırtına aldı ve göğe yükseldi.",
+        "'Bak dostum, yeryüzü nasıl görünüyor?' — 'Deniz bir hendek, toprak bir bahçe kadar…'"
+      ],
+      "ne": "Çocuksuz kralın, iyileştirdiği kartalın sırtında göğe yolculuğu.",
+      "bilgi": "Sümer Kral Listesi'nde de 'göğe çıkan çoban Etana' diye geçer: efsane ile tarih kaydının iç içe geçtiği ender kişilerden.",
+      "isaret": "𒂊𒋫𒈾", "wiki": {"tr": "Etana", "en": "Etana"}
+    },
+    {
+      "id": "adapa", "tur": "Mit", "dil": "Akadca",
+      "baslik": "Adapa: Kaçırılan Ölümsüzlük", "ozgun": "—",
+      "etcsl": null, "donem": "MÖ 14. yy kopyası (Amarna, Mısır)", "yil": -1350,
+      "yer": "Amarna (Mısır), Ninova", "muze": "Vorderasiatisches Museum (Berlin), British Museum",
+      "kisiler": ["Adapa", "Ea", "Anu", "Güney Rüzgârı"],
+      "satirlar": [
+        "Eridu'nun bilgesi Adapa denizde balık tutarken Güney Rüzgârı kayığını devirdi.",
+        "Öfkeyle rüzgârın kanadını kırdı; yedi gün güney rüzgârı esmedi.",
+        "Gök tanrısı Anu onu göğe çağırdı.",
+        "Ea uyardı: 'Sana ölüm ekmeği verecekler, yeme; ölüm suyu verecekler, içme.'",
+        "Anu ona hayat ekmeği ve hayat suyu sundu; Adapa reddetti.",
+        "Anu güldü: 'Neden yemedin, neden içmedin? Artık yaşamayacaksın.'"
+      ],
+      "ne": "İnsanın ölümsüzlüğü kıl payı kaçırması üzerine bir mit.",
+      "bilgi": "En eski kopyası Mısır'daki Amarna arşivinde bulundu: Akadca o dönemin diplomasi diliydi ve kâtipler bu öyküyle Akadca çalışıyordu.",
+      "isaret": "𒀀𒁕𒉺", "wiki": {"tr": "Adapa", "en": "Adapa"}
+    }
+  ]
+}

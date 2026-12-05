@@ -1,0 +1,139 @@
+/* Fırsat × Borsa × Futbol — birleşik yayın (birlesik.js).
+   Alt bant: Borsa Akışı ve Futbol Akışı bantlarının birebir renkleri ve ölçüleri. */
+#mgr{--live:#e3262c}
+#mgr .m-ticker.bk-borsa,#mgr .m-ticker.bk-futbol{border-top-color:var(--orange)}
+#mgr .m-ticker.bk-borsa .m-tk-label{background:linear-gradient(#27a884,#1f8a70)}
+#mgr .m-ticker.bk-futbol .m-tk-label{background:linear-gradient(#e64a3c,#c3271c)}
+#mgr .m-tk-label .bk-l{display:flex;flex-direction:column;gap:3px}
+#mgr .m-tk-label .bk-l small{font:800 13px/1 'DM Sans',sans-serif;letter-spacing:.8px;opacity:.9}
+#mgr .bk-borsa .m-tk-track,#mgr .bk-futbol .m-tk-track{will-change:transform}
+
+/* Borsa bandı */
+#mgr .bk-borsa .m-tk-letter{margin:0 14px 0 22px;width:34px;height:34px;display:inline-grid;place-items:center;border-radius:6px;background:var(--orange);font:900 22px/1 'DM Sans',sans-serif}
+#mgr .bk-borsa .m-tk-letter.bk-ix{background:#1f8a70;font-size:20px}
+#mgr .bk-borsa .m-tk-letter.bk-fx{background:#2f63c4}
+#mgr .bk-borsa .m-tk-item b{font-weight:900;letter-spacing:.5px}
+#mgr .bk-borsa .m-tk-item em{color:inherit}
+#mgr .bk-borsa .m-tk-item em.up{color:#5be08f!important}
+#mgr .bk-borsa .m-tk-item em.down{color:#ff6b6b!important}
+#mgr .bk-borsa .m-tk-item em.flat{color:#c9d3d4!important}
+#mgr .bk-borsa .m-tk-count{gap:12px}
+#mgr .bk-borsa .m-tk-count span{color:#fff}
+#mgr .bk-borsa .m-tk-count em{font-style:normal}
+#mgr .bk-borsa .m-tk-count em.up{color:#5be08f}#mgr .bk-borsa .m-tk-count em.down{color:#ff6b6b}
+
+/* Futbol bandı */
+#mgr .bk-futbol .m-tk-lg{margin:0 18px 0 26px;padding:6px 12px;border-radius:7px;background:var(--l);font:900 21px/1 'DM Sans',sans-serif;letter-spacing:.3px;box-shadow:0 0 0 2px #ffffff33;white-space:nowrap}
+#mgr .bk-futbol .m-tk-item{margin-right:34px}
+#mgr .bk-futbol .m-tk-item .v{font:900 27px/1 'Barlow Condensed','DM Sans',sans-serif;padding:3px 10px;border-radius:6px;background:#ffffff1f;color:var(--gold)}
+#mgr .bk-futbol .m-tk-item em{font-size:19px;padding:3px 8px;color:#c9d6cf}
+#mgr .bk-futbol .m-tk-item em.live{background:var(--live);color:#fff}
+#mgr .bk-futbol .m-tk-item em.live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;margin-right:6px;vertical-align:2px;animation:blink 1s infinite}
+#mgr .bk-futbol .m-tk-item em.ms{color:#9be38a}
+#mgr .bk-futbol .m-tk-item.is-live .v{background:#fff;color:#0b1e16}
+#mgr .bk-futbol .m-tk-count{gap:12px;background:#173b2c}
+#mgr .bk-futbol .m-tk-count span{color:#fff}
+#mgr .bk-futbol .m-tk-count .dot{width:12px;height:12px;border-radius:50%;background:var(--live);box-shadow:0 0 10px var(--live);animation:blink 1.2s infinite}
+
+/* GOL flaşı (Fırsat'ın flaş kutusu, Futbol Akışı renkleri) */
+#mgr .m-flash.k-gol{background:linear-gradient(120deg,#c3271c 0 72%,#ffd23f 72% 73%,#c3271c 73%)}
+
+/* ═══ Ana yayın: Borsa / Futbol Akışı'nın kendi 1920×1080 yayın sayfası ═══ */
+#mgr .bk-stage,#mgr .bk-cut{position:absolute;left:0;top:0;width:1920px;height:1080px;z-index:50;overflow:hidden}
+#mgr .bk-cut{z-index:51}
+#mgr .bk-stage.off{visibility:hidden}
+#mgr .bk-frame{position:absolute;left:0;top:0;width:1920px;height:1080px;border:0;display:block;background:transparent}
+#mgr .bk-frame.bk-wait{visibility:hidden}
+#mgr .bk-stage[hidden],#mgr .bk-cut[hidden],#mgr .bk-pano[hidden],#mgr .bk-wipe[hidden]{display:none!important}
+#mgr.bk-on .m-down,#mgr.bk-on .m-flash{display:none!important}
+
+/* ═══ Geçiş perdesi (reklam arası · maça geçiş · seans) ═══ */
+#mgr .bk-wipe{position:absolute;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;pointer-events:none;
+  background:linear-gradient(110deg,var(--w1) 0 88%,var(--gold) 88% 89.2%,var(--w1) 89.2%);transform:translateX(-102%)}
+#mgr .bk-wipe.go{animation:bkWipe 1.5s cubic-bezier(.7,0,.3,1) both}
+#mgr .bk-wipe b{font:900 110px/1 'Barlow Condensed','DM Sans',sans-serif;letter-spacing:4px;text-shadow:0 6px 0 #0005}
+#mgr .bk-wipe span{font:800 34px/1 'DM Sans',sans-serif;letter-spacing:1px;opacity:.95}
+@keyframes bkWipe{0%{transform:translateX(-102%)}30%,62%{transform:translateX(0)}100%{transform:translateX(102%)}}
+
+/* ═══ Stadyum LED panosu: ana yayının menü şeridi (0,66 · 1560×62) ═══ */
+#mgr .bk-pano{position:absolute;left:0;top:66px;width:1560px;height:62px;z-index:55;display:flex;align-items:stretch;gap:6px;padding:5px 8px;
+  background:#05100e;box-shadow:inset 0 3px 0 #0b1e22,inset 0 -3px 0 #0b1e22;overflow:hidden}
+#mgr .bk-pano:after{content:'';position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle,transparent 0 1.3px,#05100e33 1.6px) 0 0/4px 4px,linear-gradient(#ffffff10,transparent 45%,#0002)}
+#mgr .bp-own{flex:0 0 160px;display:flex;align-items:center;gap:10px;padding:0 10px;border-radius:6px;background:linear-gradient(#173b40,#0b1e22);box-shadow:inset 0 0 0 2px #ed713c;color:#fff;font:900 17px/1 'DM Sans',sans-serif;letter-spacing:1px}
+#mgr .bp-face{width:42px;height:44px;flex:0 0 42px;display:grid;place-items:center;overflow:hidden;border-radius:10px 10px 50% 50%;background:radial-gradient(circle at 35% 30%,#ff9a52,#ed713c 60%,#b94a17);box-shadow:0 0 0 2px #fff}
+#mgr .bp-face svg{width:90%;height:90%;margin-top:4%}
+#mgr .bp-slot{flex:1 1 0;min-width:0;perspective:600px}
+#mgr .bp-card{height:100%;transform-origin:50% 50% -26px}
+#mgr .bp-card.flip{animation:bpFlip .7s cubic-bezier(.3,.9,.4,1) both}
+@keyframes bpFlip{from{transform:rotateX(-90deg);filter:brightness(2)}to{transform:rotateX(0);filter:none}}
+#mgr .bp-b{height:100%;display:flex;align-items:center;gap:12px;padding:0 14px;border-radius:6px;background:linear-gradient(90deg,var(--c) 0 6px,#0b1e22 6px);white-space:nowrap;overflow:hidden}
+#mgr .bp-br{flex:0 0 auto;max-width:48%;overflow:hidden;text-overflow:ellipsis;padding:5px 10px;border-radius:5px;background:var(--c);color:#fff;font:900 21px/1 'DM Sans',sans-serif;letter-spacing:.3px}
+#mgr .bp-of{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;font:800 28px/1 'Barlow Condensed','DM Sans',sans-serif;color:var(--gold);letter-spacing:.5px;text-shadow:0 0 10px #ffd23f99,0 0 2px #ffd23f}
+#mgr .bp-b em{flex:0 0 auto;font:900 14px/1 'DM Sans',sans-serif;font-style:normal;letter-spacing:1px;padding:5px 8px;border-radius:5px;color:#fff;animation:blink 1.2s infinite}
+#mgr .bp-b em.hot{background:#e3262c}#mgr .bp-b em.new{background:#2fa45f}
+#mgr .bp-note{flex:0 0 auto;display:flex;align-items:center;padding:0 8px;color:#9fb3b5;font:800 15px/1 'DM Sans',sans-serif;white-space:nowrap}
+
+/* Reklam arası rozeti (Fırsat ekranında, başlık bandının sağ altında) */
+#mgr .bk-rk{position:absolute;right:28px;top:196px;z-index:46;display:flex;align-items:center;gap:12px;padding:8px 16px;border-radius:999px;background:#e8601c;color:#fff;box-shadow:0 0 0 3px #fff,0 6px 16px #0006;font:900 20px/1 'DM Sans',sans-serif;letter-spacing:1px}
+#mgr .bk-rk span{font-weight:800;font-size:18px;letter-spacing:.3px}
+#mgr .bk-rk i{font-style:normal;display:inline-block;min-width:54px;padding:3px 8px;border-radius:6px;background:#0b1e22;color:var(--gold);text-align:center;font-variant-numeric:tabular-nums}
+
+/* Maç köşesi (LED panosunun sağ ucu): dört büyüklerin sıradaki maçı · canlıysa skor */
+#mgr .bp-mac{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:0 12px;border-radius:6px;background:linear-gradient(#1d3f2f,#0f2a1f);box-shadow:inset 0 0 0 2px #2fa45f;color:#fff;white-space:nowrap;font:800 17px/1 'DM Sans',sans-serif}
+#mgr .bp-mac.is-live{box-shadow:inset 0 0 0 2px #e3262c;background:linear-gradient(#3a1414,#220b0b)}
+#mgr .bp-mac .wh b{color:var(--gold);font:900 22px/1 'Barlow Condensed','DM Sans',sans-serif}
+#mgr .bp-k{display:inline-block;min-width:44px;padding:5px 7px;border-radius:5px;background:linear-gradient(90deg,var(--a) 0 78%,var(--b) 78%);color:var(--i);font:900 16px/1 'DM Sans',sans-serif;text-align:center;letter-spacing:.5px}
+#mgr .bp-mac .v{color:#9fb3b5;font-size:15px}
+#mgr .bp-mac .sc{font:900 26px/1 'Barlow Condensed','DM Sans',sans-serif;color:var(--gold);padding:2px 8px;border-radius:5px;background:#ffffff1a}
+#mgr .bp-mac .cd{color:var(--gold);font-variant-numeric:tabular-nums}
+#mgr .bp-mac .lv{font-style:normal;font-weight:900;padding:4px 8px;border-radius:5px;background:#e3262c}
+#mgr .bp-mac .lv i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;margin-right:6px;vertical-align:1px;animation:blink 1s infinite}
+#mgr .bp-mac small{color:#9fb3b5;font-size:14px}
+#mgr .bp-mac[hidden]{display:none!important}
+
+/* ── Okunaklılık (14.10): LED panosu ve Fırsat ekranındaki alt bant büyük punto; yükseklikler aynı ── */
+#mgr .bp-own{font-size:19px}
+#mgr .bp-br{font-size:25px;padding:6px 11px}
+#mgr .bp-of{font-size:36px;letter-spacing:.3px}
+#mgr .bp-b em{font-size:17px;padding:6px 9px}
+#mgr .bp-mac{font-size:21px;gap:9px}
+#mgr .bp-mac .wh b{font-size:28px}
+#mgr .bp-k{font-size:20px;min-width:52px;padding:6px 8px}
+#mgr .bp-mac .sc{font-size:34px}
+#mgr .bp-mac small{font-size:17px}
+#mgr .m-ticker .m-tk-label{font-size:28px;padding:0 22px}
+#mgr .m-ticker .m-tk-label .bk-l small{font-size:14px}
+#mgr .m-ticker .m-tk-item{gap:12px;margin-right:40px;font-size:31px}
+#mgr .m-ticker .m-tk-count{font-size:30px;padding:0 22px}
+#mgr .bk-futbol .m-tk-item .v{font-size:38px;padding:2px 12px}
+#mgr .bk-futbol .m-tk-item em{font-size:24px;padding:4px 9px}
+#mgr .bk-futbol .m-tk-lg{font-size:25px;padding:7px 13px;margin:0 20px 0 30px}
+#mgr .bk-borsa .m-tk-item .v{font:800 34px/1 'Barlow Condensed','DM Sans',sans-serif}
+#mgr .bk-borsa .m-tk-item em{font-size:26px;padding:3px 10px}
+#mgr .bk-borsa .m-tk-letter{width:42px;height:42px;font-size:27px;margin:0 16px 0 26px}
+/* tek geniş pano: marka çipi ve teklif daha büyük */
+#mgr .bp-b{gap:16px;padding:0 18px}
+#mgr .bp-br{font-size:27px;max-width:40%}
+#mgr .bp-of{font-size:40px}
+#mgr .bp-b em{font-size:20px;padding:7px 11px;animation:bpTag 1.6s ease-in-out infinite}
+@keyframes bpTag{50%{box-shadow:0 0 0 3px #ffffffaa,0 0 18px #ff4d4d}}
+
+/* ═══ Çerçeve (16.10): üstte 144 px LED pano + altta 144 px BORSA/SKOR bandı (Oyun üstü bantla aynı, oyun.js) ═══
+   Ana yayının kendi üst şeridi (takvim + menü, 128 px) ve kendi alt bandı (60 px) gizlenir; kalan 128–1020 arası (892 px)
+   iki bandın arasındaki 792 px'e sığar: ölçek 792 / 892 = 0,8879 → 1705 px genişlik, iki yanda ~108 px koyu şerit. */
+#mgr.bk-cerceve .bk-stage,#mgr.bk-cerceve .bk-cut{background:#05100e radial-gradient(circle,transparent 0 1.6px,#0b1e2280 2px) 0 0/5px 5px}
+#mgr.bk-cerceve .bk-stage .bk-frame,#mgr.bk-cerceve .bk-cut .bk-frame{left:107.6px;top:30.35px;transform:scale(.88789);transform-origin:0 0;clip-path:inset(128px 0 60px 0)}
+#mgr .bk-og{position:absolute;left:0;top:0;width:1920px;height:1080px;border:0;z-index:57;pointer-events:none;background:transparent}
+#mgr .bk-og[hidden]{display:none!important}
+/* çerçeve katmanı gizliyken de ölçülebilir kalsın (display:none'da bant uzunluğu 0 ölçülüp çok hızlı akıyordu) */
+#mgr .bk-og[hidden]{display:block!important;visibility:hidden}
+
+/* ═══ Saat Vitrini (31.10): ana ekran saat.html — üst pano (144) ile alt bant (144) arasındaki 1920×792 alana birebir ═══ */
+#mgr .bk-stage .bk-frame.bk-saat,#mgr.bk-cerceve .bk-stage .bk-frame.bk-saat{left:0;top:144px;width:1920px;height:792px;transform:none;clip-path:none}
+
+/* GOL perdesi (saat vitrini, 31.10): okunabilsin diye uzun — 0,4 sn girer, ekranda durur, 0,4 sn çıkar (toplam --wd) */
+#mgr .bk-wipe.uzun.go{animation:bkWipeUzun var(--wd,4000ms) cubic-bezier(.7,0,.3,1) both}
+@keyframes bkWipeUzun{0%{transform:translateX(-102%)}10%,90%{transform:translateX(0)}100%{transform:translateX(102%)}}
+#mgr .bk-wipe.uzun b{font-size:120px}
+#mgr .bk-wipe.uzun span{font-size:40px;padding:10px 22px;border-radius:12px;background:#0006}

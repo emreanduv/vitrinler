@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "❓ Bilgi Akışı: başlat (canlı kaynaklar)", "type": "shell", "command": "python3 server.py", "options": { "cwd": "${workspaceFolder}" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "❓ Bilgi Akışı: demo (internetsiz, sahte yarışmacılar)", "type": "shell", "command": "python3 server.py --demo", "options": { "cwd": "${workspaceFolder}" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "📺 Yayını tarayıcıda aç", "type": "shell", "command": "open 'http://127.0.0.1:8770/?yayin=1'", "problemMatcher": [] },
+    { "label": "🎛️ Paneli aç", "type": "shell", "command": "open 'http://127.0.0.1:8770/panel.html'", "problemMatcher": [] },
+    { "label": "📱 Uygulamayı aç", "type": "shell", "command": "open 'http://127.0.0.1:8770/'", "problemMatcher": [] },
+    { "label": "🩺 Kaynakları test et + soru bankasını denetle", "type": "shell", "command": "python3 araclar/tani.py", "options": { "cwd": "${workspaceFolder}" }, "problemMatcher": [] },
+    { "label": "🛑 8770 portunu kapat", "type": "shell", "command": "kill $(lsof -t -i:8770) || true", "problemMatcher": [] }
+  ]
+}

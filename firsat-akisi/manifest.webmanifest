@@ -1,0 +1,27 @@
+{
+  "name": "Fırsat Akışı",
+  "short_name": "Fırsat Akışı",
+  "description": "Mağaza ve banka kampanyalarını tarihli, koşullu ve kartına göre takip et.",
+  "lang": "tr",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff8ec",
+  "theme_color": "#126f70",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

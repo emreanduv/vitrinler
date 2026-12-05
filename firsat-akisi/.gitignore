@@ -1,0 +1,7 @@
+__pycache__
+sunucu.log*
+node_modules
+ios
+android
+web
+.DS_Store

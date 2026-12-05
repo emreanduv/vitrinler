@@ -1,0 +1,617 @@
+{
+ "kronoloji": [
+  {
+   "y": -5400,
+   "t": "MÖ 5400",
+   "b": "Eridu",
+   "m": "Güney Mezopotamya'da bilinen en eski yerleşim ve tapınaklardan biri kuruldu"
+  },
+  {
+   "y": -4000,
+   "t": "MÖ 4000",
+   "b": "Uruk Dönemi",
+   "m": "şehirler büyüdü; tapınaklar ekonominin merkezi oldu"
+  },
+  {
+   "y": -3300,
+   "t": "MÖ 3300",
+   "b": "Uruk",
+   "m": "bilinen en eski yazılı tabletler: resim yazısından çivi yazısına"
+  },
+  {
+   "y": -3100,
+   "t": "MÖ 3100",
+   "b": "Kuşim Tableti",
+   "m": "29.086 ölçek arpa: kayıtlara geçen ilk isim olabilir"
+  },
+  {
+   "y": -2900,
+   "t": "MÖ 2900",
+   "b": "Erken Hanedanlar",
+   "m": "Kiş, Uruk, Ur, Lagaş: şehir devletleri çağı başladı"
+  },
+  {
+   "y": -2700,
+   "t": "MÖ 2700",
+   "b": "Gılgamış",
+   "m": "Uruk'ta hüküm sürdüğü düşünülen dönem"
+  },
+  {
+   "y": -2600,
+   "t": "MÖ 2600",
+   "b": "Ur Kraliyet Mezarları",
+   "m": "Kraliçe Puabi'nin altın başlığı ve Ur sancağı"
+  },
+  {
+   "y": -2500,
+   "t": "MÖ 2500",
+   "b": "Şuruppak'ın Öğütleri",
+   "m": "bilinen en eski bilgelik metinlerinden"
+  },
+  {
+   "y": -2450,
+   "t": "MÖ 2450",
+   "b": "Akbaba Steli",
+   "m": "Lagaş ile Umma'nın su ve toprak savaşı taşa kazındı"
+  },
+  {
+   "y": -2350,
+   "t": "MÖ 2350",
+   "b": "Urukagina",
+   "m": "Lagaş'ta 'amargi' kelimesi: 'özgürlük'ün bilinen ilk yazılışı"
+  },
+  {
+   "y": -2334,
+   "t": "MÖ 2334",
+   "b": "Akadlı Sargon",
+   "m": "tarihin ilk imparatorluğu kuruldu"
+  },
+  {
+   "y": -2280,
+   "t": "MÖ 2280",
+   "b": "Enheduanna",
+   "m": "Sargon'un kızı, eserlerini imzalayan bilinen ilk yazar"
+  },
+  {
+   "y": -2254,
+   "t": "MÖ 2254",
+   "b": "Naram-Sin",
+   "m": "Akad'ın en güçlü kralı; kendini 'dört yönün kralı' ilan etti"
+  },
+  {
+   "y": -2150,
+   "t": "MÖ 2150",
+   "b": "Gutiler",
+   "m": "dağlardan inen Gutiler Akad'ın çöküşünü hızlandırdı"
+  },
+  {
+   "y": -2140,
+   "t": "MÖ 2140",
+   "b": "Lagaşlı Gudea",
+   "m": "tapınak ilahileri ve ünlü diyorit heykeller"
+  },
+  {
+   "y": -2112,
+   "t": "MÖ 2112",
+   "b": "Ur-Nammu",
+   "m": "Ur III hanedanı; büyük ziggurat ve bilinen en eski yasalar"
+  },
+  {
+   "y": -2094,
+   "t": "MÖ 2094",
+   "b": "Şulgi",
+   "m": "okulları yaygınlaştırdı; Nippur ile Ur arasında koştu"
+  },
+  {
+   "y": -2030,
+   "t": "MÖ 2030",
+   "b": "Ni 2461",
+   "m": "Şu-Sin'e aşk şarkısı: bilinen en eski aşk şiiri"
+  },
+  {
+   "y": -2004,
+   "t": "MÖ 2004",
+   "b": "Ur'un yıkılışı",
+   "m": "Elamlılar Ur'u yaktı; 'Ur Ağıtı' yazıldı"
+  },
+  {
+   "y": -1800,
+   "t": "MÖ 1800",
+   "b": "Nippur okulları",
+   "m": "bugün okuduğumuz Sümer edebiyatının çoğu bu dönemde kopyalandı"
+  },
+  {
+   "y": -1792,
+   "t": "MÖ 1792",
+   "b": "Hammurabi",
+   "m": "Babil tahtına çıktı"
+  },
+  {
+   "y": -1754,
+   "t": "MÖ 1754",
+   "b": "Hammurabi Yasaları",
+   "m": "282 madde bazalt bir stele yazıldı"
+  },
+  {
+   "y": -1750,
+   "t": "MÖ 1750",
+   "b": "Ea-nasir",
+   "m": "Ur'lu bakır tüccarına tarihin ilk müşteri şikâyeti"
+  },
+  {
+   "y": -1640,
+   "t": "MÖ 1640",
+   "b": "Atrahasis",
+   "m": "insanın yaratılışı ve tufan destanının en eksiksiz kopyası"
+  },
+  {
+   "y": -1595,
+   "t": "MÖ 1595",
+   "b": "Hititler",
+   "m": "Anadolu'dan gelen I. Murşili Babil'i aldı"
+  },
+  {
+   "y": -1200,
+   "t": "MÖ 1200",
+   "b": "Sin-leqi-unninni",
+   "m": "Gılgamış Destanı'nın 12 tabletlik standart sürümü"
+  },
+  {
+   "y": -1100,
+   "t": "MÖ 1100",
+   "b": "Enuma Eliş",
+   "m": "Marduk'u yücelten Babil yaratılış destanı derlendi"
+  },
+  {
+   "y": -668,
+   "t": "MÖ 668",
+   "b": "Asurbanipal",
+   "m": "Ninova'da büyük tablet kütüphanesini topladı"
+  },
+  {
+   "y": -612,
+   "t": "MÖ 612",
+   "b": "Ninova düştü",
+   "m": "yanan kütüphane tabletleri pişirip korudu"
+  },
+  {
+   "y": -539,
+   "t": "MÖ 539",
+   "b": "Pers Kiros",
+   "m": "Babil'i aldı; Mezopotamya'da bağımsız krallıklar çağı bitti"
+  },
+  {
+   "y": 75,
+   "t": "MS 75",
+   "b": "Son tablet",
+   "m": "bilinen en son çivi yazılı tablet: bir gökbilim kaydı"
+  },
+  {
+   "y": 1849,
+   "t": "1849",
+   "b": "Layard",
+   "m": "Ninova'da Asurbanipal Kütüphanesi'nin tabletleri bulundu"
+  },
+  {
+   "y": 1857,
+   "t": "1857",
+   "b": "Çivi yazısı çözüldü",
+   "m": "dört bilgin aynı metni ayrı ayrı çevirdi; sonuçlar örtüştü"
+  },
+  {
+   "y": 1872,
+   "t": "1872",
+   "b": "George Smith",
+   "m": "British Museum'da tufan tabletini okudu"
+  },
+  {
+   "y": 1889,
+   "t": "1889",
+   "b": "Nippur kazıları",
+   "m": "on binlerce tablet; bir kısmı İstanbul'a, bir kısmı Philadelphia'ya"
+  },
+  {
+   "y": 1922,
+   "t": "1922",
+   "b": "Leonard Woolley",
+   "m": "Ur kazıları başladı; kraliyet mezarları gün ışığına çıktı"
+  },
+  {
+   "y": 1951,
+   "t": "1951",
+   "b": "Kramer İstanbul'da",
+   "m": "en eski aşk şiirini İstanbul Arkeoloji Müzeleri'nde buldu"
+  },
+  {
+   "y": 1952,
+   "t": "1952",
+   "b": "Ur-Nammu",
+   "m": "en eski yasa metni İstanbul'daki Ni 3191 tabletinde tanındı"
+  },
+  {
+   "y": 1997,
+   "t": "1997",
+   "b": "ETCSL",
+   "m": "Oxford, 400'ü aşkın Sümer edebi eserini çevrimiçi yayımlamaya başladı"
+  },
+  {
+   "y": 2021,
+   "t": "2021",
+   "b": "Gılgamış Rüya Tableti",
+   "m": "yurt dışına kaçırılan tablet Irak'a iade edildi"
+  }
+ ],
+ "ilkler": [
+  "✍️ İlk yazar: Enheduanna, MÖ 23. yüzyıl",
+  "⚖️ Bilinen en eski yasa: Ur-Nammu · İstanbul Arkeoloji Müzeleri, Ni 3191",
+  "💌 Bilinen en eski aşk şiiri: Ni 2461 · İstanbul Arkeoloji Müzeleri",
+  "🍺 Bilinen en eski bira tarifi: Ninkasi İlahisi",
+  "🕊️ 'Özgürlük' kelimesinin bilinen ilk yazılışı: amargi, yani 'anaya dönüş'",
+  "🔢 Dakikanın 60 saniye olması Mezopotamya'nın 60'lık sayı sisteminden gelir",
+  "🌙 Dumuzi'nin sonraki adı Tammuz: 'Temmuz' ayının adı ondan gelir",
+  "🇹🇷 İstanbul Arkeoloji Müzeleri'nin tablet arşivinde Nippur'dan gelen on binlerce tablet var",
+  "👩‍🏫 Muazzez İlmiye Çığ, İstanbul'daki tablet arşivinde Kramer ile birlikte Sümer metinleri üzerinde çalıştı",
+  "📦 Tarihin ilk müşteri şikâyeti: Nanni'den Ea-nasir'e, kalitesiz bakır yüzünden",
+  "🏃 İlk 'ultra maraton' kaydı: Kral Şulgi, Nippur'dan Ur'a gidip aynı gün döndü",
+  "🎓 Sümer okullarının adı edubba: 'tablet evi'",
+  "🔥 Ninova yandığında kil tabletler pişti; yangın kütüphaneyi korudu",
+  "🌊 Tufan öyküsünün bilinen en eski yazılı biçimi Sümerce: kahramanın adı Ziusudra"
+ ],
+ "sehirler": [
+  {
+   "ad": "Eridu",
+   "lat": 30.82,
+   "lon": 45.99,
+   "tanri": "Enki",
+   "not": "Sümerlere göre krallığın ilk indiği şehir",
+   "yon": "sol"
+  },
+  {
+   "ad": "Ur",
+   "lat": 30.96,
+   "lon": 46.1,
+   "tanri": "Nanna",
+   "not": "Büyük ziggurat, kraliyet mezarları"
+  },
+  {
+   "ad": "Uruk",
+   "lat": 31.32,
+   "lon": 45.64,
+   "tanri": "An ve İnanna",
+   "not": "Yazının doğduğu şehir; Gılgamış'ın yurdu",
+   "yon": "sol"
+  },
+  {
+   "ad": "Larsa",
+   "lat": 31.29,
+   "lon": 45.85,
+   "tanri": "Utu",
+   "not": "Güneş tapınağı E-babbar"
+  },
+  {
+   "ad": "Lagaş",
+   "lat": 31.41,
+   "lon": 46.4,
+   "tanri": "Ningirsu",
+   "not": "Akbaba Steli, Urukagina, Gudea"
+  },
+  {
+   "ad": "Umma",
+   "lat": 31.66,
+   "lon": 45.88,
+   "tanri": "Şara",
+   "not": "Lagaş'ın sınır komşusu ve rakibi"
+  },
+  {
+   "ad": "Adab",
+   "lat": 31.94,
+   "lon": 45.69,
+   "tanri": "Ninhursag",
+   "not": "Ana tanrıçanın şehirlerinden"
+  },
+  {
+   "ad": "Şuruppak",
+   "lat": 31.78,
+   "lon": 45.51,
+   "tanri": "Sud",
+   "not": "Tufan kahramanı Ziusudra'nın şehri",
+   "yon": "sol"
+  },
+  {
+   "ad": "Nippur",
+   "lat": 32.13,
+   "lon": 45.23,
+   "tanri": "Enlil",
+   "not": "Dini merkez; tabletlerin çoğu buradan"
+  },
+  {
+   "ad": "Kiş",
+   "lat": 32.54,
+   "lon": 44.6,
+   "tanri": "Zababa",
+   "not": "Tufandan sonra krallığın indiği şehir"
+  },
+  {
+   "ad": "Babil",
+   "lat": 32.54,
+   "lon": 44.42,
+   "tanri": "Marduk",
+   "not": "Hammurabi'nin başkenti",
+   "yon": "sol"
+  },
+  {
+   "ad": "Sippar",
+   "lat": 33.06,
+   "lon": 44.25,
+   "tanri": "Utu (Şamaş)",
+   "not": "Güneş şehri; Atrahasis tableti",
+   "yon": "sol"
+  }
+ ],
+ "nehirler": {
+  "Fırat": [
+   [
+    33.45,
+    43.95
+   ],
+   [
+    33.06,
+    44.2
+   ],
+   [
+    32.75,
+    44.38
+   ],
+   [
+    32.54,
+    44.5
+   ],
+   [
+    32.3,
+    44.85
+   ],
+   [
+    32.13,
+    45.15
+   ],
+   [
+    31.8,
+    45.45
+   ],
+   [
+    31.5,
+    45.6
+   ],
+   [
+    31.25,
+    45.75
+   ],
+   [
+    31.05,
+    45.98
+   ],
+   [
+    30.9,
+    46.2
+   ],
+   [
+    30.82,
+    46.6
+   ]
+  ],
+  "Dicle": [
+   [
+    33.45,
+    44.32
+   ],
+   [
+    33.1,
+    44.55
+   ],
+   [
+    32.75,
+    45.05
+   ],
+   [
+    32.5,
+    45.8
+   ],
+   [
+    32.15,
+    46.5
+   ],
+   [
+    31.84,
+    47.0
+   ],
+   [
+    31.35,
+    47.25
+   ],
+   [
+    31.0,
+    47.25
+   ],
+   [
+    30.9,
+    47.1
+   ]
+  ],
+  "Körfez": [
+   [
+    30.82,
+    46.55
+   ],
+   [
+    30.95,
+    46.9
+   ],
+   [
+    30.95,
+    47.4
+   ],
+   [
+    30.75,
+    47.9
+   ]
+  ]
+ },
+ "kral_listesi": {
+  "tufan_oncesi": [
+   {
+    "sehir": "Eridu",
+    "kral": "Alulim",
+    "yil": 28800
+   },
+   {
+    "sehir": "Eridu",
+    "kral": "Alalgar",
+    "yil": 36000
+   },
+   {
+    "sehir": "Bad-tibira",
+    "kral": "En-men-lu-ana",
+    "yil": 43200
+   },
+   {
+    "sehir": "Bad-tibira",
+    "kral": "En-mel-gal-ana",
+    "yil": 28800
+   },
+   {
+    "sehir": "Bad-tibira",
+    "kral": "Çoban Dumuzi",
+    "yil": 36000
+   },
+   {
+    "sehir": "Larak",
+    "kral": "En-sipad-zid-ana",
+    "yil": 28800
+   },
+   {
+    "sehir": "Sippar",
+    "kral": "En-men-dur-ana",
+    "yil": 21000
+   },
+   {
+    "sehir": "Şuruppak",
+    "kral": "Ubar-Tutu",
+    "yil": 18600
+   }
+  ],
+  "tufan_sonrasi": [
+   {
+    "sehir": "Kiş",
+    "kral": "Göğe çıkan çoban Etana",
+    "yil": 1500
+   },
+   {
+    "sehir": "Kiş",
+    "kral": "Enmebaragesi",
+    "yil": 900
+   },
+   {
+    "sehir": "Uruk",
+    "kral": "Enmerkar",
+    "yil": 420
+   },
+   {
+    "sehir": "Uruk",
+    "kral": "Çoban Lugalbanda",
+    "yil": 1200
+   },
+   {
+    "sehir": "Uruk",
+    "kral": "Balıkçı Dumuzi",
+    "yil": 100
+   },
+   {
+    "sehir": "Uruk",
+    "kral": "Gılgamış",
+    "yil": 126
+   },
+   {
+    "sehir": "Kiş",
+    "kral": "Meyhaneci Kubaba",
+    "yil": 100
+   }
+  ],
+  "not": "Weld-Blundell Prizması (WB 444) sürümüne göre. Tufan öncesi: 5 şehir, 8 kral, 241.200 yıl."
+ },
+ "isaretler": [
+  {
+   "c": "𒀭",
+   "o": "an / diĝir",
+   "m": "gök · tanrı",
+   "n": "Tanrı adlarının önüne konan 'tanrı' belirteci; bir yıldız resminden türedi."
+  },
+  {
+   "c": "𒆠",
+   "o": "ki",
+   "m": "yer · toprak · yer adı",
+   "n": "Şehir adlarının sonuna eklenir: Uri-ki = Ur ülkesi."
+  },
+  {
+   "c": "𒈗",
+   "o": "lugal",
+   "m": "kral (sözcük sözcük: 'büyük adam')",
+   "n": "'Adam' (lu) ile 'büyük' (gal) işaretlerinin birleşimi."
+  },
+  {
+   "c": "𒂗",
+   "o": "en",
+   "m": "efendi · yüksek rahip",
+   "n": "Enlil, Enki, Enheduanna adlarının başında."
+  },
+  {
+   "c": "𒀀",
+   "o": "a",
+   "m": "su",
+   "n": "Akan suyun resminden türedi; ses değeri 'a'."
+  },
+  {
+   "c": "𒆳",
+   "o": "kur",
+   "m": "dağ · yabancı ülke · yeraltı",
+   "n": "Üç tepe resmi; Mezopotamya ovasından bakınca dağlar 'yabancı' idi."
+  },
+  {
+   "c": "𒌓",
+   "o": "ud / utu",
+   "m": "gün · güneş",
+   "n": "Ufukta doğan güneşin resmi; güneş tanrısı Utu'nun adı."
+  },
+  {
+   "c": "𒁹",
+   "o": "diš",
+   "m": "bir (1)",
+   "n": "Tek bir çivi: sayıların en temeli."
+  },
+  {
+   "c": "𒌋",
+   "o": "u",
+   "m": "on (10)",
+   "n": "Köşeli bir çivi; 60'lık sayı sisteminin onlukları."
+  },
+  {
+   "c": "𒂍",
+   "o": "e₂",
+   "m": "ev · tapınak",
+   "n": "E-anna (Gök Evi), E-kur (Dağ Evi): tapınak adlarının başında."
+  }
+ ],
+ "aylar": [
+  "Nisannu",
+  "Ayyaru",
+  "Simanu",
+  "Du'uzu",
+  "Abu",
+  "Ululu",
+  "Tašritu",
+  "Arahsamnu",
+  "Kislimu",
+  "Tebetu",
+  "Šabatu",
+  "Addaru"
+ ]
+}

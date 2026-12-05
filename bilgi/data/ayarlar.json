@@ -1,0 +1,10 @@
+{
+ "_not": "Canlı yayın etkileşimi. İzleyiciler sohbete A, B, C ya da D yazarak (başına ! koysalar da olur) soruya cevap verir, doğru bilen lig tablosunda puan toplar. Oylamada !1 !2 !3. YouTube sohbetini bağlamak için: Google Cloud Console'da 'YouTube Data API v3' için API anahtarı al, apiKey'e yaz; canlı yayın açılınca video kimliğini (youtube.com/watch?v=BURASI) videoId'ye yaz ve sunucuyu yeniden başlat. Bağlanmazsa yayın etkilenmez; cevapları ve oyları panelden (http://127.0.0.1:8770/panel.html) elle de girebilirsin. yayinGecikmesi: YouTube yayını izleyiciye birkaç saniye geç ulaşır; süre dolduktan sonra bu kadar saniye daha cevap kabul edilir.",
+ "youtube": {"apiKey": "", "videoId": "", "yoklamaSaniye": 10},
+ "yayinGecikmesi": 8,
+ "puan": {"kolay": 10, "orta": 20, "zor": 30, "ilkDogruBonus": 5, "seriBonus": 2},
+ "isim": {
+  "enUzun": 18,
+  "yasakli": ["amk", "aq", "sik", "siktir", "amına", "orospu", "piç", "pic", "yarrak", "yarak", "göt", "got", "oç", "ibne", "pezevenk", "kahpe", "yavşak", "yavsak", "şerefsiz", "serefsiz", "gerizekalı", "salak", "aptal", "mal", "dangalak", "puşt", "pust", "kaltak", "fuck", "shit", "bitch"]
+ }
+}

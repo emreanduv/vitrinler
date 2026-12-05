@@ -1,0 +1,696 @@
+{
+ "_not": "ESPN takım adını Türkçe ada, kısa koda ve forma renklerine çevirir. Anahtar: adın küçük harf, Türkçe karaktersiz hali içinde geçen parça. 'haber' = haber başlıklarında takımı tanımak için ek adlar. Listede olmayan takım ESPN'in adı ve rengiyle görünür.",
+ "kulupler": {
+  "fenerbahce": [
+   "Fenerbahçe",
+   "FB",
+   "#0a1f6e",
+   "#ffd200",
+   [
+    "F.Bahçe",
+    "Fener",
+    "Sarı-lacivertli",
+    "Sarı-Lacivertliler",
+    "Kanarya"
+   ]
+  ],
+  "galatasaray": [
+   "Galatasaray",
+   "GS",
+   "#a6192e",
+   "#fdb912",
+   [
+    "G.Saray",
+    "Cimbom",
+    "Sarı-kırmızılı",
+    "Sarı-Kırmızılılar"
+   ]
+  ],
+  "besiktas": [
+   "Beşiktaş",
+   "BJK",
+   "#111111",
+   "#ffffff",
+   [
+    "Kara Kartal",
+    "Siyah-beyazlı",
+    "Siyah-Beyazlılar"
+   ]
+  ],
+  "trabzonspor": [
+   "Trabzonspor",
+   "TS",
+   "#7b1e3a",
+   "#6cb4e4",
+   [
+    "Bordo-mavili",
+    "Bordo-Mavililer"
+   ]
+  ],
+  "basaksehir": [
+   "Başakşehir",
+   "İBFK",
+   "#f26a21",
+   "#1b2a4a",
+   [
+    "Başakşehir"
+   ]
+  ],
+  "kasimpasa": [
+   "Kasımpaşa",
+   "KSP",
+   "#1c3f94",
+   "#ffffff",
+   []
+  ],
+  "goztepe": [
+   "Göztepe",
+   "GÖZ",
+   "#ffcc00",
+   "#d71920",
+   []
+  ],
+  "samsunspor": [
+   "Samsunspor",
+   "SAM",
+   "#e30613",
+   "#ffffff",
+   []
+  ],
+  "eyupspor": [
+   "Eyüpspor",
+   "EYP",
+   "#6a2c91",
+   "#ffd200",
+   []
+  ],
+  "kocaelispor": [
+   "Kocaelispor",
+   "KOC",
+   "#00843d",
+   "#111111",
+   []
+  ],
+  "genclerbirligi": [
+   "Gençlerbirliği",
+   "GB",
+   "#e30613",
+   "#111111",
+   []
+  ],
+  "antalyaspor": [
+   "Antalyaspor",
+   "ANT",
+   "#e30613",
+   "#ffffff",
+   []
+  ],
+  "alanyaspor": [
+   "Alanyaspor",
+   "ALN",
+   "#f58220",
+   "#00843d",
+   []
+  ],
+  "konyaspor": [
+   "Konyaspor",
+   "KON",
+   "#00843d",
+   "#ffffff",
+   []
+  ],
+  "kayserispor": [
+   "Kayserispor",
+   "KAY",
+   "#ffd200",
+   "#e30613",
+   []
+  ],
+  "rizespor": [
+   "Çaykur Rizespor",
+   "RİZ",
+   "#00843d",
+   "#0057a8",
+   [
+    "Rizespor"
+   ]
+  ],
+  "gaziantep": [
+   "Gaziantep FK",
+   "GFK",
+   "#e30613",
+   "#111111",
+   [
+    "Gaziantep"
+   ]
+  ],
+  "karagumruk": [
+   "Fatih Karagümrük",
+   "FKG",
+   "#e30613",
+   "#111111",
+   [
+    "Karagümrük"
+   ]
+  ],
+  "amed": [
+   "Amed SK",
+   "AMD",
+   "#00843d",
+   "#e30613",
+   [
+    "Amedspor",
+    "Amed"
+   ]
+  ],
+  "corum": [
+   "Çorum FK",
+   "ÇOR",
+   "#e30613",
+   "#111111",
+   [
+    "Çorum"
+   ]
+  ],
+  "sivasspor": [
+   "Sivasspor",
+   "SVS",
+   "#e30613",
+   "#ffffff",
+   []
+  ],
+  "hatayspor": [
+   "Hatayspor",
+   "HTY",
+   "#8b0000",
+   "#ffffff",
+   []
+  ],
+  "adana demirspor": [
+   "Adana Demirspor",
+   "ADS",
+   "#0057a8",
+   "#5ec1f0",
+   []
+  ],
+  "bodrum": [
+   "Bodrum FK",
+   "BOD",
+   "#00843d",
+   "#ffffff",
+   [
+    "Bodrumspor"
+   ]
+  ],
+  "ankaragucu": [
+   "Ankaragücü",
+   "ANK",
+   "#002f6c",
+   "#ffd200",
+   []
+  ],
+  "bursaspor": [
+   "Bursaspor",
+   "BUR",
+   "#00843d",
+   "#ffffff",
+   []
+  ],
+  "sakaryaspor": [
+   "Sakaryaspor",
+   "SAK",
+   "#00843d",
+   "#111111",
+   []
+  ],
+  "pendikspor": [
+   "Pendikspor",
+   "PEN",
+   "#e30613",
+   "#ffffff",
+   []
+  ],
+  "bandirmaspor": [
+   "Bandırmaspor",
+   "BAN",
+   "#e30613",
+   "#ffffff",
+   []
+  ],
+  "boluspor": [
+   "Boluspor",
+   "BOL",
+   "#e30613",
+   "#ffffff",
+   []
+  ],
+  "manisa": [
+   "Manisa FK",
+   "MAN",
+   "#111111",
+   "#ffffff",
+   []
+  ],
+  "igdir": [
+   "Iğdır FK",
+   "IĞD",
+   "#0057a8",
+   "#ffffff",
+   []
+  ],
+  "keciorengucu": [
+   "Keçiörengücü",
+   "KEÇ",
+   "#6a2c91",
+   "#ffffff",
+   []
+  ],
+  "istanbulspor": [
+   "İstanbulspor",
+   "İST",
+   "#ffd200",
+   "#111111",
+   []
+  ],
+  "erokspor": [
+   "Esenler Erokspor",
+   "ERO",
+   "#e30613",
+   "#111111",
+   [
+    "Erokspor"
+   ]
+  ],
+  "sariyer": [
+   "Sarıyer",
+   "SAR",
+   "#0057a8",
+   "#111111",
+   []
+  ],
+  "vanspor": [
+   "Vanspor",
+   "VAN",
+   "#e30613",
+   "#00843d",
+   []
+  ],
+  "serikspor": [
+   "Serikspor",
+   "SER",
+   "#e30613",
+   "#ffffff",
+   []
+  ],
+  "umraniyespor": [
+   "Ümraniyespor",
+   "ÜMR",
+   "#e30613",
+   "#ffffff",
+   []
+  ],
+  "eskisehirspor": [
+   "Eskişehirspor",
+   "ESK",
+   "#e30613",
+   "#111111",
+   []
+  ],
+  "altay": [
+   "Altay",
+   "ALT",
+   "#111111",
+   "#ffffff",
+   []
+  ],
+  "adanaspor": [
+   "Adanaspor",
+   "ADN",
+   "#f58220",
+   "#ffffff",
+   []
+  ],
+  "giresunspor": [
+   "Giresunspor",
+   "GİR",
+   "#00843d",
+   "#ffffff",
+   []
+  ],
+  "tuzlaspor": [
+   "Tuzlaspor",
+   "TUZ",
+   "#0057a8",
+   "#ffffff",
+   []
+  ],
+  "erzurum": [
+   "Erzurumspor",
+   "ERZ",
+   "#0057a8",
+   "#ffffff",
+   []
+  ]
+ },
+ "ulkeler": {
+  "turkey": [
+   "Türkiye",
+   "TÜR",
+   "#e30a17",
+   "#ffffff",
+   [
+    "A Milli Takım",
+    "Ay-yıldızlı",
+    "Ay-Yıldızlılar",
+    "Milliler",
+    "Milli Takım"
+   ]
+  ],
+  "turkiye": [
+   "Türkiye",
+   "TÜR",
+   "#e30a17",
+   "#ffffff",
+   [
+    "A Milli Takım",
+    "Ay-yıldızlı",
+    "Milliler",
+    "Milli Takım"
+   ]
+  ],
+  "italy": [
+   "İtalya",
+   "İTA"
+  ],
+  "spain": [
+   "İspanya",
+   "İSP"
+  ],
+  "germany": [
+   "Almanya",
+   "ALM"
+  ],
+  "france": [
+   "Fransa",
+   "FRA"
+  ],
+  "england": [
+   "İngiltere",
+   "İNG"
+  ],
+  "portugal": [
+   "Portekiz",
+   "POR"
+  ],
+  "netherlands": [
+   "Hollanda",
+   "HOL"
+  ],
+  "belgium": [
+   "Belçika",
+   "BEL"
+  ],
+  "croatia": [
+   "Hırvatistan",
+   "HIR"
+  ],
+  "serbia": [
+   "Sırbistan",
+   "SIR"
+  ],
+  "switzerland": [
+   "İsviçre",
+   "İSV"
+  ],
+  "austria": [
+   "Avusturya",
+   "AVU"
+  ],
+  "denmark": [
+   "Danimarka",
+   "DAN"
+  ],
+  "sweden": [
+   "İsveç",
+   "İSV"
+  ],
+  "norway": [
+   "Norveç",
+   "NOR"
+  ],
+  "poland": [
+   "Polonya",
+   "POL"
+  ],
+  "czechia": [
+   "Çekya",
+   "ÇEK"
+  ],
+  "czech republic": [
+   "Çekya",
+   "ÇEK"
+  ],
+  "hungary": [
+   "Macaristan",
+   "MAC"
+  ],
+  "romania": [
+   "Romanya",
+   "ROM"
+  ],
+  "greece": [
+   "Yunanistan",
+   "YUN"
+  ],
+  "ukraine": [
+   "Ukrayna",
+   "UKR"
+  ],
+  "scotland": [
+   "İskoçya",
+   "İSK"
+  ],
+  "wales": [
+   "Galler",
+   "GAL"
+  ],
+  "republic of ireland": [
+   "İrlanda",
+   "İRL"
+  ],
+  "northern ireland": [
+   "Kuzey İrlanda",
+   "KİR"
+  ],
+  "slovakia": [
+   "Slovakya",
+   "SVK"
+  ],
+  "slovenia": [
+   "Slovenya",
+   "SLO"
+  ],
+  "bosnia": [
+   "Bosna-Hersek",
+   "BOS"
+  ],
+  "albania": [
+   "Arnavutluk",
+   "ARN"
+  ],
+  "georgia": [
+   "Gürcistan",
+   "GÜR"
+  ],
+  "iceland": [
+   "İzlanda",
+   "İZL"
+  ],
+  "finland": [
+   "Finlandiya",
+   "FİN"
+  ],
+  "bulgaria": [
+   "Bulgaristan",
+   "BUL"
+  ],
+  "israel": [
+   "İsrail",
+   "İSR"
+  ],
+  "montenegro": [
+   "Karadağ",
+   "KRD"
+  ],
+  "north macedonia": [
+   "Kuzey Makedonya",
+   "MKD"
+  ],
+  "kosovo": [
+   "Kosova",
+   "KOS"
+  ],
+  "azerbaijan": [
+   "Azerbaycan",
+   "AZE"
+  ],
+  "kazakhstan": [
+   "Kazakistan",
+   "KAZ"
+  ],
+  "armenia": [
+   "Ermenistan",
+   "ERM"
+  ],
+  "belarus": [
+   "Belarus",
+   "BLR"
+  ],
+  "lithuania": [
+   "Litvanya",
+   "LİT"
+  ],
+  "latvia": [
+   "Letonya",
+   "LET"
+  ],
+  "estonia": [
+   "Estonya",
+   "EST"
+  ],
+  "luxembourg": [
+   "Lüksemburg",
+   "LÜK"
+  ],
+  "cyprus": [
+   "Kıbrıs Rum Kesimi",
+   "GKRY"
+  ],
+  "moldova": [
+   "Moldova",
+   "MOL"
+  ],
+  "faroe islands": [
+   "Faroe Adaları",
+   "FAR"
+  ],
+  "malta": [
+   "Malta",
+   "MLT"
+  ],
+  "andorra": [
+   "Andorra",
+   "AND"
+  ],
+  "gibraltar": [
+   "Cebelitarık",
+   "CEB"
+  ],
+  "liechtenstein": [
+   "Lihtenştayn",
+   "LİH"
+  ],
+  "san marino": [
+   "San Marino",
+   "SMR"
+  ],
+  "argentina": [
+   "Arjantin",
+   "ARJ"
+  ],
+  "brazil": [
+   "Brezilya",
+   "BRE"
+  ],
+  "uruguay": [
+   "Uruguay",
+   "URU"
+  ],
+  "colombia": [
+   "Kolombiya",
+   "KOL"
+  ],
+  "united states": [
+   "ABD",
+   "ABD"
+  ],
+  "mexico": [
+   "Meksika",
+   "MEK"
+  ],
+  "japan": [
+   "Japonya",
+   "JAP"
+  ],
+  "morocco": [
+   "Fas",
+   "FAS"
+  ]
+ },
+ "dunya": {
+  "bayern munich": [
+   "Bayern Münih",
+   "BAY"
+  ],
+  "inter milan": [
+   "Inter",
+   "INT"
+  ],
+  "internazionale": [
+   "Inter",
+   "INT"
+  ],
+  "ac milan": [
+   "Milan",
+   "MİL"
+  ],
+  "paris saint-germain": [
+   "PSG",
+   "PSG"
+  ],
+  "manchester city": [
+   "Manchester City",
+   "MCI"
+  ],
+  "manchester united": [
+   "Manchester United",
+   "MUN"
+  ],
+  "tottenham hotspur": [
+   "Tottenham",
+   "TOT"
+  ],
+  "atletico madrid": [
+   "Atletico Madrid",
+   "ATM"
+  ],
+  "borussia dortmund": [
+   "Dortmund",
+   "BVB"
+  ],
+  "bayer leverkusen": [
+   "Leverkusen",
+   "LEV"
+  ],
+  "sporting cp": [
+   "Sporting",
+   "SCP"
+  ],
+  "fc porto": [
+   "Porto",
+   "POR"
+  ],
+  "benfica": [
+   "Benfica",
+   "BEN"
+  ]
+ },
+ "anlatim": [
+  "Fenerbahçe",
+  "Beşiktaş",
+  "Galatasaray",
+  "Trabzonspor",
+  "Türkiye"
+ ],
+ "_not_anlatim": "anlatim: öncelik sırası. Bu takımların maçları (Avrupa ve milli maçlar dahil) yayında her zaman önce gelir; sıra da bu listedeki sıradır."
+}

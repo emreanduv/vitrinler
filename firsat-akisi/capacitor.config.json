@@ -1,0 +1,12 @@
+{
+  "appId": "com.anduv.firsatakisi",
+  "appName": "Fırsat Akışı",
+  "webDir": "web",
+  "backgroundColor": "#fbf7ef",
+  "ios": { "contentInset": "never", "backgroundColor": "#fbf7ef" },
+  "android": { "backgroundColor": "#fbf7ef" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 900, "launchAutoHide": true, "backgroundColor": "#fbf7ef", "showSpinner": false },
+    "StatusBar": { "style": "LIGHT", "backgroundColor": "#fbf7ef", "overlaysWebView": false }
+  }
+}

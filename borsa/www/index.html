@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>/* 16.10: yayın (?yayin=1) çerçeveli açılır: üstte büyük LED pano, altta büyük bant (cerceve.html). Çerçevesiz: &cerceve=0 · birleşik yayının içinde (iframe) hiç yönlenmez */
+(function(){ try { var q = new URLSearchParams(location.search); if(q.get('yayin') === '1' && q.get('cerceve') !== '0' && !q.get('katman') && window.top === window) location.replace('/cerceve.html' + location.search); } catch(e){} })();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123036">
+<meta name="description" content="Borsa İstanbul hisseleri, uzman analizleri ve piyasa haberleri — menajerlik oyunu tadında.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Borsa Vitrini | BIST Haber Merkezi</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800;9..40,900&family=Pacifico&display=swap">
+<link rel="stylesheet" href="app.css?v=1">
+<link rel="stylesheet" href="yayin.css?v=6">
+<link rel="stylesheet" href="katman.css?v=2">
+</head>
+<body>
+<div class="app">
+  <header class="band">
+    <div class="crest" id="crest"></div>
+    <div class="brand"><h1>Borsa <em>Vitrini</em></h1><small id="subline">BIST Haber Merkezi</small></div>
+    <span class="demo" id="demo" hidden>DEMO VERİ</span>
+    <div class="band-right"><span class="sess" id="sess">BAĞLANIYOR</span><time id="clock">--:--</time></div>
+    <nav class="tabs" id="tabs" role="tablist">
+      <button class="on" data-tab="piyasa" role="tab">📈 Piyasa</button>
+      <button data-tab="analiz" role="tab">🎓 Analizler</button>
+      <button data-tab="lig" role="tab">🏆 Lig</button>
+      <button data-tab="takip" role="tab">⭐ Takip</button>
+      <a class="tab-yayin" href="?yayin=1" title="1920×1080 yayın görünümü (OBS)">📺 Yayın</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pane on" id="p-piyasa">
+      <div class="tiles" id="tiles"></div>
+      <div class="bar">
+        <input id="q" type="search" placeholder="Hisse ara: kod veya şirket…" aria-label="Hisse ara" autocomplete="off">
+        <span class="scope seg" hidden><button class="on" data-sc="tum">🌍 Tüm BIST <small></small></button><button data-sc="x100">BIST 100 <small></small></button></span>
+        <span class="breadth" id="breadth"></span>
+      </div>
+      <div class="list" id="list"></div>
+    </section>
+
+    <section class="pane" id="p-analiz">
+      <div class="chips" id="kinds"></div>
+      <div class="news" id="news"></div>
+      <details class="health"><summary>Kaynak durumu</summary><div id="health"></div></details>
+    </section>
+
+    <section class="pane" id="p-lig">
+      <div class="scope seg" hidden style="margin-bottom:8px"><button class="on" data-sc="tum">🌍 Tüm BIST <small></small></button><button data-sc="x100">BIST 100 <small></small></button></div>
+      <div class="seg" id="seg">
+        <button class="on" data-l="up">⬆ Yükselenler</button><button data-l="down">⬇ Düşenler</button><button data-l="vol">⚽ Hacim</button><button data-l="sec">🏟️ Sektör</button>
+      </div>
+      <div class="league" id="league"></div>
+    </section>
+
+    <section class="pane" id="p-takip">
+      <p class="hint" id="watchHint">Hisse listesinde ☆ işaretine dokun; takip ettiklerin burada toplanır.</p>
+      <div class="list" id="watch"></div>
+    </section>
+
+    <p class="legal"><strong>Bir Mr. Anduv! yapımıdır.</strong> Borsa Vitrini bağımsız bir bilgi ekranıdır. Burada yer alan bilgi, yorum ve analizler yatırım danışmanlığı kapsamında değildir; <b>yatırım tavsiyesi değildir</b>. Fiyatlar <span id="delay">~15 dk</span> gecikmeli olabilir. Analizler ve haberler ilgili yayıncılara aittir; tamamı kaynağın kendi sitesindedir. <a href="gizlilik.html">Gizlilik</a></p>
+  </main>
+
+  <div class="ticker"><b class="tk-label">BORSA SKORLARI</b><div class="tk-win"><div class="tk-track" id="track"></div></div></div>
+</div>
+
+<dialog class="sheet" id="sheet">
+  <form method="dialog"><button class="x" aria-label="Kapat">×</button></form>
+  <div id="sheetBody"></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js?v=2"></script>
+<script>if(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform()) document.documentElement.classList.add('native');</script>
+<script src="common.js?v=2"></script>
+<script src="ses.js?v=1"></script>
+<script src="app.js?v=3"></script>
+<script src="yayin.js?v=5"></script>
+<script src="katman.js?v=4"></script>
+<script>BA.start();</script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+{
+ "_not": "'Babil Göğü Bu Gece' ara ekranı. Ay evresi ve gezegen konumları tarayıcıda hesaplanır (internet gerekmez, yaklaşık). Kehanetler, Babil'in 'Enuma Anu Enlil' gök kehaneti derlemelerinin KALIBINDA yazılmış serbest örneklerdir: eğlence ve kültür içindir, gerçek tahmin değildir.",
+ "burclar": [
+  {
+   "tr": "Koç",
+   "bab": "LÚ.ḪUN.GÁ",
+   "anlam": "Ücretli Tarım İşçisi"
+  },
+  {
+   "tr": "Boğa",
+   "bab": "GU₄.AN.NA",
+   "anlam": "Göğün Boğası"
+  },
+  {
+   "tr": "İkizler",
+   "bab": "MAŠ.TAB.BA.GAL.GAL",
+   "anlam": "Büyük İkizler"
+  },
+  {
+   "tr": "Yengeç",
+   "bab": "AL.LUL",
+   "anlam": "Yengeç"
+  },
+  {
+   "tr": "Aslan",
+   "bab": "UR.GU.LA",
+   "anlam": "Büyük Aslan"
+  },
+  {
+   "tr": "Başak",
+   "bab": "AB.SÍN",
+   "anlam": "Saban İzi (Başak)"
+  },
+  {
+   "tr": "Terazi",
+   "bab": "ZI.BA.AN.NA",
+   "anlam": "Kefeler"
+  },
+  {
+   "tr": "Akrep",
+   "bab": "GÍR.TAB",
+   "anlam": "Akrep"
+  },
+  {
+   "tr": "Yay",
+   "bab": "PA.BIL.SAĜ",
+   "anlam": "Pabilsag (okçu tanrı)"
+  },
+  {
+   "tr": "Oğlak",
+   "bab": "SUḪUR.MAŠ",
+   "anlam": "Keçi-Balık"
+  },
+  {
+   "tr": "Kova",
+   "bab": "GU.LA",
+   "anlam": "Büyük Olan"
+  },
+  {
+   "tr": "Balık",
+   "bab": "KUN.MEŠ",
+   "anlam": "Kuyruklar"
+  }
+ ],
+ "gezegenler": {
+  "venus": {
+   "ad": "Venüs",
+   "bab": "Dilbat",
+   "tanri": "İnanna / İştar",
+   "isaret": "𒀯"
+  },
+  "jupiter": {
+   "ad": "Jüpiter",
+   "bab": "MUL.BABBAR (Beyaz Yıldız)",
+   "tanri": "Marduk",
+   "isaret": "𒀯"
+  },
+  "mars": {
+   "ad": "Mars",
+   "bab": "Ṣalbatānu",
+   "tanri": "Nergal",
+   "isaret": "𒀯"
+  },
+  "saturn": {
+   "ad": "Satürn",
+   "bab": "Kayyamānu (Kararlı Olan)",
+   "tanri": "Ninurta (bazı metinlerde Şamaş)",
+   "isaret": "𒀯"
+  },
+  "mercury": {
+   "ad": "Merkür",
+   "bab": "Šiḫṭu (Sıçrayan)",
+   "tanri": "Nabu",
+   "isaret": "𒀯"
+  }
+ },
+ "kehanetler": [
+  {
+   "k": "dolunay",
+   "m": "Eğer Ay on dördüncü gününde Güneş'le birlikte görünürse: ülkede düzen olacak, tanrılar Akad'ı iyilikle anacak."
+  },
+  {
+   "k": "dolunay",
+   "m": "Eğer Ay'ın yüzü tam ve parlaksa: ambarlar dolacak, halkın yüreği sevinecek."
+  },
+  {
+   "k": "yeniay",
+   "m": "Eğer Ay görünmez ve gökte kaybolursa: kâtipler bekleyecek; yeni ay, yeni ayın başı olacak."
+  },
+  {
+   "k": "yeniay",
+   "m": "Eğer Ay kayboluşu uzarsa: kral dikkatli olsun; sözünü tartarak söylesin."
+  },
+  {
+   "k": "hilal_son",
+   "m": "Eğer Ay ayın sonunda şafakta ince bir hilal olarak görünürse: ay tamamlanıyor; kâtipler yeni ayın hesabını yapsın."
+  },
+  {
+   "k": "hilal_son",
+   "m": "Eğer Ay'ın son hilali Güneş'e yaklaşırsa: Nanna yeraltına iniyor; üç gün sonra yeniden doğacak."
+  },
+  {
+   "k": "hilal",
+   "m": "Eğer Ay ilk gününde ince bir hilal gibi görünürse: ülkenin yüreği iyi olacak."
+  },
+  {
+   "k": "hilal",
+   "m": "Eğer hilalin boynuzları parlaksa: ırmaklar bereketli akacak."
+  },
+  {
+   "k": "dordun",
+   "m": "Eğer Ay yarı yüzüyle dururken bir yıldız ona yaklaşırsa: elçiler gelecek, haber getirecek."
+  },
+  {
+   "k": "venus_aksam",
+   "m": "Eğer Dilbat (Venüs) batıda, akşam vakti parlarsa: İştar ülkeye sevgiyle bakacak, sevenler kavuşacak."
+  },
+  {
+   "k": "venus_aksam",
+   "m": "Eğer Dilbat akşam göğünde yükselirse: ekinler gürleşecek."
+  },
+  {
+   "k": "venus_sabah",
+   "m": "Eğer Dilbat doğuda, şafak vakti doğarsa: ülkede savaşçıların yüreği güçlenecek."
+  },
+  {
+   "k": "venus_sabah",
+   "m": "Eğer Dilbat sabah yıldızı olarak parıldarsa: yolcular yollarında esen kalacak."
+  },
+  {
+   "k": "venus_kayip",
+   "m": "Eğer Dilbat Güneş'in ışığında kaybolursa: İştar yeraltına inmiştir; dönüşü beklenecek."
+  },
+  {
+   "k": "jupiter",
+   "m": "Eğer Marduk'un yıldızı gece boyunca görünürse: kral ülkesinde uzun günler görecek."
+  },
+  {
+   "k": "mars",
+   "m": "Eğer Ṣalbatānu (Mars) kızıl ve parlaksa: Nergal uyanıktır; sınır boylarında dikkatli olunsun."
+  },
+  {
+   "k": "saturn",
+   "m": "Eğer Kayyamānu (Satürn) yerinde sabit durursa: ülkede adalet ve doğruluk olacak."
+  },
+  {
+   "k": "genel",
+   "m": "Eğer gök açık ve yıldızlar parlaksa: kâtipler gözlemlerini yazacak, tabletler dolacak."
+  }
+ ]
+}

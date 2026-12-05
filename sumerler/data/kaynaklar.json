@@ -1,0 +1,12 @@
+{
+  "_not": "Arkeoloji haber kaynakları (RSS). Yalnız başlığında ya da özetinde 'anahtarlar' listesinden bir kelime geçen haberler alınır. robots.txt izin vermezse kaynak atlanır.",
+  "anahtarlar": ["sümer", "sumer", "akad", "akkad", "babil", "babylon", "mezopotamya", "mesopotamia", "çivi yazı", "cuneiform", "tablet", "gılgamış", "gilgamesh", "uruk", "nippur", "asur", "assyria", "ninova", "nineveh", "ziggurat", "irak", "iraq", "hammurabi", "hitit", "hittite", "lagaş", "lagash", "girsu", "eridu", "elam"],
+  "kaynaklar": [
+    {"ad": "Arkeofili", "url": "https://arkeofili.com/feed/", "dil": "tr"},
+    {"ad": "Arkeolojik Haber", "url": "https://www.arkeolojikhaber.com/rss", "dil": "tr"},
+    {"ad": "Arkeofili · Arkeoloji", "url": "https://arkeofili.com/category/arkeoloji/feed/", "dil": "tr"},
+    {"ad": "The History Blog", "url": "https://www.thehistoryblog.com/feed", "dil": "en"},
+    {"ad": "HeritageDaily", "url": "https://www.heritagedaily.com/feed", "dil": "en"},
+    {"ad": "Ancient Origins", "url": "https://www.ancient-origins.net/rss.xml", "dil": "en"}
+  ]
+}
