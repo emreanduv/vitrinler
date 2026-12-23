@@ -9,6 +9,7 @@ Sunucu internete açılınca yalnız web dosyalarını sunar: `server.py`, `READ
 ## 0. Mağazadan önce çözülmesi gereken 3 iş (en kritik)
 
 1. **Marka ve içerik kullanımı.** Uygulama marka logosu kullanmıyor; mağaza adları bilgi amaçlı geçiyor, başlık + kısa açıklama + kaynak bağlantısı gösteriliyor. Ticari üründe kampanya sayfalarının kullanım koşullarına bakmak, gerekirse izin almak gerekir. Apple 4.1 / 5.2 ve Google "Taklit" kuralı: ikon, ad ve ekran görüntülerinde hiçbir mağazanın logosu ya da "resmî" ifadesi olmamalı.
+   **Mağaza görselleri (Emre onayı, 23 Aralık 2026):** ekran görüntülerinde gerçek market, mağaza ve banka adları bulanıklaştırılır (kartın düzeni, indirim oranı ve tarih okunur kalır). Açıklamalı set (P19) `ortak/magaza-cerceve.py` ile, TR + EN; ham kareler çekilirken adlar kırpılmaz, üstüne bulanık bant konur.
 2. **Doğruluk.** Kampanyalar tarih ve koşuluyla, kaynağından gösteriliyor; bitenler düşüyor, "%100 indirim" gibi saçma iddialar eleniyor. Bu çizgi korunmalı — yanlış kampanya, mağaza yorumlarında en hızlı 1 yıldız sebebi.
 3. **Satış ortaklığı (affiliate) kararı.** Şu an bağlantılardan komisyon alınmıyor; gizlilik sayfası da bunu söylüyor. İleride satış ortaklığı bağlantısı eklenirse gizlilik sayfası, App Privacy formu ve açıklama güncellenmeli.
 
